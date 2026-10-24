@@ -13,7 +13,7 @@ documentation gap.
 | D2 | The 95 percent budget block never runs. `should_block_new_tools` has no production caller. | `agent/context_budget_ui.py:75`, no reference outside tests | high | P1.T3 |
 | D3 | The prompt measuring tool is dead. It imports a symbol that no longer exists. | `xavani_cli/prompt_size.py:68` raises `ImportError: parse_config_string_list` | high | P3.T6 |
 | D4 | The `system_prompts` table is never written. No insert exists in the tree. | `xavani_state_common.py:414`, `xavani_state_common.py:479`, `xavani_cli/session_recovery.py:1134` | high | P1.T3 |
-| D5 | The iteration cap is stated as 300 and as 90. | `run_agent.py:385` and `agent/agent_init.py:95` say 300, `agent/iteration_budget.py:25` says 90 | medium | P7.T1 |
+| D5 | The iteration cap is declared twice, and two docstrings state a cap that does not exist. `max_iterations: int = 300` appears in both `agent/agent_init.py:95` and `run_agent.py:385`. Two docstrings claim a default of 90 at `agent/iteration_budget.py:9` and `agent/iteration_budget.py:25`. No `90` constant exists in the tree. | `agent/agent_init.py:95`, `run_agent.py:385`, `agent/iteration_budget.py:9` | high | P7.T1 |
 | D6 | The abstract context base declares a threshold the live engine never uses. | `agent/context_engine.py:68` says 0.75, the only subclass overrides it at `agent/context_compressor.py:531` with 0.50 | medium | P3.T1 |
 | D7 | Documentation drift on the skills index tier. | `agent/system_prompt.py:189` places it in stable, `xavani_cli/prompt_size.py:257` claims volatile | low | P3.T6 |
 | D8 | A summary failure drops the middle window by default and inserts a placeholder. The behaviour is deliberate and silent. | `agent/context_compressor.py:542` and the comment below it | high | P3.T4 |
