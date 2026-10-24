@@ -8,7 +8,7 @@ The body lives in a 4,553-line module. Every stage sits inside one indentation t
 
 ## 2. Context management
 
-Compression starts at half the context window. The threshold sits at `agent/context_compressor.py:531`. The first three messages stay at `agent/context_compressor.py:532`. The last twenty stay at `agent/context_compressor.py:533`. A preflight check runs before the loop at `agent/conversation_loop.py:609`. A second check runs after each tool batch at `agent/conversation_loop.py:3668`. The gate at `agent/context_compressor.py:637` compares live prompt tokens to the threshold. Two weak passes disable compression at `agent/context_compressor.py:641`. That guard stops a loop that saves almost nothing. Old tool output becomes a short placeholder at `agent/context_compressor.py:78`.
+Compression starts at half the context window. The threshold sits at `agent/context_compressor.py:531`. The first three messages stay at `agent/context_compressor.py:532`. The last twenty stay at `agent/context_compressor.py:533`. A preflight check runs before the loop at `agent/conversation_loop.py:609`. A second check runs after each tool batch at `agent/conversation_loop.py:3668`. The gate at `agent/context_compressor.py:637` compares live prompt tokens to the threshold. Two weak passes disable compression at `agent/context_compressor.py:640`. That guard stops a loop that saves almost nothing. Old tool output becomes a short placeholder at `agent/context_compressor.py:78`.
 
 Tool results carry their own caps. One result may hold 100,000 characters at `tools/budget_config.py:21`. A whole turn may hold 200,000 at `tools/budget_config.py:22`. The inline preview is 1,500 characters at `tools/budget_config.py:23`. Large output moves to a file and the model sees a pointer.
 
@@ -20,7 +20,7 @@ Breakpoints are applied at `agent/conversation_loop.py:988`. The helper at `agen
 
 ## 4. Tool surface
 
-The tool list comes from `model_tools.py:317`. A run on this machine resolved 44 schemas. Each schema is a function block with a name and a parameter object. A batch runs on a pool of eight workers at `agent/tool_executor.py:64`. The pool size is capped at `agent/tool_executor.py:427`. Concurrent dispatch starts at `agent/tool_executor.py:194`. The sequential path starts at `agent/tool_executor.py:619`. Each call routes through `agent/agent_runtime_helpers.py:1593`. Results return as strings in call order. A failure flag comes from `agent/tool_executor.py:386`. Guard rules run before dispatch at `agent/tool_guardrails.py:245`. A block becomes a normal tool result and the loop continues.
+The tool list comes from `model_tools.py:317`. The command `.venv/bin/python -c 'from model_tools import get_tool_definitions as g; print(len(g()))'` returned 44 schemas on this machine. Each schema is a function block with a name and a parameter object. A batch runs on a pool of eight workers at `agent/tool_executor.py:64`. The pool size is capped at `agent/tool_executor.py:427`. Concurrent dispatch starts at `agent/tool_executor.py:194`. The sequential path starts at `agent/tool_executor.py:619`. Each call routes through `agent/agent_runtime_helpers.py:1593`. Results return as strings in call order. A failure flag comes from `agent/tool_executor.py:386`. Guard rules run before dispatch at `agent/tool_guardrails.py:245`. A block becomes a normal tool result and the loop continues.
 
 ## 5. Planning and subagents
 
@@ -28,11 +28,11 @@ There is no planner module. The model plans inside the message stream. A todo st
 
 ## 6. State and sessions
 
-Sessions live in a local database. The session schema starts at `xavani_state.py:206`. Every message row lands at `xavani_state.py:242`. A resume reads the row at `xavani_state.py:984`. The todo store refills from history at `agent/conversation_loop.py:496`. The turn bank refills at `agent/conversation_loop.py:519`. Memory counters rebuild from prior user turns at `agent/conversation_loop.py:508`. The system prompt column carries the cached prefix. A null or empty value triggers a warning at `agent/conversation_loop.py:237`. That warning exists because a silent miss costs real money.
+Sessions live in a local database. The session schema starts at `xavani_state.py:206`. The block at `xavani_state.py:201` carries the `schema_version` table. At open, `_init_schema` at `xavani_state.py:589` diffs live columns against that block and adds any missing column at `xavani_state.py:611`. Every message row is appended at `xavani_state.py:1485`. A resume reads the row at `xavani_state.py:984`. The todo store refills from history at `agent/conversation_loop.py:496`. The turn bank refills at `agent/conversation_loop.py:521`. Memory counters rebuild from prior user turns at `agent/conversation_loop.py:508`. The system prompt column carries the cached prefix. A null or empty value triggers a warning at `agent/conversation_loop.py:237`. That warning exists because a silent miss costs real money.
 
 ## 7. Telemetry and cost
 
-The only outbound traffic is the model request. The command audit trail is a local file at `xavani_cli/command_telemetry.py:36`. Nothing in this path uploads a report. Token counts come from the provider response at `agent/conversation_loop.py:1746`. Cost is computed at `agent/usage_pricing.py:749`. A session budget warns at 80 percent at `agent/budget_governor.py:59`. The cap is optional. A zero value disables it.
+The only outbound traffic is the model request. The approval reasoning log is a local file at `xavani_cli/command_telemetry.py:36`. Nothing in this path uploads a report. Token counts come from the provider response at `agent/conversation_loop.py:1746`. Cost is computed at `agent/usage_pricing.py:749`. A session budget warns at 80 percent at `agent/budget_governor.py:56`. The cap is optional. A zero value disables it.
 
 ## 8. Failure handling
 

@@ -41,6 +41,12 @@ def resolve(repo_root: Path, rel: str) -> Path | None:
     return None
 
 
+def sort_key(citation: tuple[str, int | None, int | None]) -> tuple[str, int]:
+    """Order a citation so a path with no line sorts before the same path with one."""
+    path, start, _end = citation
+    return (path, -1 if start is None else start)
+
+
 def main(argv: list[str]) -> int:
     """Check one dossier or every dossier."""
     args = argv[1:]
@@ -53,7 +59,7 @@ def main(argv: list[str]) -> int:
         repo = ROOT
         text = dossier.read_text()
         missing = []
-        for rel, start, _end in sorted(citations(text)):
+        for rel, start, _end in sorted(citations(text), key=sort_key):
             target = resolve(repo, rel)
             if target is None:
                 missing.append(rel)

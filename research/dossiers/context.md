@@ -33,7 +33,7 @@ The second source is an estimate. We divide character count by four (`agent/mode
 - The budget surface warns at 0.85 (`agent/context_budget_ui.py:20`).
 - The budget surface blocks at 0.95 (`agent/context_budget_ui.py:21`).
 - Gateway hygiene fires at 0.85 of the window (`gateway/run.py:8198`).
-- Gateway hygiene also fires at 400 messages (`gateway/run.py:8327`).
+- Gateway hygiene also fires at 400 messages (`gateway/run.py:8322`).
 - Injected file references stop at 50% of the window (`agent/context_references.py:171`).
 
 Config defaults repeat the 0.50 threshold and the 20 message tail (`xavani_cli/config.py:907`). Config also sets the 400 message hygiene limit (`xavani_cli/config.py:910`).
@@ -50,19 +50,19 @@ The head keeps the system prompt with an added note (`agent/context_compressor.p
 
 The system prompt is built once per session and reused (`agent/conversation_loop.py:584`). The stamp inside it carries a date only (`agent/system_prompt.py:303`). That choice keeps the prefix byte stable for a whole day. Prefetched repository state joins the volatile block (`agent/system_prompt.py:297`).
 
-Cache markers sit on the system prompt and the last three messages (`agent/prompt_caching.py:7`). Tool schemas keep a fixed order so the prefix matches across turns (`agent/prompt_caching.py:17`). Compression rebuilds the prompt and drops the cache (`agent/conversation_compression.py:491`). The repository probe has a 5 second timeout (`agent/context_prefetch.py:30`).
+Cache markers sit on the system prompt and the last three messages (`agent/prompt_caching.py:9-10`). Tool schemas keep a fixed order so the prefix matches across turns (`agent/prompt_caching.py:17`). Compression rebuilds the prompt and drops the cache (`agent/conversation_compression.py:491`). The repository probe has a 5 second timeout (`agent/context_prefetch.py:30`).
 
 ## 4. Tool surface
 
-Tool schemas are part of the budget. Above 50 tools the schemas alone add 20 to 30 thousand tokens (`agent/conversation_compression.py:578`). The estimator counts them (`agent/model_metadata.py:1836`). The compressor treats old tool results as the cheapest thing to drop first (`agent/context_compressor.py:760`). It writes a one line summary in place of the body (`agent/context_compressor.py:791`).
+Tool schemas are part of the budget. Above 50 tools the schemas alone add 20 to 30 thousand tokens (`agent/conversation_compression.py:579-580`). The estimator counts them (`agent/model_metadata.py:1836`). The compressor treats old tool results as the cheapest thing to drop first (`agent/context_compressor.py:1563`). It writes a one line summary in place of the body (`agent/context_compressor.py:791`).
 
 A 95% block helper exists (`agent/context_budget_ui.py:75`). A search of the tree finds calls only in tests (`tests/agent/test_context_budget_ui.py:11`). The block level is displayed and not enforced in the loop.
 
 ## 5. Planning and subagents
 
-A subagent gets a fresh conversation and its own task scope (`tools/delegate_tool.py:10`). The parent context sees the call and the final summary only (`tools/delegate_tool.py:19`). A child shares the 300 step limit (`agent/agent_init.py:95`). That split bounds parent growth, because no child tool output enters the parent list.
+A subagent gets a fresh conversation and its own task scope (`tools/delegate_tool.py:10`). The parent context sees the call and the final summary only (`tools/delegate_tool.py:20`). A child shares the 300 step limit (`agent/agent_init.py:95`). That split bounds parent growth, because no child tool output enters the parent list.
 
-The plan survives compaction. The todo store is formatted and appended after the summary (`agent/conversation_compression.py:476`). Loaded skill receipts survive too (`agent/workflow_skills.py:264`). The reload instruction keeps the receipt check honest (`agent/workflow_skills.py:50`).
+The plan survives compaction. The todo store is formatted and appended after the summary (`agent/conversation_compression.py:476`). Loaded skill receipts survive too (`agent/conversation_compression.py:485-487`). The reload instruction keeps the receipt check honest (`agent/workflow_skills.py:50`).
 
 ## 6. State and sessions
 
@@ -74,7 +74,7 @@ On resume the engine searches the protected head for a stored summary (`agent/co
 
 Text is redacted before it reaches the summary model (`agent/context_compressor.py:861`). Egress policy is enforced at the transport layer when default deny is on (`tools/egress_enforcement.py:5`). Redaction runs on tool arguments too (`agent/context_compressor.py:882`).
 
-Cost is tracked per session. The governor records input, output, cache and cost on each response (`agent/budget_governor.py:60`). It warns at 0.8 of any configured budget (`agent/budget_governor.py:56`). The usage view prints cost and the context budget level (`cli.py:10161`). Token counters come from the provider rather than from our estimate (`agent/context_compressor.py:626`).
+Cost is tracked per session. The governor records input, output, cache and cost on each response (`agent/budget_governor.py:60`). It warns at 0.8 of any configured budget (`agent/budget_governor.py:56`). The usage view prints cost (`cli.py:10152`) and the context budget level (`cli.py:10165`). Token counters come from the provider rather than from our estimate (`agent/context_compressor.py:626`).
 
 ## 8. Failure handling
 
@@ -84,13 +84,13 @@ Provider image limits have a repair path. Oversized image parts are re-encoded b
 
 ## 9. Desktop or CLI surface
 
-The CLI exposes a manual compaction command (`xavani_cli/commands.py:132`). The status bar snapshot carries a context level (`cli.py:3307`). The usage report prints the budget suggestion (`cli.py:10161`). There is no desktop pane in this tree.
+The CLI exposes a manual compaction command (`xavani_cli/commands.py:132`). The status bar snapshot carries a context level (`cli.py:3307`). The usage report prints the budget suggestion (`cli.py:10165`). The tree also ships a desktop pane model. `ui-tui/src/components/appLayout.tsx:23` imports `FloatingOverlays` and `PromptZone`. The layout renders the overlay pane at `ui-tui/src/components/appLayout.tsx:253`.
 
 We hold no recorded cold start figure. A local timing of a bare import of the entry module took 0.81 seconds on this host. That number is not a constant in the code and it will move with the environment.
 
 ## 10. Licence and transplant decisions
 
-Every context file carries the same header and the same licence (`agent/context_engine.py:2`). The repository licence is the MIT licence (`LICENSE:1`). Transplanted helpers record their upstream change number (`agent/context_compressor.py:304`).
+102 of the 110 files in `agent/*.py` carry the same header and the MIT licence (`agent/context_engine.py:2`). `agent/turn_context.py:1` opens with a module docstring and carries no header. It is one of the eight without one. The repository licence is the MIT licence (`LICENSE:1`). Transplanted helpers record their upstream change number (`agent/context_compressor.py:304`).
 
 We keep the compressor core, the budget surface and the prefetch block. We rewrite the estimator. Two modules hold different image costs today (`agent/context_compressor.py:87` and `agent/model_metadata.py:1749`). One number must win. The risk is a shift in how early compaction fires on image heavy sessions.
 
