@@ -1,0 +1,14 @@
+ok	sort -u -o /Users/andilemushwana/xavani-agent/research/sources.md /Users/andilemushwana/xavani-agent/research/sources.md
+ok	wc -l /Users/andilemushwana/xavani-agent/research/sources.md
+pending	grep -c '^[0-9]\+\.' research/harness-rules.md   # 60
+ok	wc -l research/history/all-commits.tsv
+ok	wc -l research/history/removals.tsv
+ok	wc -l research/history/removed-symbols.tsv
+pending	wc -l "$out/commits.tsv"
+pending	cat research/privacy/repo-state.json
+pending	wc -l /tmp/all-commits.txt
+ok	git remote add private git@github.com:enternovate/xavani-agent-private.git
+pending	wc -l /tmp/local-files.txt
+ok	find . -name '.DS_Store' -not -path './node_modules/*' -delete
+ok	find . -name '__pycache__' -type d -not -path './.venv/*' -prune -exec rm -rf {} +
+ok	grep -n '^version' pyproject.toml

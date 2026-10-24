@@ -1,0 +1,1316 @@
+437ba996a4b63f64fdf4f772c4e64b3291c6ed64	2026-10-24	docs: add the 0.3.1 changelog and release notes
+e9dd243f657af35ac8341ce917079cc7335100b1	2026-10-24	chore: release 0.3.1
+e908ede32406dc0912636320b6ec2e81bebc87ee	2026-10-24	ci: raise the advisory test job timeout to 90 minutes
+5a5795cf0f556a02f2bf26f8220d3ccd0b9324bd	2026-10-24	docs: record the nix hash refresh in the closure record
+e51a901c17f3c252020ce35a7d09a90bdd733620	2026-10-24	fix(nix): refresh npm lockfile hashes
+4786ed134a438abf1a6f4c9b367c386b63db042a	2026-10-24	docs: record the task 25 partial-matrix decision
+1bb94efcdf31ae1d709a0c4f9955f0ad736cde8f	2026-10-24	docs: record the closure test evidence and the pre-existing failures
+9f0168175b042f18ff5a37806150a8c7f2773b66	2026-10-24	test: pin keyless search availability in the unconfigured-envelope tests
+4d16d5c67393159503e4dd320f3b64ffd1666aa6	2026-10-24	docs: archive the roadmap improvement list with the plan
+882778d27cf95b3a34cf0af695a0e5190da59c49	2026-10-24	docs: add the 0.3.1 closure record
+b45dbfb3eba34f535d6bafd90c24d16d51d4974a	2026-10-24	docs: document the Omera API and list it in the nav
+e52e2b5562026b39b790f60c1f43be3be0e8afd5	2026-10-24	docs: archive the closed plans and record the roadmap triage
+11feaf6440f6432bdb6a1adfab84d555f0b48466	2026-10-24	docs: add the task 26 release checklist
+0cbdcc9643b9d6a7a1d16ceae1c0c3d5f5f00aab	2026-10-24	fix(security): bump pyjwt, urllib3, and certifi past the pip-audit findings
+a19754acd0d63589b048bb946a44b1c0f683bb17	2026-10-24	docs: record the post-fix vulnerability counts and residuals
+77777116bf776644626373bc9cc4590d5adafa60	2026-10-24	fix(security): clear the docusaurus site audit findings
+8228bb3e282e7e45a428e990c7361e039330fbf8	2026-10-24	fix(security): clear the web console audit findings
+92db0f11cb586d9a683e9888a966fbd9d84237fc	2026-10-24	fix(security): clear the whatsapp bridge audit findings
+63fe5ac94a733bd5e266f1e20b6b513c0e76cb25	2026-10-24	docs: record the 2026-10-24 dependency vulnerability baseline
+e65ffa486f5b4c54720e7d6bb9889efb7c4fb03f	2026-10-24	fix(omera): pin the deploy stack to the engine server versions
+f229e02ef77db27e9ae127939984cd3fc3db2bc9	2026-10-24	docs: index the docs tree, move the parity report, and guard the index
+3790746aaecf3f1b15ed4eaf8ffaa114a1aa1599	2026-10-24	fix: treat an empty published index as a pending deploy
+f00292af3c134ed486330cfa8d6c0726e37063e3	2026-10-24	docs: replace the missing kanban spec references with the live guide (#143)
+475cb963a81876122e9c29150034b366d92d574c	2026-10-24	docs: point the kanban dispatcher at the live docs URL (#142)
+8aad5ca326f86bd165d450fc65b7f58d4116390f	2026-10-24	fix: detect the Enternovate inference host as a first-party portal (#141)
+58177c4e5ff9852c06cfb1a622cf954671e72f76	2026-10-24	fix: report the released version from xavani_cli and lock it with a test
+0b576c8fea2a6762a34f86b02640ef69d17ffc32	2026-10-24	fix(omera): declare the ddgs search dependency in the web extra
+fe3a8121f9ece1a0ff6ea23c95944368f8070691	2026-10-24	feat: add the Vercel edge host for the Omera API
+722ddc88f74b90ba70b88f11e363ad862100aca2	2026-10-24	fix: prefer search relevance and drop marketing text
+1f827e3c8f214a9bac785b44a4c8dff2b3d7cf3c	2026-10-24	feat: serve Omera with no keys via research mode
+a82df51d7b4aa571e8b69d0f5d552db13b499f96	2026-10-23	feat: add the Omera API surface with a free research chain
+7c50b94bb1fafc572a3284d171334de8989403d1	2026-10-23	chore(deps): bump dompurify from 3.4.13 to 3.4.17 in /website
+fc96e76335d0d5af9f6c4861a1e58a2a5538d82f	2026-10-23	chore(deps): bump launch-editor from 2.14.1 to 2.14.2 in /website
+46f86388f2de116f129c040e5cb81a855afed41f	2026-10-23	chore(deps): bump katex and mermaid in /website
+2d6fae56fb2b77130f7657f213325c791c0e7559	2026-10-23	chore(deps-dev): bump vite from 8.1.4 to 8.3.5 in /web
+ac1f27c430c1ce71b73e54c5521d74488d437838	2026-10-22	chore(deps-dev): bump vite from 8.1.4 to 8.3.5 in /ui-tui
+c730e3d34cc9c9af3fec190f4e4dd02df1c733d5	2026-10-22	chore(deps): bump follow-redirects from 1.16.0 to 1.16.1 in /website
+934489c1e56a185c646c7b0f2d7f9b7d21630748	2026-10-21	chore(deps): bump sanitize-html from 2.17.6 to 2.18.1 in /web
+8fc4900ef0d1cb22229ac8668778dbda3576d37e	2026-10-20	chore(deps): bump aiohttp from 3.14.3 to 3.14.4
+b24f62dc33578512bed027d682b3c353ed71f3ca	2026-10-19	chore(deps): bump mcp from 1.28.1 to 1.30.0
+56894e54df581eb289698288030921577b307592	2026-10-18	chore(deps): bump source-map-js from 1.2.1 to 1.2.2 in /web
+94f1fb93802d22f1dccd5f273a00fc906337fbb3	2026-10-17	chore(deps): bump compression from 1.8.1 to 1.8.2 in /website
+f45fc98eb55a00947f41b33e78d4913091e6be61	2026-10-17	chore(deps): bump proxy-addr from 2.0.7 to 2.0.8 in /website
+9fe864302f6476474d075f4bac165a5e74ba1599	2026-10-16	fix: report actual Omera stream completion
+62f925ad39affc2b6863c7d66c8c8d1876f3d18d	2026-10-16	test: verify Omera boundary acceptance pairs
+1dad4e1d983b807d4007a676633620ff2ef29ad3	2026-10-16	feat: advertise the enforced Omera service contract
+1623072cad342c609cf0dc66e40c5e224baa4164	2026-10-16	fix: reject incomplete Omera JSON results
+7b133e014488e6751b5b6e9b4b17121c11a3ca15	2026-10-16	fix: hide restricted Omera provider exceptions
+4dd7a2c811c012eaa575348ec4659f739e9a1ff0	2026-10-16	fix: isolate Omera request session identifiers
+c8129bf33cf07236744f195b8d2f929ae1a6efdf	2026-10-16	fix: bound restricted Omera request bytes
+5e7b918286926eac55b4688f1fa8b37003c9bfb3	2026-10-16	fix: validate restricted Omera chat requests
+622abd67aab715aa946839f76ad6d7e6f8c6c931	2026-10-16	fix: reject state headers in Omera requests
+b5ec2bfb46dfde4b759de1a3095982c36603da54	2026-10-16	fix: deny stateful APIs in Omera mode
+534c27d90dc44cddb3fbc08ec87bf7075d4fbb17	2026-10-16	fix: authenticate all restricted Omera routes
+fedb26740a3e76bf0542a5802e501fb6203ea747	2026-10-16	fix: require a dedicated Omera service key
+bd4873f3528bc2a6560e8f172609b86abf46945b	2026-10-16	test: preserve ordinary persistence with Omera guards
+6aea51f5628b979e58df36da1cddbdbed6ddccbd	2026-10-16	fix: block Omera request debug dumps
+7c15b82f5ac6ce01db61554d6a91528e1836b21a	2026-10-16	fix: block Omera timeline paths and writes
+0f4d83b298b050e7a91e9830398ef9857b342afa	2026-10-16	fix: stop disabled persistence before its drain
+cc37e3d4181a98c08357eee38c2ea97f95834e50	2026-10-16	fix: honor disabled persistence in database writer
+ae536e6b1c372f44e12079ba4c305645fdc609b4	2026-10-16	fix: honor disabled persistence in JSON writer
+53d5a9b7d74966e70082dd748fdaae411d368aee	2026-10-16	fix: disable Omera persistence after construction
+76c1985dc79dd1d8718e8d383b2db4fe24b7d641	2026-10-16	fix: resolve restricted API provider without fallback
+66b24116fe87b75797f3a3f964485d0620b8f296	2026-10-16	Restrict Omera API agent construction and preserve ordinary mode
+90331806020e48d7f78963850b83e78a3e22b49d	2026-10-16	chore(deps): bump music-metadata in /scripts/whatsapp-bridge
+a1d59eb33eca00272c6ba14968eb9be197773b62	2026-10-14	chore(deps): bump shell-quote from 1.10.0 to 1.12.0 in /website
+10c4a5c4ad336864f8a944ad4096c5fadca6e53e	2026-10-01	chore(deps): bump dompurify from 3.4.13 to 3.4.16 in /website
+c26aacf3eea146ee453ac2d3a6601120b8f122ac	2026-10-01	chore(deps): bump fast-uri from 3.1.5 to 3.1.8 in /website
+efb8dac88072dbd02eb76b5d4bb042308625ea0b	2026-10-01	chore(deps): bump brace-expansion from 1.1.18 to 1.1.21 in /website
+34668443ca2052dd63cca22f67a48fe6a509155d	2026-09-30	chore(deps): bump joi from 18.2.1 to 18.2.9 in /website
+c7d1bf7645043f9bc1d61ccca1f6c8cdd8aaeba5	2026-09-29	chore(deps): bump js-yaml in /web
+e3a916496cea22423f0e9e6b1becf88e52c13251	2026-09-29	chore(deps): bump undici from 7.29.0 to 7.30.0 in /website
+a304d10f1dd2549a404e8e868bc35eb5060b73e1	2026-09-24	chore(deps): bump image-size from 2.0.2 to 2.0.4 in /website
+d5741355d7dcc1f929482e1ca395054902dbe451	2026-09-21	chore(actions)(deps): bump the actions-minor-patch group across 1 directory with 4 updates
+313a890dfe1be281594a1531332a6d641d25619f	2026-09-15	docs: add the recurring release and upstream-review process (task 27)
+413b752db3ea298c0d1e11ef077c7d7591e5218d	2026-09-15	ci: add bench gates and change filters to eval-gate and nightly (task 27)
+99e1d0c760e1de791f0fcf5878cc60d188bad913	2026-09-15	docs: record the model matrix with the gateway billing blocker (task 25)
+8ba113b26cd92e15e4315a5f1dbb361ced885e3a	2026-09-15	feat(bench): surface reliability evidence in the leaderboard and regression gate
+15d996440a01aeaf7de91e2f4be3fa300abf3cc3	2026-09-15	feat(bench): add api-mode and base-url overrides for protocol-routed models
+7410341409c6c50bac9b683132551551fe827fd4	2026-09-15	feat: add the reliability task corpus and runtime-resolved bench runs (task 25)
+3ece6dfe1116ecd4adca76fc4014eb9c0385fb3d	2026-09-15	test: scope the bench save-fingerprint test to a tiny corpus
+5bea369edadcd80a00f7cc304d1b23e73973fa97	2026-09-14	chore(actions)(deps): bump DeterminateSystems/nix-installer-action
+d9155c97afcf79e936324d87832a5b55cf77dcc1	2026-09-14	chore(actions)(deps): bump astral-sh/setup-uv from 8.2.0 to 10.1.0
+67de215e657319fdceb1250c8d1d9e26c545adf6	2026-09-14	chore(actions)(deps): bump actions/setup-node
+e321373abf454ec89d3e7401529c5382477e7fc4	2026-09-14	chore(actions)(deps): bump cachix/cachix-action
+b99ed4a120d20a14fa9f5a209bef97e25c1f6503	2026-09-14	feat: add the local work timeline (task 22)
+9ac81bc62e95cb757234f280b025169fc21ca7ab	2026-09-14	feat: activate the workflow-skill wiring at the agent loop (task 21)
+6c6130bfc92052f9209424b5861c55a637101cf1	2026-09-14	feat: add business workflow evaluations (task 20)
+4e3f56021dc15407f923513ce586bd8704cc6be7	2026-09-14	feat: bind approvals to exact actions (task 19)
+25eff4b2ad82917fcce2a6ce509f82f02a4598b3	2026-09-14	docs: record the R2/R3 review for tasks 13, 17, 18
+41b95940cb2f3a9c6bf5db90d3a4be292d620162	2026-09-14	feat: add deterministic finance validation (task 18)
+3a1f208f289e23f4e79efba106077094e0a341cf	2026-09-14	feat: load workflow skills with host receipts (task 17)
+760459f6d01cb487b203cf243692adbd45d1acdc	2026-09-14	docs: add the reliability master plan
+e5d5cbf9257b67e253f3f48eb0c1252069199c45	2026-09-14	fix(nix): refresh npm lockfile hashes
+adb68cd8149b2041f5631de8242934956c8a3b81	2026-09-14	chore: map the maintainer email for the attribution check
+71dac54d5096e9ee502aa05cd7fd62d1585ae0a1	2026-09-14	docs: record the security wave results and the R1 integration report
+1cbc39a0ec02a28d567b3f2c12650a294f90ccd7	2026-09-14	test: add the adversarial corpus for the agent trust surfaces
+18e8b4b4791af5991542631337fa7ecfe23f76a1	2026-09-14	fix: restore the actions excludes with the emitted rule ids
+d6a32604aeed24536cdaef7e38346cb47f8002bc	2026-09-14	chore(security): align the CodeQL config with the emitted rule ids
+a4adabddd01c3beff8d2c4c8caa570bd33db313b	2026-09-14	fix(security): upgrade vulnerable Node dependencies
+1bbc8dc922b6aabbf7b75a786ffc02d5d8f237ac	2026-09-14	fix(security): clear Python-side findings from the security wave
+3f5f8bd2ec15a235ec680372e586d7428bed11a0	2026-09-14	fix: keep the canonical test runner safe on bash 3.2
+f16249a3beae899f923965889b0a4530737eceb8	2026-09-14	fix: complete the legal notices and tighten the boundary guard
+43c0a0481723a8f847996b7bd00daa049047b954	2026-09-14	feat: add the product and legal boundary guard
+0decad8f8cda3a3a40c1fe09d0b19850046683f6	2026-09-14	chore(docs): regenerate the environment reference and drop a stale provider row
+bc62dd61a6099d26696af210c19f2dc616c7e3fc	2026-09-14	chore(brand): redraw the pretext wordmark as XAVANI
+21f5dfba85c7d7c08b55224ad503c4cdce4cc4f0	2026-09-14	chore(brand): sweep skills trees and remaining doc mentions
+c7864b8f94856168f4567e0eb2e5742349dc850c	2026-09-14	chore(brand): sweep website docs to Enternovate-only naming
+1d06a61de481bced870cfe2a089abc108ad828a0	2026-09-14	feat: stamp run events with per-run sequence and tool identity
+d99f27512d6b40b38ad1e8894d60af1515b9d5f2	2026-09-14	test: pin cancellation and recovery semantics
+041e22c5b64f19d19168a60069c54ff0e6efdd5a	2026-09-14	fix: carry check lists on every terminal run payload
+21e2ce92f723a080a1fe7fdae5423ea6e17b4d81	2026-09-14	feat: surface verification state on run status and events
+94fdaa2522fc6e7a6a3e831b9ee622df08f8d3f3	2026-09-14	fix: keep hashline observations closed after successful edits
+c55a67f86899c270abb96c1ecd2fab3db1471b38	2026-09-14	feat: scope hashline provenance to the active task
+d513b9c577682e14a52e341cff9e4be236fb7639	2026-09-14	fix: reject malformed receipt payload types
+9b4610ccd7333e888f7019f58ff230fccdde18c8	2026-09-14	feat: enforce completion contracts in the agent loop
+074dad6be3e50aca439ea15bbdbe66b272269e19	2026-09-14	chore(brand): clear remaining Portal display mentions
+79a0c05e111178f2c871cfd415a38046a79eda1b	2026-09-14	chore(brand): scrub upstream branding from product surfaces and docs
+2a79aefadb21828721b0e34d6bc5134eda61e7da	2026-09-14	chore(brand): fix AGENTS.md notices line
+5304cc3f84e14bcb014ceb425edc7687e88313ac	2026-09-14	chore(brand): complete Enternovate-only sweep (docs, prompts, wire id, tests)
+5f24f912a11381b3593ea7e3fc4e0efaf8dea55a	2026-09-14	fix: fail closed when the edit backend is unknown
+c416447664a69407b9b765f3c8082fff58053822	2026-09-14	feat: persist host verification receipts
+d69ac6eb3a061739b9ef2542f4e133001d97829d	2026-09-14	chore(brand): scrub upstream name references from docs, tooling, and dashboard plugins
+43d3712ac0343669434657e2a5a37549f41d22fd	2026-09-14	feat: add an evidence-based completion contract
+38a97e256e9473875e79c4c086dcc3408ef93962	2026-09-13	fix: block releases on task success regressions
+008c59ae8d8ca2b2c3152b5771f9e7dd41c871f6	2026-09-13	docs: record R1 verification baseline
+9e2d0d6d927156bf56eed80f6922cf2852ac360d	2026-09-13	chore(deps): bump js-yaml from 4.3.1 to 5.4.2 in /website
+1b0d9f3a7a1b08f135c24267f97a8989179d87e7	2026-09-13	chore(deps): bump js-yaml from 4.3.1 to 5.4.2 in /website
+c2f0eb5933483da254240fe55c7089943404350b	2026-09-11	chore(deps): bump colord from 2.9.3 to 2.10.0 in /web
+12be7e6b02da83f04422265aedeb5f901ff33dea	2026-09-11	chore(deps): bump colord from 2.9.3 to 2.10.0 in /web
+3996a84d3671c0d69b18e68fb8e5773ca30e750f	2026-09-11	chore(deps): bump sharp in /scripts/whatsapp-bridge
+9806ca4578bf8ab47259c57304a31238ba13c7f9	2026-09-11	chore(deps): bump sharp in /scripts/whatsapp-bridge
+6b653df56c02b033a5734a099550ab5dcbc57f48	2026-09-11	chore(deps): bump baseline-browser-mapping in /web
+f26bf2880533e100115565e3cf12c6fa290a87ba	2026-09-11	chore(deps): bump baseline-browser-mapping in /web
+7ba2c9df23efdd2082b7cf674fe92f7455f88705	2026-09-10	chore(deps): bump @vitest/mocker and vitest in /ui-tui
+c8586b45162a5a3e2f240143e5ccd7a01c292177	2026-09-10	chore(deps): bump @vitest/mocker and vitest in /ui-tui
+9f9d0bdc59b6b8629dc9ba05ae7cec7f7d171088	2026-09-09	chore(deps): bump svgo in /website
+47317f5008d9ce879fa6ab5c0f136cfaf8fa2570	2026-09-09	chore(deps): bump svgo in /website
+b77ec5d7486d2826f1af2d4ea9ec447703af0a53	2026-09-09	chore(deps): bump joi from 18.2.1 to 18.2.8 in /website
+377e216d2e4af3a373a0f9810b1494fd56a127ed	2026-09-09	chore(deps): bump joi from 18.2.1 to 18.2.8 in /website
+6b3496e944b1d801d10e3ea959986dd5994b13a4	2026-09-07	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 3 updates
+a42611be96a0131ada5adca3977e081705903c85	2026-09-07	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 3 updates
+1014bb72bae39f97f79ffbc03d7d90cb658606ee	2026-09-07	docs: final suite numbers in edge report
+491121d8cfe10fb0aca469e10fed28aa54ccbd65	2026-09-07	docs: final suite numbers in edge report
+4b76c7746f355f642a50746af0ffca685d146982	2026-09-07	fix: clear last subscription references after scrap
+3ef6b8ed5370a563145e502018a6d2c611cbe5ef	2026-09-07	fix: clear last subscription references after scrap
+d8a44d83e506f24e3cb6f132b302e37efde9c6ce	2026-09-07	feat: scrap subscription product from Xavani agent
+79d9f41504cf44ebf1a232b17877bc45c9c3a554	2026-09-07	feat: scrap subscription product from Xavani agent
+598db78902ad47a559c3fa0518fd3d14c08d3e44	2026-09-07	fix: align tests plus disclaimers with Xavani brand rule
+222269490cc833255929807c52a805b41ac1246b	2026-09-07	fix: align tests plus disclaimers with Xavani brand rule
+1c80d884b3e50975372f00cdf3ae672e0d4af0be	2026-09-07	docs: record agent-only endpoints in edge report
+e624ba25338e106abad9a0f70151dfabc6defe61	2026-09-07	docs: record agent-only endpoints in edge report
+5a42cf61ddb73aaa8cd63696bed6e9cf936f94d5	2026-09-07	feat: agent-only endpoints plus Xavani brand fixes
+5869319885f2e2679acfadd17e1055f82c9f6088	2026-09-07	feat: agent-only endpoints plus Xavani brand fixes
+f71a3983c576114fdba4e8a994477256c3abe19b	2026-09-07	docs: record Enternovate rebrand in edge report
+ebe226ac4f0c03211164536a178295c7dfeb6a71	2026-09-07	docs: record Enternovate rebrand in edge report
+a02d25caa3dbc80035b2bab3f3c80412f7794f83	2026-09-07	docs: rebrand upstream leads to Xavani plus Enternovate
+44305506219f2726bab02de16821dc22db4706f3	2026-09-07	docs: rebrand Nous leads to Xavani plus Enternovate
+8acfc2b9b111c45abb6d4d00bb44bf55b9e65adf	2026-09-07	docs: mark subscription as never-port plus native
+713dd62233412098c60afb5c0ed8401676b0ad69	2026-09-07	docs: mark nous_subscription as never-port plus native
+3b82575816280adbc152127c710b08415c6a777f	2026-09-07	docs: record Xavani edge report with evidence
+0076f1027f1705cd8993505417eb32de4c770528	2026-09-07	docs: record Xavani edge report with evidence
+2e7cf70bd8a82b86067b7c7bdb2f26a1f64bc04a	2026-09-07	feat: port state holders module from upstream
+8da3c1afff836cd336d99710ab8ca768a82f6067	2026-09-07	feat: port state holders module from Hermes
+b67385224164d96622b19df6d668b0f7d744fd10	2026-09-07	feat: port state wal plus repair modules from upstream
+13c61fafc97cb90fff8d0d21ba45cb0d31944602	2026-09-07	feat: port state wal plus repair modules from Hermes
+22dff60b7b251d36716c7fd535331e6c63cec003	2026-09-06	feat: port repair classifiers from upstream
+37dad59b27d4df4c952a771e4dfcd47d87418f51	2026-09-06	feat: port repair classifiers from Hermes
+7d4837d15af2770fdf4ce38572171195cac0a0ba	2026-09-06	feat: port gateway restart watcher plus launchctl probe from upstream
+340449c515d3365080bd1f309c7eee2847be9659	2026-09-06	feat: port gateway restart watcher plus launchctl probe from Hermes
+fa79d9702afadfa4dec433e715f2a0624d243229	2026-09-06	feat: port gateway update helpers from upstream
+77611f4cf0f94735c6c27211a0124a5da468823a	2026-09-06	feat: port gateway update helpers from Hermes
+e63b1fa413dfd74fd777eeae8513043815d2d9a2	2026-09-06	feat: port backup gap chain from upstream
+9694f84e6a22b036575177f30ec1ff000f9e5d07	2026-09-06	feat: port backup gap chain from Hermes
+51b37a9feca74e17afc898e7a053b772834a840b	2026-09-06	fix: restore safe logging header in model_catalog port
+51735d06896157df40833b70d628dbb91e381ca8	2026-09-06	fix: restore safe logging header in model_catalog port
+366c25b8e1544c95f004c7cd02c3bd2d45b70460	2026-09-06	feat: port update gap modules from upstream
+032d16c577f825e2bc7f3d49a67d71e46a3028ac	2026-09-06	feat: port update gap modules from Hermes
+4211c077d415ea975143343198822b6a5a614ed3	2026-09-06	feat: port constants update chain from upstream
+9687404d658e39994a9adde03a0e3caea1938578	2026-09-06	feat: port constants update chain from Hermes
+ef4a01ba42d33fd1273c60b54089155c81941883	2026-09-06	feat: port update_cmd module from upstream
+777e0de1c8b4b8201a306f24822c19ee9d29a573	2026-09-06	feat: port update_cmd module from Hermes
+ed17554de3d9d217526e435a1b9413e2daae0604	2026-09-06	feat: port account module from upstream
+3631a708775549285c90a60e82f7df24389bfcdd	2026-09-06	feat: port nous_account module from Hermes
+5ce0920234967ba7325d789526b8f50bd0591656	2026-09-06	feat: port cli_billing_mixin module from upstream
+587a6310c9fd7a82eec6e32dda1599ae6e6335cb	2026-09-06	feat: port cli_billing_mixin module from Hermes
+8128e0b8c6e9fa39d3aace746af94f6bb032da91	2026-09-06	feat: port billing base from upstream
+f332b03efb9018e16bf5dc439501ed5301994f85	2026-09-06	feat: port billing base from Hermes
+eb1fa54ecd9ed8d7b8278be4b002d3a8e2b9d445	2026-09-06	feat: port portal_cli plus container_boot from upstream
+236ad99d2500c19913865b06b28181754abfb39c	2026-09-06	feat: port portal_cli plus container_boot from Hermes
+4ab86ae01b73666c1725a08a42ba464cc72df6b9	2026-09-06	feat: port pets module plus pet package from upstream
+71f69e88964df65788992bdf88f27bbbe0f18108	2026-09-06	feat: port pets module plus pet package from Hermes
+71a43b0911dcb8690e63de29793d40d409301d1b	2026-09-06	feat: port slash_exec module from upstream
+1ff3b0bb782d68e0a1e79f6bdd4089accf720bfb	2026-09-06	feat: port slash_exec module from Hermes
+e082f4e9ba8ec4ae59522fed452498c802da496e	2026-09-06	fix: restore native journey dispatch names alongside ported timeline
+f46e3a6b77c969e40dc7d79845273968a8b9f6d1	2026-09-06	fix: restore native journey dispatch names alongside ported timeline
+7a61dec22375837ecdcc922758c62455070a7a47	2026-09-06	feat: port cli_commands_mixin module from upstream
+e5d5b61bb1ae5506e48427762daabfb3a46eda57	2026-09-06	feat: port cli_commands_mixin module from Hermes
+03cc8376052d3e34af3afb2e7f665cbb073e7c07	2026-09-06	feat: port turn_context module from upstream
+eb24c551593d38e4de5e96ab7165a4ebaaa28a39	2026-09-06	feat: port turn_context module from Hermes
+850eb1a74a02127be701fe519eb60904a5ca0186	2026-09-06	feat: port turn context dependency chain from upstream
+1bdf0a3b1f8f9e3f349d153b2ceca10e3f8bd96a	2026-09-06	feat: port turn context dependency chain from Hermes
+2743309a51eec103ba19dbeb10dfc924d5d12370	2026-09-05	feat: port browser probe helpers plus journey module from upstream
+da3eb486ed45f879fb3ac9a4ec59e4b8d184fd7d	2026-09-05	feat: port browser probe helpers plus journey module from Hermes
+e37fea69b1c1b3fe88dec6c7039ad514f8de6583	2026-09-05	feat: port session recovery track from upstream
+a5e7c30c6ebbd8fd5c86b27b112d2cfc8cad91ea	2026-09-05	feat: port session recovery track from Hermes
+688504759959d86dc17d8f9e9ea49fdfeadcd066	2026-09-05	feat: port skill invocation block plus repair probe chain from upstream
+1ecdfdc7383435cc972d8855f6d3858ff11f1aaf	2026-09-05	feat: port skill invocation block plus repair probe chain from Hermes
+f51b1925cb4e45622b9a5ed4dc8974742b5d8265	2026-09-05	feat: port state_common module from upstream
+8daa7e589dd8547ec92fe7867c43fdf87862ce33	2026-09-05	feat: port state_common module from Hermes
+5d172735ae0369b661c01eab3248fe43eff45086	2026-09-05	feat: port portable MCP probe into plugins manager
+17adf5e30ac621ce6f7c3bbe098f41fd61220af8	2026-09-05	feat: port portable MCP probe into plugins manager
+0a50d2f0d988eee3386e822ff007bbf17a778565	2026-09-05	feat: port cli_agent_setup_mixin module from upstream
+7c0c05d34f364ae4ece20552512e2e79f636c06e	2026-09-05	feat: port cli_agent_setup_mixin module from Hermes
+ed1a00cae72d00000767ed52bcf7c0b0a154e22d	2026-09-05	feat: port dashboard_auth package from upstream
+163e6a9cd01f9ec373d6b40436f2257e751dcbcd	2026-09-05	feat: port dashboard_auth package from Hermes
+bc945f3c54a3110937f8ea80c3af342bf3773138	2026-09-05	feat: port console_engine module from upstream
+ae857d4e2bd6c5aebc93b2d9a5fb61fe912cfc54	2026-09-05	feat: port console_engine module from Hermes
+2546eb0861154a894c652d93a68e0417c7796e71	2026-09-05	feat: port subcommands package from upstream
+ea0a72368c4eada4214f7aa78b95b2fc07828c45	2026-09-05	feat: port subcommands package from Hermes
+ac596866ed22d4d21c10221473244529bed7d797	2026-09-05	feat: port sse_done plus win_pty_bridge plus windows_ssh_runtime from upstream
+57bdedd16abef3ce731ca94cef9f30f650c3545b	2026-09-05	feat: port sse_done plus win_pty_bridge plus windows_ssh_runtime from Hermes
+b46688ddad9c7bd2ef0e8e879c82c8024c9d36c4	2026-09-05	feat: port dashboard_procs plus dashboard_register from upstream
+1583febb4ca7544674e16082f4c108cf9d93553a	2026-09-05	feat: port dashboard_procs plus dashboard_register from Hermes
+d6f415ce0cb21a2273e96bef3e0eaccd44bd2919	2026-09-05	feat: port setup_whatsapp_cloud module from upstream
+6ed85670ae526cc1d81be2c006c629610a29f929	2026-09-05	feat: port setup_whatsapp_cloud module from Hermes
+a318a8648099207d5797dc6bd671ffdc708cd56e	2026-09-05	feat: port pty_session psutil_android relay_plugin_cutover linux_desktop_entry from upstream
+1d8bde120c1ca9dfb67daa33e04419f351490bae	2026-09-05	feat: port pty_session psutil_android relay_plugin_cutover linux_desktop_entry from Hermes
+e11131876aa9a461eaeda887078333c145730b2f	2026-09-05	feat: port web_models plus web_deps from upstream
+bb74e4488af21b1367bdd7a9e4c9f588cbdbe20a	2026-09-05	feat: port web_models plus web_deps from Hermes
+e04393a5398051d30c15d0f80d3c6d928bdf43a5	2026-09-05	feat: port security_audit_startup plus update_restart_recovery plus web_git from upstream
+63d22579e223053bc9f0a8508d9b3de7aca397bd	2026-09-05	feat: port security_audit_startup plus update_restart_recovery plus web_git from Hermes
+d20a1abb820df5f40d793baf310d86fc85c7c660	2026-09-05	feat: port update_inventory plus worktree_cmd plus worktree_gc from upstream
+3abb918ed69952de4294e4c65b8678ca41960fdb	2026-09-05	feat: port update_inventory plus worktree_cmd plus worktree_gc from Hermes
+252c868499b311b8fcf96d9fe775636abfcbc050	2026-09-05	feat: port update_lock plus update_receipt plus update_contract from upstream
+80e4c8a72c0bf12c96328c44656a4f23983d4cf9	2026-09-05	feat: port update_lock plus update_receipt plus update_contract from Hermes
+44774d681ee2e8dfb0f61a75c9ec93855f07bfc9	2026-09-05	feat: port suggestions_cmd terminal_notify urllib_security resource_limits terminal_breadcrumbs from upstream
+dab3796bb57f5cab16fe7c383ae68cef740e0549	2026-09-05	feat: port suggestions_cmd terminal_notify urllib_security resource_limits terminal_breadcrumbs from Hermes
+e5f4f192c9c5cb73e49837e097ac71c2cba25622	2026-09-05	feat: port session_export_html session_export session_listing setup_hidden_env skin_cmd from upstream
+d845fe7b7b529a95c6b2a4d115eec2b66387d1d5	2026-09-05	feat: port session_export_html session_export session_listing setup_hidden_env skin_cmd from Hermes
+47078a0f8f06a1844eb0f7dc4dbd9a0cf8cc61e2	2026-09-05	feat: port loops module from upstream
+e1cad644922b281e9a1c04901a3cbea8420a41dc	2026-09-05	feat: port loops module from Hermes
+a62e1b1e0f5e3108e82052c526f9e7f57ab0b8a9	2026-09-05	feat: port provider_catalog plus partial_compress from upstream
+c5fa44cb8f1226e1f281a9612068c2f8dff1d574	2026-09-05	feat: port provider_catalog plus partial_compress from Hermes
+c361950d9c891a16246ca9186b790d459e1c7548	2026-09-05	feat: port kanban_transfer module from upstream
+76d633983a2c756c7b280e3e7feada683bbfd6e4	2026-09-05	feat: port kanban_transfer module from Hermes
+3a99de800fdd464601a767c5936ae95ab0fc7656	2026-09-05	feat: port bang_shell plus blueprint_cmd plus agent_import from upstream
+dc80d250008931d7e9e9718dac975f5aa77eefe5	2026-09-05	feat: port bang_shell plus blueprint_cmd plus agent_import from Hermes
+c6ac2886ad5afeea392996f700a7306fc7787109	2026-09-05	feat: port lifecycle plus memory_oauth plus install_identity from upstream
+4c84435ffc54103e21f6dc7f40af873a9640155f	2026-09-05	feat: port lifecycle plus memory_oauth plus install_identity from Hermes
+e49d69e3ad7ab5f5749ec313a07313a4acd569a4	2026-09-05	feat: port mcp_catalog plus mcp_picker plus mcp_startup from upstream
+b50ac85b5d5e148126b0eb8a494bb5a25e0b9484	2026-09-05	feat: port mcp_catalog plus mcp_picker plus mcp_startup from Hermes
+70733f947ad7807c0665410df61871ecb2363f38	2026-09-05	feat: port noninteractive_git_env plus get_optional_mcps_dir helpers from upstream
+feb20752e0f55324edd8c413e86e7c07570f4aba	2026-09-05	feat: port noninteractive_git_env plus get_optional_mcps_dir helpers from Hermes
+c18c0fa04336b656851d727e0e2d3efdcb985524	2026-09-04	feat: port sqlite_runtime plus sqlite_safe_read plus stderr_timestamp from upstream
+c36961ceb097ef9af10facf3a93804904f2a3ae8	2026-09-04	feat: port sqlite_runtime plus sqlite_safe_read plus stderr_timestamp from Hermes
+4053bf6872276df0c31e7bb8d7a0e01e9de6298f	2026-09-04	feat: port sizefmt timefmt toolset_scope secret_prompt toolset_validation session_filters from upstream
+7119737d3a5ac439a160a302958f463e4e926296	2026-09-04	feat: port sizefmt timefmt toolset_scope secret_prompt toolset_validation session_filters from Hermes
+c910932f8e17140ca9127285e127e6dd0daf65f8	2026-09-04	feat: port middleware plus managed_scope plus plugin wrappers from upstream
+0e4974e380be7716afcf80dcfb3957d0ba01441d	2026-09-04	feat: port middleware plus managed_scope plus plugin wrappers from Hermes
+4d59ef138face544246043168ed80f44aa01344a	2026-09-04	feat: port mcp_security plus model_data_policy_guard plus model_selection_guards from upstream
+cb5b00fb9ea2476b4a6f743b99cd08affdc469c6	2026-09-04	feat: port mcp_security plus model_data_policy_guard plus model_selection_guards from Hermes
+dde0b0df3fa82f124cc584b6a9c0907d6c93aa6b	2026-09-04	feat: port sqlite_util plus projects_db plus projects_cmd from upstream
+06b58a9ffb2657fe970a814958a96ad52ebfa9cb	2026-09-04	feat: port sqlite_util plus projects_db plus projects_cmd from Hermes
+c29e15a34afec083119a8331c607da32d73422ee	2026-09-04	feat: port mem_trim module from upstream
+c4aff563833a39ab40800ef8d5780b371fb74464	2026-09-04	feat: port mem_trim module from Hermes
+484dd414a0831fc88d37f080ef61ddbfc1aeb4aa	2026-09-04	feat: port migrate module from upstream
+6ac2ddee352c63b1c89eda02e24aa4da3c7b77d3	2026-09-04	feat: port migrate module from Hermes
+53f43ec3652c88f3dc330d92621b114cdd871f79	2026-09-04	feat: port xai_retirement module from upstream
+13497e3530d628c823a173d9d0c5b857aeeab21c	2026-09-04	feat: port xai_retirement module from Hermes
+815981f1e08e64929b5591f92f629a2f0fa8a644	2026-09-04	feat: port mutation guard helpers into config
+9d970aa46e96760b4937d0e6a2a4fa594c754ce6	2026-09-04	feat: port mutation guard helpers into config
+23ec6d80d9612defc93019d7ec5a2d3723319613	2026-09-04	feat: port utils IO helpers from upstream
+2df0322664ec2542380fb1b34c2c2c3755540484	2026-09-04	feat: port utils IO helpers from Hermes
+6238be1cf8cb54937e6e2357b41d1d54ece4411f	2026-09-04	feat: port plugin_dev plus plugin_index plus readonly config helper from upstream
+11861526e15ec1ae32ce8ccb1f211a46aa46b4e7	2026-09-04	feat: port plugin_dev plus plugin_index plus readonly config helper from Hermes
+f854c7bde3363bc8abae8d36b352db07eb5c4736	2026-09-04	feat: port model_search plus plugin_capabilities plus platform_actions from upstream
+3836631988526f27b5e292458899aacba6b01955	2026-09-04	feat: port model_search plus plugin_capabilities plus platform_actions from Hermes
+39a24e197171e28959d7a058b16f409e9903cccc	2026-09-04	feat: port moa_config plus moa_cmd modules from upstream
+a250e3a4349dc2dc7636e94be313edfaaf85b130	2026-09-04	feat: port moa_config plus moa_cmd modules from Hermes
+ad8a33ea7c5675751a6024a35b33f7d66477fa27	2026-09-04	feat: port process_identity module from upstream
+39c047fdd5e0aad87c92bac9d37e2cf3c8e27cb8	2026-09-04	feat: port process_identity module from Hermes
+5c81e1cf34d7259523ef28b81c25849f464b64de	2026-09-04	feat: port prompt_size module from upstream
+441bfd7c590d66d773d672c58c07a6e78299bf0c	2026-09-04	feat: port prompt_size module from Hermes
+36378e89e787d65a863d6195734a67ddf1459a83	2026-09-04	feat: port personality module from upstream
+6f622aa85ae56bab924f63a178de74c2052b8c55	2026-09-04	feat: port personality module from Hermes
+f315b0990db14e54ebb61b2cbf4da59c224e8a74	2026-09-04	feat: port agent_plugins module from upstream
+eaa75496fcf405244afe0a24c5e5a5c1253db6e6	2026-09-04	feat: port agent_plugins module from Hermes
+cef8cba7254983290eb98297d50e7a02842ef6db	2026-09-04	feat: port build_info module from upstream
+f7c919d8d6c527de33d857da150699450e9e65cc	2026-09-04	feat: port build_info module from Hermes
+5230075be01acf918373d7835a1a53cccb37c58b	2026-09-04	feat: port models cache subsystem from upstream
+454fc9b7763056409bece2fd5659e5934c62c481	2026-09-04	feat: port models cache subsystem from Hermes
+5c787e5743b3859c89af7cd21a97b595df71d077	2026-09-04	feat: port credential_lifecycle module from upstream
+c505ed2c66d9c475e8c3a525adc2f391023ac1c6	2026-09-04	feat: port credential_lifecycle module from Hermes
+1d5eed64cf2f34348238b721d4005950b48d3b5d	2026-09-04	feat: port doctor_live module from upstream
+e9d74738271fe9cc2a26782feff4893b3ef12e93	2026-09-04	feat: port doctor_live module from Hermes
+1bdde8ac01f989c6718ad705a153977a2ed2184c	2026-09-04	feat: port image_provenance plus init_command modules from upstream
+2883802d950b54f809152afb7676df85b03fda83	2026-09-04	feat: port image_provenance plus init_command modules from Hermes
+bba766336b1478c6da149fb19872e7c7233f1594	2026-09-04	feat: port context_switch_guard module from upstream
+b758714e51f5e38ba7b5d5cffd1ece3df11d1d04	2026-09-04	feat: port context_switch_guard module from Hermes
+b4dc8f477d80010d6e1967b24dadbba2ea46b48d	2026-09-04	feat: port approvals_suggest module from upstream
+1e5e2e3c1f0e776f99e1a8fef639cc8a9901b286	2026-09-04	feat: port approvals_suggest module from Hermes
+83635be03ae09ffccb287499395e926fbe46f951	2026-09-04	feat: port allowlist helpers into approval tools
+1844405b9aebe777ce7f003ff50228f20810b713	2026-09-04	feat: port allowlist helpers into approval tools
+4d8ab84e8851be37d5b5d067688f7912ce83416a	2026-09-04	feat: port home rewrite helpers into approval tools
+fa27af515890d214932cb0cc15e550e939cbd7be	2026-09-04	feat: port home rewrite helpers into approval tools
+ce878b75383d91a12c34ad66cc5077e50706cfb5	2026-09-04	feat: port approvals_test module from upstream
+9f8ec198bfb1c4aea9955e91567f54a24cfd5f2d	2026-09-04	feat: port approvals_test module from Hermes
+d427ac956894c2b47b6904d6e2ef67af14ea7325	2026-09-04	feat: port approval_transport module from upstream
+d30d458c0e396777557ce8af305e1abedb12bfb5	2026-09-04	feat: port approval_transport module from Hermes
+5adf1a763a0a984a4fc28e229b2be21648dfe2b5	2026-09-04	feat: port foreign_sessions module from upstream
+543e6edd460a0d946c60e5c8a175b704a35efe85	2026-09-04	feat: port foreign_sessions module from Hermes
+aceaf9d3b2b6a802ea15734660626de8e8a1c05c	2026-09-04	feat: port heartbeat module from upstream
+b3b0c07229302bbf77c0664e3a432a009f4df63b	2026-09-04	feat: port heartbeat module from Hermes
+d33cc414db3167b37025b85a51ff8d7e2817831d	2026-09-04	feat: port warn dropped write helper into goals
+1ad80b0e740e98e686a8523b28302876156e5636	2026-09-04	feat: port warn dropped write helper into goals
+9a72cbe3682ae78179696b8a4ed2cf24b69bf999	2026-09-04	feat: port fallback_config module from upstream
+450f2913fa16d984b5a083e1243f8b38947de306	2026-09-04	feat: port fallback_config module from Hermes
+f5e7527b4382f670cb80860381de5621344b05af	2026-09-04	fix: brand install repair strings as xavani
+2f81db9057fefc0baa0ed3d348f80d7f11445ca3	2026-09-04	fix: brand install repair strings as xavani
+3e2d6d05132874b448edf045246a1ebed11d0093	2026-09-04	feat: port focus_view module from upstream
+32ecfefe1ac1093441cdbf487ae1d9a207039ad8	2026-09-04	feat: port focus_view module from Hermes
+f21a326bbdb824e67a1f5484cdb991b7ab15356d	2026-09-04	feat: port gitlock plus archive_safe modules from upstream
+e60a470e5a35590c000289d92584765e10807857	2026-09-04	feat: port gitlock plus archive_safe modules from Hermes
+f95a4d216a2c9b39db9973c58405e01c9a0f44d8	2026-09-04	feat: port input_sanitize module from upstream
+a91f41f8c56f5fdfdb25a5dae6f926c62f35f239	2026-09-04	feat: port input_sanitize module from Hermes
+d0025a9209fa3fc1972c755f159b3668cdc1ddd8	2026-09-04	feat: port active_sessions module from upstream
+fb276699cd40ed5bae2e7c7cc1368d252d1b9f05	2026-09-04	feat: port active_sessions module from Hermes
+e0adc84a6ea4311022e1ab2a81e11beb445ba910	2026-09-04	feat: port approval_mode module from upstream
+7c40aca206933c02e9ee64d9c73001cad0eff7f0	2026-09-04	feat: port approval_mode module from Hermes
+627882d7aa34913f880a5c645daaf1aa884d64ae	2026-09-04	feat: port _startup_fast module from upstream
+584dccd8ed8d72876337b756e409b582e67b68ea	2026-09-04	feat: port _startup_fast module from Hermes
+e24ba957170312f028e1a6e4b7af9baa7ad0cffe	2026-09-04	fix: brand early recovery strings as xavani
+899db3696b238f543780866a4e98cefa1b4848ce	2026-09-04	fix: brand early recovery strings as xavani
+afde7c24cda82d8e42a86cd46515abf5760b8ca6	2026-09-04	fix: map install repair helpers to xavani constants
+840d7a1b2f4f6b0d1d6bb2eb74b9974bbe3541c1	2026-09-04	fix: map install repair helpers to xavani constants
+a3a2dff9568eb480d52d7a24aa85d24b7533c1c4	2026-09-04	feat: port _install_repair module from upstream
+e82dfa09356da6effe34adc35bb7eae0ca91a028	2026-09-04	feat: port _install_repair module from Hermes
+5ba1f8b549a9571ceefe27bd2fc1f9a2f769e660	2026-09-04	feat: port _early_recovery module from upstream
+276e36747c5b182289899d655ebbaf05d97755e7	2026-09-04	feat: port _early_recovery module from Hermes
+9bad859d286868635dffd62b5b2a992d04aa45e8	2026-09-03	chore(deps): Bump fast-uri from 3.1.5 to 3.1.7 in /website
+526f2b7a98b1cdc540aa17016fab11dc59029218	2026-09-03	chore(deps): Bump fast-uri from 3.1.5 to 3.1.7 in /website
+d5139fd3bb3b16081202cbfaa7173824e66c5091	2026-09-03	chore(deps): Bump qs and express in /scripts/whatsapp-bridge
+955f39d030c1b7a72bbd249284a7ec04e3d107dd	2026-09-03	chore(deps): Bump qs and express in /scripts/whatsapp-bridge
+786e43369b18c2189c40335191bfd85f1d027a82	2026-09-01	chore(deps): Bump sanitize-html from 2.17.6 to 2.17.7 in /web
+4485117b8622afe7750beccd846937fcf01d54a0	2026-09-01	chore(deps): Bump sanitize-html from 2.17.6 to 2.17.7 in /web
+e534b56d09cf560e170908244e5a22fd6c924fd3	2026-09-01	chore(deps): Bump browserslist from 4.28.2 to 4.28.8 in /website
+e4d08e4be909b693201cbe1da2f8d189d8a1b950	2026-09-01	chore(deps): Bump browserslist from 4.28.2 to 4.28.8 in /website
+0ecc0fbaa0b3619db57b2f84c9339c612e684878	2026-09-01	chore(deps): Bump tornado from 6.5.7 to 6.5.8
+d4b80d8245baae637ae0753d1b18e00e950e5f9b	2026-09-01	chore(deps): Bump tornado from 6.5.7 to 6.5.8
+8e3a4419619f1d53ba173cac38bc8d14a30611d4	2026-08-31	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 2 updates
+8670eae7a3dcddeb6ad3a00c768cc49e4fe42130	2026-08-26	chore: regenerate uv.lock for 0.3.0 version bump
+483d8a1f966ac1c3955cd6730ef510d6c6e141ff	2026-08-26	chore: regenerate uv.lock for 0.3.0 version bump
+6732b99249a80acbcfe2a1d25c61481aa12fe771	2026-08-26	test(hub): clear module-level parked state between hub tests
+c1b1b43c04da0a2a2b2183bd5dbbf2c6e8296915	2026-08-26	test(hub): clear module-level parked state between hub tests
+63fde05ec299ee355693e993fd966aac5b4c5e1f	2026-08-26	fix(explainer): lone words are complete answers, not truncated fragments
+3b1b9a77ca5c84399ca60ef52b91b625b13b59ad	2026-08-26	fix(explainer): lone words are complete answers, not truncated fragments
+cb3e417c664738da69df24320d513f90436d2ec3	2026-08-26	test: cover inline edit diffs, tool status line; fix test isolation
+ea03a3513b9e7d01e32c900ff6da60bcc6dca095	2026-08-26	test: cover inline edit diffs, tool status line; fix test isolation
+f6af0b768bfe27aaf83a2d8ac6e83db657cd969e	2026-08-26	fix: cwd-skills isolation, delegate heartbeat timing, journal counter
+add5bef9c1ea1695e8b2f3b39aca7a0842fd036c	2026-08-26	fix: cwd-skills isolation, delegate heartbeat timing, journal counter
+c809ee5700b85ff99f90676a4adef6b54e36c4db	2026-08-26	feat(cli): xavani new — local scaffolds for skills, plugins, providers
+41fdd3aac54ac8c42978918a05b3e57bc3c872e9	2026-08-26	feat(cli): xavani new — local scaffolds for skills, plugins, providers
+032ca6abe49e52a7cd050b722a8fcdec4f474be0	2026-08-26	feat(agent): hindsight lessons on turn end + watchdog lifecycle hardening
+44aae4f9826df8b79c8026e72724540c57fae7a2	2026-08-26	feat(agent): hindsight lessons on turn end + watchdog lifecycle hardening
+874141fbb208d1a085bd502194f0d4fe6452e19e	2026-08-26	feat(memory): wire turn_bank_interval config into agent init
+9b0e50c5aa4137d784c72adeaafc0e32d54a6599	2026-08-26	feat(memory): wire turn_bank_interval config into agent init
+b1fca55dfe568de52cfce3d6dce7a5ace6a3d250	2026-08-26	feat(api): browser-extension interop — profiles, skills, turn.v2 envelopes
+33eb15b11915c43450b738d3dd3b95bd12e1290e	2026-08-26	feat(api): browser-extension interop — profiles, skills, turn.v2 envelopes
+3e37069d31a5dbd122ecdda4404a4fa3e72b4258	2026-08-25	feat(compression): pre-compress transcript snapshot gate
+e58588ecca161e2de5a677d4ec81548985823630	2026-08-25	feat(compression): pre-compress transcript snapshot gate
+0947ed660d647e59a3dbffed5be94f4b6dd489d1	2026-08-25	feat(agent): ultrathink raises reasoning effort for the turn
+a53eb8c2d506d4dae8eeb0d972421fff0e0ab8d6	2026-08-25	feat(agent): ultrathink raises reasoning effort for the turn
+14ab4adacff46683aea435514b2d0f898adb585d	2026-08-25	feat(cli): fuzzy slash suggestions + /fresh clears system-prompt cache
+1714ca21c98b5e21ac2c6e43f09b246912ac7308	2026-08-25	feat(cli): fuzzy slash suggestions + /fresh clears system-prompt cache
+78fc66369da44665cf90b779b127abda33202dda	2026-08-25	feat(events): forward edit diffs on tool.completed SSE events
+88fb3b09ed28c46cdd6e968ff38af7125afff2c9	2026-08-25	feat(events): forward edit diffs on tool.completed SSE events
+3309ecf33c6e09efa7f823b907df09771817c0f3	2026-08-25	feat(cli): adaptive stream pacing — batch token deltas into ~60fps windows
+ff4dd46e16b288e1dd82791455c23bdaa69dd2b0	2026-08-25	feat(cli): adaptive stream pacing — batch token deltas into ~60fps windows
+e838cc3d6fd72706a4093c9a44cd99d8b9e2d95f	2026-08-25	feat(usage): surface session cache hit rate in /cost and /status
+08c2d112d491b2e7aa40902bb9d60526bfedf298	2026-08-25	feat(usage): surface session cache hit rate in /cost and /status
+0a2994647ff25678e846421d82dc3cd0de9ccfd9	2026-08-25	feat(agent): turn-completion explainer — agent never ends a turn silently
+56bd3a253a5d27274ad51748ba3abd9f888c02a6	2026-08-25	feat(agent): turn-completion explainer — agent never ends a turn silently
+284cf3a1eb71185c4b70605b007ada3a1af9c41e	2026-08-24	chore(actions)(deps): Bump astral-sh/setup-uv from 8.2.0 to 10.0.1
+e8d09d52946ba49bf3e5587eb0e2af913f02f7f6	2026-08-24	chore(actions)(deps): Bump astral-sh/setup-uv from 8.2.0 to 10.0.1
+855c3f2612bc72bad9dafee0895336ac766be596	2026-08-24	chore(actions)(deps): Update actions/download-artifact requirement to 484a0b528fb4d7bd804637ccb632e47a0e638317
+c8470347d0ef3b37f3a3e5f4aa8cf0236a0d9188	2026-08-24	chore(actions)(deps): Update actions/download-artifact requirement to 484a0b528fb4d7bd804637ccb632e47a0e638317
+9c709b643a3fb475a51afd0fa481f9150a2a2626	2026-08-24	chore(actions)(deps): Bump actions/setup-node
+0d326a87d499d94c874e946ef59e6a159b06b1ac	2026-08-24	chore(actions)(deps): Bump actions/setup-node
+3d956258cd0ca1828023ae8b5b5e4b3196964c8c	2026-08-24	chore(actions)(deps): Bump actions/upload-artifact from 4 to 7
+03d033bc239ad077825ac67d3aeaecdefcd9acdb	2026-08-24	chore(actions)(deps): Bump actions/upload-artifact from 4 to 7
+13626318e474f120218cfa00161eccd00418dcf8	2026-08-24	feat(tools): add agent-invocable checkpoint and security_scan tools
+a8d5abe8d9cdcbe0347c9618d68d2a528faa5630	2026-08-24	feat(tools): add agent-invocable checkpoint and security_scan tools
+eb0e72ff4fba7542b6c957797a82ec036aaa9ea6	2026-08-23	docs(website): reference pages for outstanding ledger, document generation, preview control
+59305a76bb7500a01abbc16c830aa2c0da65800c	2026-08-23	docs(website): reference pages for outstanding ledger, document generation, preview control
+89cc5cea65dd7970ab2419d2834203a91c3967db	2026-08-23	docs(planning): record v0.3.0 release shipped
+00059f9c2fd32681e07cf25ffd2703e713bc06ca	2026-08-23	docs(planning): record v0.3.0 release shipped
+aacc83c5347ba5b77b9795b8602bcd271f0c327f	2026-08-23	docs(planning): 0.3.0 session handoff — gates green, state recorded
+c9296a5bc36e48331e6049ba2d25a68ccde0dcf4	2026-08-23	docs(planning): 0.3.0 session handoff — gates green, state recorded
+5c0a6a25b9e16c23a9003cc8d7c6a040d64cdb54	2026-08-23	chore(release): 0.3.0
+d5b04febfafe6a97f6395694fb7788d66224b268	2026-08-23	chore(release): 0.3.0
+dbb294a1c18247c43730848f9846a00ab3c9b831	2026-08-23	feat(preview): agent-driven preview dock control
+38f6f0bacfd0c18279e06caf3fdfa7e2026d3335	2026-08-23	feat(preview): agent-driven preview dock control
+2c64e37375489051b52daca94e4a68fa06a834ff	2026-08-23	feat(docs): document generation tool with quality presets
+080f45689fbc0f539a5a82f8a005bf5680fd3c98	2026-08-23	feat(docs): document generation tool with quality presets
+048d25614a9b42c08742af5fa2d5b960f6fbd307	2026-08-23	feat(memory): outstanding ledger with /outstanding and /done
+3fa5fb7ec679194651a2e65944ebe26778f59dd0	2026-08-23	feat(memory): outstanding ledger with /outstanding and /done
+28baba47c6e6b01e40dafda05a3bf8eeecdf3454	2026-08-23	feat(todos): persistent todo store in profile home
+9ca92c5742a7e51c20880fb57a1efdb1aa0deb00	2026-08-23	feat(todos): persistent todo store in profile home
+db0958cc0f09e0576b924d34aa196b75f8f92e21	2026-08-23	feat(skills): registry sources, taps manager, parallel search, real router
+5f2f251d2defa50e8a355098380fe44326b77341	2026-08-23	feat(skills): registry sources, taps manager, parallel search, real router
+29613c62f9ad26385ce6e9e3ae400272adc0e25d	2026-08-23	feat(skills): real GitHub source for hub search
+87ad55f59403730b410e19fd5c50cbcca30df061	2026-08-23	feat(skills): real GitHub source for hub search
+98668d3faee2d7e20dc05a1d3d5182b92c2fe348	2026-08-23	fix(tests): align manifest + fast-entry expectations with 0.2.0
+6518a2996e476f8f22687bd6def65de3839f81be	2026-08-23	fix(tests): align manifest + fast-entry expectations with 0.2.0
+041ad07b5e6fb25b5e40ae12c5e4f829b49808d6	2026-08-23	docs(planning): desktop reversioned to 0.2.0, parity gate, post-release fixes
+d3cc250e3a32376853a2b77c4807d1494d2e5b7c	2026-08-23	docs(planning): desktop reversioned to 0.2.0, parity gate, post-release fixes
+69fb488fc3b3831a692b71d7db2dcf1ac24964ea	2026-08-23	fix: bump homebrew formula to 0.2.0 sdist; checkout main in refresh workflow
+1792e1aaa433eab0bd4f6a2794d9e7f4e899ac1e	2026-08-23	fix: bump homebrew formula to 0.2.0 sdist; checkout main in refresh workflow
+da54cce58fd9bd288fd7bba451ba32db1c7303fb	2026-08-23	fix: sync uv.lock with 0.2.0 project version
+e6938fb8c185103b8cb556e41c3e6a1cbb7499e8	2026-08-23	fix: sync uv.lock with 0.2.0 project version
+c88c062f34303ee070abfe2afa06dc0f5dbf0b46	2026-08-23	docs(planning): mark v0.2.0 release shipped, record release-state rules
+0a96124d7b1f6076c4cd510f100ea53e8f5e8b60	2026-08-23	docs(planning): mark v0.2.0 release shipped, record release-state rules
+d0c40bbf776d20448b26b8a6c5fb889c3b33410b	2026-08-22	docs(planning): session handover — 0.2.0 build-out end state, external blockers listed
+6bed0304710a1173df9affdba7e702a7515cbeaa	2026-08-22	docs(planning): session handover — 0.2.0 build-out end state, external blockers listed
+d81e10e73bb1a79ca4a5d143934779fecfa151bd	2026-08-22	docs(planning): session 6 ledger — ownership-blocked items cleared, external blockers remain
+079918101b6260e9b4f08433c9362d83bcbcf82b	2026-08-22	docs(planning): session 6 ledger — ownership-blocked items cleared, external blockers remain
+afe2f413c56daf57ffdfbc868207d13e9e238326	2026-08-22	feat(branch): fork at a turn boundary — /branch [name] at N
+400e14ad331aaabfd9c484dda0432afa6f068427	2026-08-22	feat(branch): fork at a turn boundary — /branch [name] at N
+a7f3459fbec8b435bc46ec94e5e1b67198cc7a7c	2026-08-22	feat(review): write staging wired into the live write path — /diff /apply /reject
+5ae424985a0ee89d88f4867585ff9ce9b484bb0b	2026-08-22	feat(review): write staging wired into the live write path — /diff /apply /reject
+18143e56968327638167784efc913df4b788d84c	2026-08-22	feat(director): read-only subagent enforcement via /director on|off
+cc8cb37d012bc7dfe5766c22577186704746b6a5	2026-08-22	feat(director): read-only subagent enforcement via /director on|off
+5f564d99dafa26bad4bf3140b6f1b583aba991d7	2026-08-22	feat(rewind): /rewind [N | hash] — restore files to a checkpoint
+89c216e65adfb124153ba98cdaea5e47815296d5	2026-08-22	feat(rewind): /rewind [N | hash] — restore files to a checkpoint
+607a154df48f4ece54cb7668c288dcf818a777e9	2026-08-22	docs(planning): session 5 ledger — judge fix verified in code, live confirm pending billing
+c403e94a10eb03f777188300d536e529a734eb52	2026-08-22	docs(planning): session 5 ledger — judge fix verified in code, live confirm pending billing
+4ddf3e778f218c4b93775dd27d98aa85860ec9c2	2026-08-22	test(bench): pack-derived eval tasks — meeting-actions, expense-categorize, triage-urgent
+50bde0f17f3714f8335e03282b8b48ff931dd610	2026-08-22	test(bench): pack-derived eval tasks — meeting-actions, expense-categorize, triage-urgent
+6ffe60610fca40ac331c576f5c94193eeda3a7cc	2026-08-22	feat(clipboard): copy last code block from a reply
+41864cad6e48abec43b58321eac1b00ee3dd1a43	2026-08-22	feat(clipboard): copy last code block from a reply
+9e6fe8a8d1ef1eb7f4c2b5dd3e0f8f801a4b0094	2026-08-22	feat(export): transcript to markdown with metadata header
+6f218cd1add84c7efbf4500ffabb0713a46e9a66	2026-08-22	feat(export): transcript to markdown with metadata header
+8f4b9f6a94aa86ffc780938e6e6d6a7477ccfede	2026-08-22	fix(bench): llm_judge model verdict works with reasoning models
+83cecb97f897d1132dbda6e79dc8962baf15fe2b	2026-08-22	fix(bench): llm_judge model verdict works with reasoning models
+66e677b34e6200e204f530493f084d5f119ca983	2026-08-22	docs(planning): session 4 final ledger — open items reduced to ownership-blocked set
+d5242cb5e760f19370816a91f56245e5ead49849	2026-08-22	docs(planning): session 4 final ledger — open items reduced to ownership-blocked set
+a67a2eb5e4b13e353515e9288aa5534ba9087fe1	2026-08-22	docs(release): 0.2.0 release notes with verification checklist and known gaps
+c7598343308c188238a1841980b8e0b688271d93	2026-08-22	docs(release): 0.2.0 release notes with verification checklist and known gaps
+7d2c822d965b852f3318075a870ba9591e6cc8fd	2026-08-22	test(help): codified help-text audit across all 85 registry entries
+2fc86143f0837d521206762c7cc0949f27f3cb8f	2026-08-22	test(help): codified help-text audit across all 85 registry entries
+c87707e7b0d855e8da11b77864e9df85d5ba1e07	2026-08-22	docs(website): permission modes, loops, eval harness, model roles pages
+55e5f10e35786f8677bd8d4b6662e612336f3969	2026-08-22	docs(website): permission modes, loops, eval harness, model roles pages
+c757adff09b9773f1ce571bafd69256f74595996	2026-08-22	chore(install): pre-create 0.2.0 data dirs on macOS/Linux and Windows
+f494edcd9923515a1c8a624a0922fe24808283b5	2026-08-22	chore(install): pre-create 0.2.0 data dirs on macOS/Linux and Windows
+8e21c6d49ba56d098486e07937fe45a5a6e1e260	2026-08-22	feat(cost): cost dashboard — per-session, per-day, per-model tables
+b0ad77b2d0e745c64911ff491b71679f2e1304df	2026-08-22	feat(cost): cost dashboard — per-session, per-day, per-model tables
+116078ce024436e4c5136b82f8c3250f6dc74235	2026-08-22	feat(review): staged multi-file change set — review before apply
+53849bded6cde0fc0d893d0f33365b5261557e2d	2026-08-22	feat(review): staged multi-file change set — review before apply
+634cb0a6e4139b48b0f43e49c9c004345f1053b2	2026-08-22	feat(skills): auto-load trigger conditions with audited evaluation
+7c733efbc7ccbad699533785c7e7b5924c7121a4	2026-08-22	feat(skills): auto-load trigger conditions with audited evaluation
+94a6db10c3fc5ff9b929979624068a6c17da048e	2026-08-22	feat(session): /fresh — rebuild provider stream state, keep transcript
+21ef814f6fd266f1b6f344a1fd9590478cc02f08	2026-08-22	feat(session): /fresh — rebuild provider stream state, keep transcript
+7cc48959acc76c5d8855103ea5ba3ba87155990d	2026-08-22	feat(scheme): pr:// issue:// skill:// read schemes
+9eafefb3b7bfe7deabff60246cb3fce60ecc3eb3	2026-08-22	feat(scheme): pr:// issue:// skill:// read schemes
+cb5172cb3e238549002cc3d98a42489f6ba9c175	2026-08-22	docs(planning): session 3 final ledger — release cut, open list for next session
+ab1b420912f8c29090832ed04d7dc80a19dcc42a	2026-08-22	docs(planning): session 3 final ledger — release cut, open list for next session
+9225bb9418512a7e5f5920fb200fcb80d985b57b	2026-08-22	docs(readme): 0.2.0 What's New section
+d39dfb7a53621f1985d6bbfe46de3b628e9182b9	2026-08-22	docs(readme): 0.2.0 What's New section
+b6de1702d9362ad58c6f8659101f51c20523fe40	2026-08-22	chore(release): version 0.2.0 — CHANGELOG, pyproject and xavani.py bump
+53d8177cb6e1fecbeb6cf13e44eb8bbad8ef0aa8	2026-08-22	chore(release): version 0.2.0 — CHANGELOG, pyproject and xavani.py bump
+539fe5ae36ef7e664d1f158dd2e5bd3d85ccc30e	2026-08-22	feat(packs): eight personal and business workflow packs (W8)
+f5a52ebbc1a5990eedbd42aaa8dc9ebdd864d9d5	2026-08-22	feat(packs): eight personal and business workflow packs (W8)
+4f85f6bbb1fbda52abaa1c7ba2a5b8de61748744	2026-08-22	feat(macro): deterministic /macro define/run/list/remove
+8e9087ecba9266ec76e0f658398fcb4d20e3c923	2026-08-22	feat(macro): deterministic /macro define/run/list/remove
+4816e7d47d27d01d3670ee0add5319e689c720c5	2026-08-22	feat(workflow): SESSION_HANDOFF.md generator with overwrite-safe writes
+4d20555ebf588dec4c5f233f0592579f2fe2e2cd	2026-08-22	feat(workflow): SESSION_HANDOFF.md generator with overwrite-safe writes
+0ac78eb4b2193456abeb1b97d4a0be483df6a549	2026-08-22	feat(memory): memory bank tools — retain, recall, reflect, learn, memory_edit
+b4b2255e94ae40794bd89713b0efbd48197d1605	2026-08-22	feat(memory): memory bank tools — retain, recall, reflect, learn, memory_edit
+0a6e634c2f7366ded0b592ee4a2e8936bd978dc8	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category filter, p95, flake detection, fingerprinted saves, leaderboard
+8b99d2eecf3b8544ac6da4f632f52f736ac84084	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category filter, p95, flake detection, fingerprinted saves, leaderboard
+5569ca281a94b6ffa8871b907b6e4187b5650d2e	2026-08-22	feat(rpc): NDJSON-over-stdio RPC mode with answerable tool cards
+7ac80d25449c32ad150a16eadae0845e8f5aee17	2026-08-22	feat(rpc): NDJSON-over-stdio RPC mode with answerable tool cards
+d560390249c6d5ed50ff3524efe4564a731fcb92	2026-08-22	feat(workflow): atomic commit splitter and cross-agent config importer
+a79f4fa8d732b0d6aa56cd8033a0f9b0fd7138b5	2026-08-22	feat(workflow): atomic commit splitter and cross-agent config importer
+80fc6f38a18c32e5dcb0f49c9b6bad99fe654154	2026-08-22	feat(ui): two new skins, strict skin validation, doctor 0.2.0 surface checks
+f03e2c844f0bc120ecd9a65718c4d8b0f6cc940b	2026-08-22	feat(ui): two new skins, strict skin validation, doctor 0.2.0 surface checks
+6ad7d1a6b934d07a738ad3f1083b47ec9b3643c5	2026-08-22	docs(planning): hub roster shipped — handoff updated, splitter next
+03444a018c5043dcd1a2f88c27e9204011b1e67a	2026-08-22	docs(planning): hub roster shipped — handoff updated, splitter next
+13f61b3bd283bced56adc04900093ea55a2d4bfb	2026-08-22	feat(hub): live subagent roster with steer, kill, and revive
+0df9edef1ef0a55a2457ac72caf6e63cdaf34c2a	2026-08-22	feat(hub): live subagent roster with steer, kill, and revive
+0e211b29a01fba31d91cc827040190eb111e9378	2026-08-22	docs(planning): advisor role shipped — handoff updated for hub roster next
+2e0338cefb27a0ff3ea5460672487fd850f9d1fa	2026-08-22	docs(planning): advisor role shipped — handoff updated for hub roster next
+739c0530bf5947dd20af1df68facf016c9741701	2026-08-22	feat(advisor): second-model reviewer role with inline severity notes
+cb528b3fdc2784c8283822126f23cd29a29ce769	2026-08-22	feat(advisor): second-model reviewer role with inline severity notes
+65788608508878a6c12651f9e209cce4367336f7	2026-08-22	docs(planning): watchdog loops shipped, gateway parity verified green
+4f88a5e6f1e5d25716a2a6f12aba9df9669c4939	2026-08-22	docs(planning): watchdog loops shipped, gateway parity verified green
+6a42d3e763d407bfa0a49c56ff84a74773636869	2026-08-22	feat(loop): watchdog loops on the cron scheduler
+87e1b32e102772d7e5c6a4737a323728b58a87c7	2026-08-22	feat(loop): watchdog loops on the cron scheduler
+039fb98b765d3cc4cb5ee09d1c30a3bce512e7ce	2026-08-22	docs(planning): session handover — resume instructions for 0.2.0 build-out
+f849dbafb73440ec45407ad02774c70fa1cba9bc	2026-08-22	docs(planning): session handover — resume instructions for 0.2.0 build-out
+2d902155ae2cd30a82e877a67db39168b275cfc8	2026-08-22	feat(ui): /loops list renders through the activity formatter
+608db2e70fee70defc9c608008d85c29cdc22133	2026-08-22	feat(ui): /loops list renders through the activity formatter
+ed2d34ad40488ebfe1d3e921de7127758cc1c23f	2026-08-22	docs(planning): handoff — activity formatter rollout started
+2f7c0d199adc0265fec8bf59375bfe58fe865ee6	2026-08-22	docs(planning): handoff — activity formatter rollout started
+32d796ef3d25557def8058dc5072b89d8ebc3a54	2026-08-22	feat(ui): activity lines in /eval and /eval-loop output
+92bbb103780836bd6d0805826c2b75431246a434	2026-08-22	feat(ui): activity lines in /eval and /eval-loop output
+c083f9f056539f5e00df8ff0f939f787a2031277	2026-08-22	feat(ui): activity-line formatter — upstream-style gutter, icon, verb, target, duration
+34db2bfb8886d840fda96e7a2406efcabc693301	2026-08-22	feat(ui): activity-line formatter — Hermes-style gutter, icon, verb, target, duration
+bae3639371684d9facdb1266296be20624976fe1	2026-08-22	docs(planning): handoff — conflict resolver shipped
+781779106b8ace59cc41337c5e155631e7935ab4	2026-08-22	docs(planning): handoff — conflict resolver shipped
+961a09890c82aff892e79d4cbac493d72cf3b72e	2026-08-22	feat(merge): conflict parser and one-strategy resolver (ours/theirs/base, diff3-aware)
+05c18b92342b68f37d0f42580cb3a558c2c18275	2026-08-22	feat(merge): conflict parser and one-strategy resolver (ours/theirs/base, diff3-aware)
+73dcc762ca67cd52c5334a14ee9da0a9fb0b6ddc	2026-08-22	docs(planning): handoff — magic keywords shipped
+1dee08144db257dd4e8217c90b8b031c3dfbfb81	2026-08-22	docs(planning): handoff — magic keywords shipped
+61c56b163ab7e767fd8458483ace84b5d276106c	2026-08-22	feat(prompts): magic keywords ultrathink/orchestrate/workflowz with prose-only detection
+a39fa0476608e8985f088887badc0b2f350a8de8	2026-08-22	feat(prompts): magic keywords ultrathink/orchestrate/workflowz with prose-only detection
+35e0bcb5b7c4c627283a41d7c1a83690c46bfa4e	2026-08-22	docs(planning): handoff — loops prune shipped
+121a870a28143dc182e3bbb5af6b12218af13c2b	2026-08-22	docs(planning): handoff — loops prune shipped
+17ff08f757f11b7bdec2e2147a850bce7a8232d4	2026-08-22	feat(loops): /loops prune housekeeping — remove finished loop specs older than N days
+df4dc8e09eea9f30a72e1fa5f93b32cdc7df9821	2026-08-22	feat(loops): /loops prune housekeeping — remove finished loop specs older than N days
+120e321d79b564bf4725bb7d1a6c65ec6b5b2b22	2026-08-22	docs(planning): handoff — /eval-loop shipped
+ccdbf0063bbc63b72d5b9b08a096a61d4578643c	2026-08-22	docs(planning): handoff — /eval-loop shipped
+3ef2f28d0275d68fea1b7c251fc990299791338b	2026-08-22	feat(loops): /eval-loop — rubric-scored iterative refinement until threshold
+94f37b34851fb2f9682b3291eac74d6e8b377789	2026-08-22	feat(loops): /eval-loop — rubric-scored iterative refinement until threshold
+992646d6e5f28f118b1e04a678f0062e5c694639	2026-08-22	docs(planning): handoff — /eval shipped
+b5a088882dc34e220a0367630fb398cb96a81db4	2026-08-22	docs(planning): handoff — /eval shipped
+ba9ff86f158fb2512235ea17bd293f7d597b55d2	2026-08-22	feat(cli): /eval command — run the task benchmark suite in-session
+a79032d4271e132bcc2c9864abd892123815acde	2026-08-22	feat(cli): /eval command — run the task benchmark suite in-session
+6f9994db512d45734b9b8b3a10963d4feceacc69	2026-08-22	docs(planning): handoff update — loops v2, verifiers, regression gate
+5704a0d5eeeeebb51bb922b41a5c5d61a5ddf7ca	2026-08-22	docs(planning): handoff update — loops v2, verifiers, regression gate
+98e796edae8e04f69fb05a920610c5e9983e70a8	2026-08-22	feat(bench): regression gate script — fails CI when median time or cost-per-success worsens >10%
+a891c7fe9ac8067bd78e47f8912754decce88f50	2026-08-22	feat(bench): regression gate script — fails CI when median time or cost-per-success worsens >10%
+23beadb00267bd6c236d41597a2a3b5bd9c47aba	2026-08-22	feat(bench): grow task suite 6 -> 20 across coding, extraction, summarization, planning, file, business categories
+c9718bdf403a9f8abd532c7a16e3e645592b7a25	2026-08-22	feat(bench): grow task suite 6 -> 20 across coding, extraction, summarization, planning, file, business categories
+6cfbfdf98cf166e9dbf0e18d578cc72a224411c2	2026-08-22	feat(bench): jsonschema, pytest, and exit_code verifier types
+afe916636c713fcfcf8e15a69d7bce6ba9ee8356	2026-08-22	feat(bench): jsonschema, pytest, and exit_code verifier types
+2cda890e457a19b632be8cc6bf23b72cdc9f5b31	2026-08-22	feat(loops): eval loop with scoring threshold, runaway detection, nested-loop depth guard
+d9dc1db4a169a5006c2d073c6a05b04685852e89	2026-08-22	feat(loops): eval loop with scoring threshold, runaway detection, nested-loop depth guard
+f2b52f69a67c8c87150249703b808a0f4e858fd1	2026-08-22	docs(planning): 0.2.0 progress log + session handoff
+e08b9cc6854093726b44bc5f004f80f709eb0d52	2026-08-22	docs(planning): 0.2.0 progress log + session handoff
+e0f9c0020d6f67d847ec7ba1db5c7cdd878152f7	2026-08-22	feat(loops): persisted loop engine with /loop and /loops — stop conditions, failure-note carryover, crash-safe passes
+3bb9c41c42a8437a0a0ad99026eeebec82e3fc08	2026-08-22	feat(loops): persisted loop engine with /loop and /loops — stop conditions, failure-note carryover, crash-safe passes
+b80ce08914d4844122a32669e44e6ed8e9f7464a	2026-08-22	feat(router): named model roles (default/smol/slow/plan/advisor) with config overrides
+afa800b0fa6c639b1fa467bea81fb546629769ce	2026-08-22	feat(router): named model roles (default/smol/slow/plan/advisor) with config overrides
+b213bbfbac85ef3e058335971a4267f943c30105	2026-08-22	feat(tools): session-scoped dry-run mode with /dryrun toggle
+dbae188de9aa89562cabb782c658db8cc7b780fb	2026-08-22	feat(tools): session-scoped dry-run mode with /dryrun toggle
+fe5d34a22dd60eacf86146e6a8fac8c156998fa3	2026-08-22	feat(approval): batch preview — one approval covers all dangerous commands in a turn
+4993da53852f79ad12640dc9bf8b80ea584bac50	2026-08-22	feat(approval): batch preview — one approval covers all dangerous commands in a turn
+68f142adfe9bdc853b10f933cd366b6db5511152	2026-08-22	feat(cli): /revert and /permissions commands; gateway menu curation for Slack 50-slash cap
+8ff162a447ac6aa50ce03306e93c3b863f34eda7	2026-08-22	feat(cli): /revert and /permissions commands; gateway menu curation for Slack 50-slash cap
+e0898a2109cda2b1e156565474e9f7fc66fb610b	2026-08-22	feat(tools): write undo journal with rollback for write_file tool
+0202cfa057a44f6a5a42ac5aae000f6cb07db821	2026-08-22	feat(tools): write undo journal with rollback for write_file tool
+a9240d5c4938a32329a5f470183efe6de81ee039	2026-08-22	chore(actions)(deps): Bump actions/checkout from 4 to 7 (#96)
+f441a2db50360f9856b8293d5280c65426a7e49d	2026-08-22	chore(actions)(deps): Bump actions/checkout from 4 to 7 (#96)
+62ca355ede51b9a9905ba2f163ba50f12997b83e	2026-08-22	ci: raise Windows test timeout to 150 minutes
+e735c294ec7e658736ebb230aeb7fb82199a473b	2026-08-22	ci: raise Windows test timeout to 150 minutes
+a4537ee633c3e0a722303ecc1d30494e7c52dcb6	2026-08-22	feat: point all docs and tooling at enternovate.co.za/xavani-agent
+cd3207353a719817c0047fe3288f610961bbf7ba	2026-08-22	feat: point all docs and tooling at enternovate.co.za/xavani-agent
+915c57308d3e74dd4f350f2d2520c8aba16febbb	2026-08-22	fix(nix): refresh tui lockfile hash after nanoid bump
+8655c1c464582701e704ff91843baaf2d7ab1269	2026-08-22	fix(nix): refresh tui lockfile hash after nanoid bump
+040ce88c1d23b8e76d3ba451cd1d54f0b8c9873d	2026-08-22	fix: bump nanoid to 3.3.18 in ui-tui (CVE-2026-67213)
+2a00bc3bc646d3df433ea1cb1e13d438462d9971	2026-08-22	fix: bump nanoid to 3.3.18 in ui-tui (CVE-2026-67213)
+5548e41c03a7bcf5a911b9e999981701f718fabd	2026-08-22	ci: raise Windows test timeout to 90 minutes
+075cf0138d14ac4664fa17cd0656386eafe1c579	2026-08-22	ci: raise Windows test timeout to 90 minutes
+a2a00480ac3bfa0f8a211849e868b0a7171853d7	2026-08-22	fix: force js-yaml >=4.3.1 override and stub davey in voice tests
+86a31b7c54c2d16196eb345dbe1ee64c889edaac	2026-08-22	fix: force js-yaml >=4.3.1 override and stub davey in voice tests
+3bc7fb850e2cb95d577bbbc75a19fe62f6e2b6e8	2026-08-22	fix(nix): refresh npm lockfile hashes after dependency updates
+e9c7adfd6986ff20b6a3c5f3e5a13bc026b9e2f3	2026-08-22	fix(nix): refresh npm lockfile hashes after dependency updates
+af9ba40ad2da065f4bb40fd781972e29151e63c5	2026-08-22	chore(deps): Bump js-yaml, @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/theme-common, @docusaurus/plugin-content-docs, @docusaurus/utils and @docusaurus/utils-validation (#99)
+f64a2e47884b0b5b75b3e3c219ac0fb6699753da	2026-08-22	chore(deps): Bump js-yaml, @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/theme-common, @docusaurus/plugin-content-docs, @docusaurus/utils and @docusaurus/utils-validation (#99)
+688188a6336993e3ac95264258bddfa96ee50d15	2026-08-22	chore(actions)(deps): Bump actions/setup-python from 5 to 7 (#95)
+02de51e19f056399d47c2dac8cab9e0996b495a6	2026-08-22	chore(actions)(deps): Bump actions/setup-python from 5 to 7 (#95)
+0f69a8327618eced0fc1b83897e0a80984a30021	2026-08-22	test: give custom-endpoint parity agents an explicit model
+1754be4ba6192d0fd712f9a4a09c9eb86fc52339	2026-08-22	test: give custom-endpoint parity agents an explicit model
+9b3e452b88f69a4123544fb649d7a9c4bd61f827	2026-08-22	fix: patch vulnerable transitive deps (nanoid, js-yaml, h2)
+de1b118d3f869d6eca96d77f1676641fd108602e	2026-08-22	fix: patch vulnerable transitive deps (nanoid, js-yaml, h2)
+fc210f3a75dd37a54cb14ad0e9d0edfbf660b318	2026-08-21	chore(deps): Bump js-yaml, @docusaurus/core, @docusaurus/preset-classic, @docusaurus/theme-mermaid, @docusaurus/theme-common, @docusaurus/plugin-content-docs, @docusaurus/utils and @docusaurus/utils-validation
+b0c8c472470b032946b81e38d03d09f4c4e043f8	2026-08-21	chore(actions)(deps): Bump actions/setup-python from 5 to 7
+3f450bc76fa4505d582fc067727bc36341575e4f	2026-08-21	chore(actions)(deps): Bump actions/checkout from 4 to 7
+3e3eb40e1ad897fd4683a6a095332884b319393c	2026-08-22	chore(deps): Bump mermaid from 11.15.0 to 11.16.1 in /website (#92)
+8c2f2f1a1b95b7d023d509ae8dded7354253afd7	2026-08-22	chore(deps): Bump mermaid from 11.15.0 to 11.16.1 in /website (#92)
+cfae10a4e3ea20bcba21f57276650ccea4f02bc8	2026-08-22	chore(actions)(deps): Bump stefanzweifel/git-auto-commit-action (#94)
+ed33ec7664fedb4d3bd7671324fc0c582c2b00ac	2026-08-22	chore(actions)(deps): Bump stefanzweifel/git-auto-commit-action (#94)
+cd2754c08ba3ec72980fda76c45fead1f5635a16	2026-08-22	chore(actions)(deps): Bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml (#93)
+5681e69d625cbf8766f4ddae92dae2df72d1cb99	2026-08-22	chore(actions)(deps): Bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml (#93)
+1085a143832efb825fbc0aa1a90056df2c7afa76	2026-08-22	chore(actions)(deps): Bump actions/setup-node (#97)
+acb4b94aa485d246fbdd98621681bc5bf91c701d	2026-08-22	chore(actions)(deps): Bump actions/setup-node (#97)
+2ae2d2a32176f63da0961374b453034829802d9d	2026-08-21	fix: verify Nix config command directly
+54bfea6682cbe6723295f375e39c36a76db1a523	2026-08-21	fix: verify Nix config command directly
+fffb54d37e1363a50e8b39663eaf61b73cdd9251	2026-08-21	fix: make Nix CLI help checks pipe-safe
+d2c8f232e394fcbc717fa9d5bd23a274b47b7ae4	2026-08-21	fix: make Nix CLI help checks pipe-safe
+6db60cc54e8f276c4154faa6dfcdc36e41040d41	2026-08-21	fix: repair release benchmark and lock checks
+d3f050082eb7f03512b01bcba684200739cecf74	2026-08-21	fix: repair release benchmark and lock checks
+42d32664ced6d91dea79becf7567033919fb0f6a	2026-08-21	fix(nix): refresh npm lockfile hashes
+ed467f61bd09bfbd7904fee012d095d02475fbf4	2026-08-21	fix(nix): refresh npm lockfile hashes
+0923a2b1ba1b13c8a2c7ff41006287afb9b95602	2026-08-21	fix: preserve flat skills sidebar during site generation
+98fef0a08e85e1eb88a4bac3ce91c7908c907e91	2026-08-21	fix: preserve flat skills sidebar during site generation
+abb15203274d493d4461cb1c76629ac0a3c4a3af	2026-08-21	chore(deps): bump js-yaml from 4.3.0 to 5.3.0 in /website
+c660d95b73d718f71f87de26f69819daf1b323ef	2026-08-21	feat: release Xavani Agent 0.1.2
+e737497d23bbf2c8e1ab23d417127ef7bee7fee7	2026-08-21	feat: release Xavani Agent 0.1.2
+7b9357f1ba3f1fea9489237766a45b8c07d2de34	2026-08-13	fix: persist turn bank fallback progress
+1af70489e1d9f33d0140754f1b2d6af3f5e4df6c	2026-08-13	fix: persist turn bank fallback progress
+dd06f7d8574d860a015006ba0d678a352a80624b	2026-08-13	test: separate hindsight unit and integration markers
+e7f6b69124bb19585e0b4f3f1494ea666ee5b941	2026-08-13	test: separate hindsight unit and integration markers
+49398a1fb44705ca35844f56bc69779379df6607	2026-08-13	fix: prevent turn bank fallback restart duplication
+2b158d48e0b3ab98c1dd9d08c869534250e4068b	2026-08-13	fix: prevent turn bank fallback restart duplication
+7c78c95572164e631ad0c7dca79f68865825dc9b	2026-08-13	fix: keep blocked API watchdog tracked
+4fd300a943eb87228739fe77c6fed4afd0f2e78e	2026-08-13	fix: keep blocked API watchdog tracked
+fc653fdb24f2d0a849793e884b69148cdcbd6a46	2026-08-12	feat: contextual /help
+9028877d1efa0df94e382c6953645f6cd1c9f81a	2026-08-12	feat: contextual /help
+149f8d33cf7317e4b392e29b22b81a3b0ba0e96d	2026-08-12	fix: preserve memory provider turn ordering
+66bed153aec6321706342dd7fba4eeae8c54626b	2026-08-12	fix: preserve memory provider turn ordering
+d14118a163949d2240b766c720374b175b996eb9	2026-08-12	fix: support positional approval callbacks
+3ba1b43e6b4223fea856a9cc271c61d0b41a7825	2026-08-12	fix: support positional approval callbacks
+fb3fed8b7f95a393c9140a109f0abc7519006178	2026-08-12	feat: discover cwd .xavani/skills
+626fec5e713a766b97ca4709f5513fb3e365ebeb	2026-08-12	feat: discover cwd .xavani/skills
+c3ef3ca1d6d8e1f6171d3fc10a7d544f0529db1f	2026-08-11	test: memory recall precision benchmark
+58f655d1899aaf71ecbc443d840181a586642480	2026-08-11	test: memory recall precision benchmark
+1086069b0c167af9a3c352f7d3c01499cfd0e42c	2026-08-11	feat: recall memories into the first turn
+42aa9c754bec191f8e0a95efafde455fc68b6809	2026-08-11	feat: recall memories into the first turn
+ffbc5bdc63aa47b8be90536b2332d3115631f543	2026-08-11	perf: parallel default for read-only tool batches
+6a45990d74a91a960c76d642a97e37466b12d34e	2026-08-11	perf: parallel default for read-only tool batches
+465bbac768288db96397e27dd3643b2c6b73d091	2026-08-11	feat: first-class /plan mode with read-only enforcement
+408062e7e0d47c5fcb6dddc579004950ae0ab05e	2026-08-11	feat: first-class /plan mode with read-only enforcement
+6369829ef19f3c3c0a23ab93420bfc05c03f6535	2026-08-11	feat: doctor version check against PyPI
+470f37de6d008a5158903e7702e2d15700e69b1d	2026-08-11	feat: doctor version check against PyPI
+56a160aa1d5667f422f082814712a18b4a2f7319	2026-08-11	ci: nightly channel with promote workflow
+716363c737635ea36df537e86c3f26585dd8a6a0	2026-08-11	ci: nightly channel with promote workflow
+19d2ff7edf8a1582a8f01a822d0c6f9572fb67dd	2026-08-11	feat: show approval reasoning on approval prompts
+670dac45e07602e3c74b1257b20ec01fecf5ddb2	2026-08-11	feat: show approval reasoning on approval prompts
+1f2a11d8e905596b27a1b8cb06876708f3c2c954	2026-08-11	feat: first-run setup wizard auto-launch
+f870fad2192f087eeabce0432ee44419cde13718	2026-08-11	feat: first-run setup wizard auto-launch
+c2b231c6b9441d0d8cd670ec34461486dde5ebc6	2026-08-11	fix: compaction eval bounds for fact counts beyond city list
+afb3b56e693a9e497fcc6f2972d1997f308ddda1	2026-08-11	fix: compaction eval bounds for fact counts beyond city list
+d96c8a4ca065a9bc60ab7904ff1cbb6e38307cdf	2026-08-11	test: split unit/integration/e2e markers
+0ed8bdc3d5146130f631d251d5aedae1b6090920	2026-08-11	test: split unit/integration/e2e markers
+e29832cb15c5f6afe3d9f2e1e6c2edc7a9868314	2026-08-11	test: compaction quality eval harness
+b3ff76e07dfe2d19a7e70840dd0b597d9a15aa53	2026-08-11	test: compaction quality eval harness
+62f4e9b1d48f89ae2a1ac7539e896e35da191871	2026-08-10	test: accept registry validation wording in error contract
+e94d7a6027e01699f68edbb0bd7fe374818ea562	2026-08-10	test: accept registry validation wording in error contract
+dab989cafdb586c74041e62bd8c295c97d317014	2026-08-10	fix(memory-cli): graceful corrupt-store diagnose; --memory-dir shadowing
+9e7e1cfa532078de4454b4680544009fd5b1ae71	2026-08-10	fix(memory-cli): graceful corrupt-store diagnose; --memory-dir shadowing
+280b72ed4ec066e65107d119bf6795177128cef9	2026-08-10	feat: fuzzy slash-command matching with confirmation
+ca7aa311125dda7baf5207ba2e372b6f8340c324	2026-08-10	feat: fuzzy slash-command matching with confirmation
+f2e329477175c06b215ac72435a9250d4173b284	2026-08-10	feat: /compact selectable levels
+94895684b562e1c4996d43970ea8e74ba3dfb2a1	2026-08-10	feat: /compact selectable levels
+2bfe472fff95543b1394807e70322b5a5ad9937c	2026-08-10	feat: FTS5 memory search backend and memory CLI
+643531763fc382f78a2c56de1ce14aa79bdc545c	2026-08-10	feat: FTS5 memory search backend and memory CLI
+a34aa28066a28680b23d6503813dfaefaf4d9539	2026-08-10	fix: parse Retry-After (seconds or HTTP-date) in 429 backoff
+b8c23fb3a4d3f758d8a7e837a221c39a71dd56a0	2026-08-10	fix: parse Retry-After (seconds or HTTP-date) in 429 backoff
+9abccc5ab0a2a2094fb1027252c9fb27fed959f2	2026-08-10	feat: validate tool args against schemas at dispatch
+1cab3bdb3c7847b599a0c360817cb4879dcb450c	2026-08-10	feat: validate tool args against schemas at dispatch
+d3ab6920644169771c1bf1e5f4f377f87dad48d6	2026-08-10	docs: provider quirks reference table
+d869613ba31e3af171774f63c55ab73378cd7a7d	2026-08-10	docs: provider quirks reference table
+12985a09c26f335dbdd960f0a503544929cb9cfc	2026-08-10	feat: shell completions generator
+b11e212ab58bdfdb49338a0244b40a72045eba0e	2026-08-10	feat: shell completions generator
+9d141c57e7fa9808befbd31f7ec22501cf371eee	2026-08-10	fix(code-exec): read_file stub full param in _TOOL_STUBS (drift guard)
+8f2a342ef8d3ec7b7749a76970a3819172fd0211	2026-08-10	fix(code-exec): read_file stub full param in _TOOL_STUBS (drift guard)
+02d07c1c811e04a31383f54ad6ff6697039ec9c6	2026-08-10	fix(code-exec): add full param to read_file stub (schema drift guard)
+4120e4e391952df92def2903667ff5f4f85fda0d	2026-08-10	fix(code-exec): add full param to read_file stub (schema drift guard)
+3635352cdd09faa63a571bf0f89e30a910757a83	2026-08-10	chore(actions)(deps): Bump actions/setup-node
+929fcb6b9a95ab2cd5d2d9ae3fbe937613532d86	2026-08-10	chore(actions)(deps): Bump stefanzweifel/git-auto-commit-action
+5393fd921b566407b9a2e9147393171d40b87ef6	2026-08-10	chore(actions)(deps): Bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml
+afe44d6e95c0471b0020114cf6ec72c54c22838b	2026-08-10	fix(read): unterminated-file line counts; lock one-shot contract tests
+d877dcbbc9d82d28c95b82b8a79e9114b67fc103	2026-08-10	fix(read): unterminated-file line counts; lock one-shot contract tests
+16689a15f9319b26c0e64bb1fd9cea49b1dffb5a	2026-08-10	fix(edit-tool): invalidate fs scan cache on writes
+aafd1bcb5f51795db0bb94b218d117f02e63f03d	2026-08-10	fix(edit-tool): invalidate fs scan cache on writes
+1422daf0eb9789cbf439b58aee5b36d3cfa4f3de	2026-08-10	perf: fast --version/--help entry path
+3fc23629a9dde63f64c12bcd448ba77dbd1bfa27	2026-08-10	perf: fast --version/--help entry path
+709014c87760bdbe2b9273e1006cacd83813680a	2026-08-10	perf: ripgrep search path; wire fs scan cache into file tools
+67f292b312e38f88510e13473e7b49225d67745c	2026-08-10	perf: ripgrep search path; wire fs scan cache into file tools
+119853e5a7bf36f4a567bacc67e308e7858656d4	2026-08-10	feat: show provider cache hits in /status
+4d9c293e9a1db3c72580c61908a8f247096e8644	2026-08-10	feat: show provider cache hits in /status
+1c9b120379d17239bbf16097f4a2524966a3a7a9	2026-08-10	feat(read): tag header, summarization, and elision footer
+5bed603652b74256c266bb39924e9b7bf0c1e8c0	2026-08-10	feat(read): tag header, summarization, and elision footer
+49296374e2fa7390245738e9f3b0e1e2112b57be	2026-08-10	perf: lazy-load session history (tail-first)
+e96870177be5eb1cefe9ae83580c6fc7590d2a2d	2026-08-10	perf: lazy-load session history (tail-first)
+2bbf2d9a66b60ac1dade141db11a528c50b66cee	2026-08-10	ci: edit-format benchmark gate
+643386ad41e788fd7d13597aca4efadf3149a30a	2026-08-10	ci: edit-format benchmark gate
+c499c73272ced3cc7e166b2aa3c6121602a397fd	2026-08-10	test: adapt CLI mocks to lazy AIAgent import; extend modal toolset expectation
+53ec5f14c6a742e5a46961d2eedcfc06436c1ca4	2026-08-10	test: adapt CLI mocks to lazy AIAgent import; extend modal toolset expectation
+b6961617aff542eafe8750f3fc761e5a09f50411	2026-08-10	fix: never execute tool calls from truncated assistant messages
+bdd356fc62e00527ebdd0538bf5ddc616371630b	2026-08-10	fix: never execute tool calls from truncated assistant messages
+2f94219f884726ea4a3e7d87f97195ea13503e19	2026-08-10	ci: append-only manifest guard and black-box CLI contract tests
+d0295c503fba67e0a7396218c11db90110d7aa95	2026-08-10	ci: append-only manifest guard and black-box CLI contract tests
+547da767e241cd73a52746cb65de42712a281b6b	2026-08-10	test: faux provider harness for loop tests without API keys
+77f31fb88b78abc0f81f9e8962f3d1c3b8c1157c	2026-08-10	test: faux provider harness for loop tests without API keys
+af58aceddef943b5537c370c627d95f76b6a8209	2026-08-10	docs: pre-generation invariants and git discipline in AGENTS.md
+85273572d07391ede10ceb53866c54943ce0f594	2026-08-10	docs: pre-generation invariants and git discipline in AGENTS.md
+bf89ef8914bcec1b15172092d5760defc04d139e	2026-08-10	ci: regression test convention and lockfile commit guard
+8f733b66385c5a398a3f03765738f5f39c1ddd4c	2026-08-10	ci: regression test convention and lockfile commit guard
+d4ff153adf31f26d94f6ab04d5b19bfbfe1ea0e3	2026-08-10	style(cli): agent terminology in personality presets
+51770295e71c2afcab71b5333f1f2b5f4abf0f9b	2026-08-10	style(cli): agent terminology in personality presets
+925e758882e78daf47641b091ba8de03fc274723	2026-08-10	docs: dark-first theme and agent terminology pass
+139a82df6bff4cab24dd0fad635a8703282bcd5b	2026-08-10	docs: dark-first theme and agent terminology pass
+9303ab3a794775360729ceaf7afb8d1e472bfb17	2026-08-10	docs: flatten docs IA to task-page structure
+d54a3e3f9587f8f063edbb51b345f56e1e2951ac	2026-08-10	docs: flatten docs IA to task-page structure
+47d682160642a7570a364e151b22c230bcb992de	2026-08-10	docs: auto-generate per-tool reference pages
+83c994a37589704ae0dbab2c7291d48a8d6c9dab	2026-08-10	docs: auto-generate per-tool reference pages
+3aacc898efb465c7826e22272d7de22cad966e76	2026-08-10	fix(edit-tool): MV moves source; type-check replace args; local-backend guard
+df83498ad267876d8314866e7885ff7281e3bfef	2026-08-10	fix(edit-tool): MV moves source; type-check replace args; local-backend guard
+dd9bb41fdccc4a8347b2dc73033a96b37c6e3918	2026-08-10	fix(hashline): recovery off-by-one and stale-range bounds; defer guard recording
+4729608edbe788328a2a42828ad4d39349ddb436	2026-08-10	fix(hashline): recovery off-by-one and stale-range bounds; defer guard recording
+45dc6c079b2207ddcd1943aec9174a7fe72ca97e	2026-08-10	feat: streaming edit preview for hashline
+1cb1d3b200006529e348e1dab062c9b6e6b900d8	2026-08-10	feat: streaming edit preview for hashline
+b5cd006a29eb65c37556cac75123829084ad2f4e	2026-08-10	test: edit format benchmark harness + baseline
+b819fc395b330bf20dfd787786fbf2d1e16e9cdc	2026-08-10	test: edit format benchmark harness + baseline
+92e8d256172bb41831abf3c5bbe9c03e852ed01c	2026-08-10	fix(edit-tool): fresh-tag guidance covers recovery errors
+478ac96afc476f1501435c3c3857fd5bc241bb3b	2026-08-10	fix(edit-tool): fresh-tag guidance covers recovery errors
+52acd85dd081afda82a84685a1ca8db3a2b304b9	2026-08-10	feat: hashline stale-tag recovery and no-op loop guard
+1dd4874b0cdadfdf9dd58883936e29ce2b91823d	2026-08-10	feat: hashline stale-tag recovery and no-op loop guard
+7e84a736a9959fa7592519b547740566b41ff703	2026-08-10	fix(edit-tool): file-safety guards for replace/hashline; first-edit tag guidance
+3fd3dd21c0fd291154326ab8ac43384a59c6df91	2026-08-10	fix(edit-tool): file-safety guards for replace/hashline; first-edit tag guidance
+0826a48d974318737ac3638e55fff052b4c93213	2026-08-10	fix(hashline): tsx grammar for JSX blocks; fence-aware markdown heuristic
+77ea8d9c7bb3d57e3fd128d9e68dfe96914eeef3	2026-08-10	fix(hashline): tsx grammar for JSX blocks; fence-aware markdown heuristic
+965e328a12d68abc6907578322e358e2b734d333	2026-08-10	feat: edit tool with hashline/patch/replace mode selection
+8627dd3982fafdc0ea5fd8649ea7ba0506de0a73	2026-08-10	feat: edit tool with hashline/patch/replace mode selection
+d7860643fcd7cf38cd1d8ed0b3eebfd9274daba2	2026-08-10	feat: tree-sitter block anchors for hashline block ops
+e7f5629fea4aa16e8510e050e982161fcb69ce11	2026-08-10	feat: tree-sitter block anchors for hashline block ops
+a56fce1b1ab42bf842ae405ecb7abf53aec11b46	2026-08-10	fix(hashline): tuple bodies; correct PUT-header error messages
+74b29fe2d8d39ee2a0119373fbc217f11ac99e3c	2026-08-10	fix(hashline): tuple bodies; correct PUT-header error messages
+c263044c304995b933fd9730142e15455ca40e97	2026-08-10	feat: hashline apply engine with fail-fast validation
+619646a15a7b150f053e9c54fbb4f8101f6df8f2	2026-08-10	feat: hashline apply engine with fail-fast validation
+b9f1d472b63b4030497d75c04835a6e206fc419c	2026-08-10	fix(caching): enforce <=4 breakpoints in tools-block marker path
+06246ca030c795b00cd9671d5a3c8010e959da2b	2026-08-10	fix(caching): enforce <=4 breakpoints in tools-block marker path
+159334ccb50838d60c5ae8a87b6acda0563421f1	2026-08-10	feat: hashline snapshot tag store
+7aecc1e837c038c4ab4ae21d0b45ee10ca61288c	2026-08-10	feat: hashline snapshot tag store
+b6a61879e1af823503012ccce4d3103254183bdc	2026-08-10	feat: hashline patch grammar parser (ported from omp)
+3bca26544fad92bec273c94e9ea49df81fb7f8f0	2026-08-10	feat: hashline patch grammar parser (ported from omp)
+ae1aa02dd274f28ac3a883bd9011a70df2643622	2026-08-10	feat: per-turn token meter and /cost command
+3a87d9cca1393d13162cb25c7c9e1a306ecaf41e	2026-08-10	feat: per-turn token meter and /cost command
+b5498e2fbcdd6065029cdcddd8422407415a0042	2026-08-10	perf: cache-control breakpoints on tools and history prefix
+cf2b482138995ddabd66562036a72db009897e69	2026-08-10	perf: cache-control breakpoints on tools and history prefix
+32ecef0c44f22e60b07cd31ec4d361bd17b096c3	2026-08-10	fix(tools): forward task_id through tool_call; hint for deferred names; more meta-tool tests
+3bec476cdcb9cc12a50ab35cdce028eae7227d25	2026-08-10	fix(tools): forward task_id through tool_call; hint for deferred names; more meta-tool tests
+3a64751aa9b5c99fd14470a81793a356f3b9f1ea	2026-08-10	perf: defer rare tools behind tool_search/tool_call meta-tools
+e3ab0ea3b47ea6b37a082489db74c50b7070f286	2026-08-10	perf: defer rare tools behind tool_search/tool_call meta-tools
+74acf6ef29e12e94658665b4d0e5553c8ae4dc7d	2026-08-10	style(cli): docstrings before lazy imports
+e4b9c19f470a3313069e63d636112368b394fb91	2026-08-10	style(cli): docstrings before lazy imports
+0de9fd97981e12796b47d1440985b50558fd18aa	2026-08-10	fix(shake): count banners in tool results only
+32a648bb287a09d1b4cce528bc7af880c7f93f32	2026-08-10	fix(shake): count banners in tool results only
+619693c860b186e4cd3cb00fe2af95ad097a19fc	2026-08-10	fix(fs-cache): string ignore_dirs; ancestor invalidation + capacity tests
+202739ba28d2ceb3f18b45a9c9a154ebca22f09f	2026-08-10	fix(fs-cache): string ignore_dirs; ancestor invalidation + capacity tests
+54804404d1d856919dd695c10b27612a72bcf43e	2026-08-10	perf: defer heavy imports in cli.py startup path
+c31e3db231ceac41acbd684cc1920a76c495cf32	2026-08-10	perf: defer heavy imports in cli.py startup path
+247f315a0b9c4eda972aed672c79258cb0cdf89b	2026-08-10	ci: handle null startup measurement in perf gate
+2334632ec6d933dd4985acd2885574e9638b8037	2026-08-10	ci: handle null startup measurement in perf gate
+4189d09f157c968a67c324406310aceaab0338c0	2026-08-10	perf: mechanical shake pass before LLM compaction
+ba1ab482bc74f12cc33a80b1f5cf3ef0111cafa6	2026-08-10	perf: mechanical shake pass before LLM compaction
+3617a395f072a7ceadfd3c52e90190837c8b580a	2026-08-10	perf: 1s TTL filesystem scan cache with write invalidation
+f2b0b0d8b4cb841f148aa7f24909dc409782182e	2026-08-10	perf: 1s TTL filesystem scan cache with write invalidation
+b6be7ddcb15503a805642e70f693debd3c7ac021	2026-08-10	fix(perf): bootstrap repo imports; harden startup sample collection
+07567942f317d844b55e2fcc549884dc7c648c06	2026-08-10	fix(perf): bootstrap repo imports; harden startup sample collection
+1828177bf735ed1c0c83d11128d6698a626e34b6	2026-08-10	fix(registry): non-dict discovery cache falls back; stricter cache-hit test
+74acd3cc7d57dab93867fe01e3d728829b7a62ac	2026-08-10	fix(registry): non-dict discovery cache falls back; stricter cache-hit test
+3127ab2eed04ac07555742c3407b0570c33f4831	2026-08-10	ci: gate startup time in perf-regression workflow
+60f29757b03ca543e3aba91178954ad5259f860e	2026-08-10	ci: gate startup time in perf-regression workflow
+499f1a9868487a7935715427159bbd305fc66e84	2026-08-10	test: assert payload report exits 0
+372a035657ff26614009dc7bdbaa451424a0dd70	2026-08-10	test: assert payload report exits 0
+060481a9f8c19245406066cfd73a9b3a82bde5b9	2026-08-10	perf: add baseline measurement script
+cb96d9f42db113dca446bb72e25d03317a78f2e7	2026-08-10	perf: add baseline measurement script
+c6e9888cec7b96162e9a24dd1cf54d72bc5df943	2026-08-10	perf: cache tool discovery fingerprint between runs
+817fb7fcbb6916c53ee96dc31d235fbf1b1d54b4	2026-08-10	perf: cache tool discovery fingerprint between runs
+13bfad913e70a2367ebd86d901ed8866f6d724ee	2026-08-10	feat: tool schema payload token report
+0368d4d5e06ebef11075bf813e64cba3c5ca05ea	2026-08-10	feat: tool schema payload token report
+4cae0969ce7a07e5010c1cd3fe5c92d7fa12bffa	2026-08-07	chore(deps): Bump mermaid from 11.15.0 to 11.16.1 in /website
+541497066c8af912550825e0df806eee3eaa378a	2026-08-07	fix(update): budget bytecode sweep; fix(env): kill group on interrupt at any execute point
+d160fdbcea84e81995db3b6205395aa9a1d5074c	2026-08-07	fix(update): budget bytecode sweep; fix(env): kill group on interrupt at any execute point
+c422af3588b96217523e7d40ac559f38929188df	2026-08-07	feat(xavani): constellation subcommand
+946e9915ca773d3117633b2b9e911135865635bd	2026-08-07	feat(xavani): constellation subcommand
+05f07c532f9072d5262d88598963161f8ee96eb5	2026-08-06	fix(update): skip build artifact dirs in bytecode cache walk
+ae672647e841cbddf2accf712f5f3cd54f480330	2026-08-06	fix(update): skip build artifact dirs in bytecode cache walk
+209bf380681e53f75a55914609b37f4085f48d58	2026-08-06	test: assert fork behavior for unknown provider prefix (un-skip)
+580810c5c092561e71e6eacfbc4e9cf2b4fb7709	2026-08-06	test: assert fork behavior for unknown provider prefix (un-skip)
+cb6468e4715c41dcd5f82602e8f91e391e582e76	2026-08-06	test: run managed-install tests against stub contract (un-skip)
+233b5f32928194448ae037e032f85cffc87cc8ba	2026-08-06	test: run managed-install tests against stub contract (un-skip)
+f6f40d3e99f6d6791083b7e6c7893a5ef0b91e5b	2026-08-06	fix(web): merge harness config category, settle events pub/sub race
+5a9a9c72c11e0b6e59947622c47ea84a0065b9fb	2026-08-06	fix(web): merge harness config category, settle events pub/sub race
+86ab7cd11ac26d5c8a410a75441ec4be884f6c03	2026-08-06	fix(security): remove unused diskcache dep, harden timeline redaction, eval-gate permissions
+6b2ed9ea02f131a53c85bfcb9dac781a41c337ee	2026-08-06	fix(security): remove unused diskcache dep, harden timeline redaction, eval-gate permissions
+364f201aedc77f22a6c853a79f9ab066d051f40f	2026-08-06	fix(brew): formula points at the real 0.1.1.5 sdist + push hardening
+25cbe7c30b6fd177be82cf6129aea19d831dbd76	2026-08-06	fix(brew): formula points at the real 0.1.1.5 sdist + push hardening
+0d1986386975dbb4c7d67bc666b273a4c5d44cb9	2026-08-06	fix(ci): homebrew refresh supports workflow_dispatch (latest-release fallback)
+0950f0fa7a6921cb1f722e436a313bfef4183aee	2026-08-06	fix(ci): homebrew refresh supports workflow_dispatch (latest-release fallback)
+b289769dc63da3a72acf889296e5c7fd364efa72	2026-08-06	fix(ci): homebrew refresh discovers the sdist asset name dynamically
+52fa248c03fa4d966b4d279b67cd8bccedc60443	2026-08-06	fix(ci): homebrew refresh discovers the sdist asset name dynamically
+4ef5dc23522d95e0015999b201888b72749ed86e	2026-08-06	fix(ci): pin git-auto-commit-action to the real v5.1.0 SHA
+8da91ae235d63b16f0789c0aa19661866acb7875	2026-08-06	fix(ci): pin git-auto-commit-action to the real v5.1.0 SHA
+29bc34220d047dc2de181f19c2d490862961291c	2026-08-06	chore(deps): sync uv.lock project version to 0.1.1.5
+91fde1040dd895327b1f33b994ca51911353bac0	2026-08-06	chore(deps): sync uv.lock project version to 0.1.1.5
+5a4e182f29917a756233350c77fb70767096f0da	2026-08-06	chore(security): remove internal planning docs and scrub references
+456115545ee5316eed052927012a6b961c06fe41	2026-08-06	chore(security): remove internal planning docs and scrub references
+dcfc8a61f8faf24e2153b0796fbec5e2ef500599	2026-08-06	release: 0.1.1.5 — Harness & Tokens (version bump + changelog)
+5bf52d7f55b093287bd5adc8c1a397b9296fa81e	2026-08-06	release: 0.1.1.5 — Harness & Tokens (version bump + changelog)
+77ddd834144891334b693bae9c0988868e5a017d	2026-08-06	feat(harness): wire 5 harness features into entry points (Phase 4.3)
+abc11e72c4ec6f0b4f0cd28483b6706ee0726d98	2026-08-06	feat(harness): wire 5 harness features into entry points (Phase 4.3)
+e7635037b68b8f55a27442f14685df23e48ea64f	2026-08-06	feat(tokens): add xavani tokens CLI — one credential vault for all products
+5371d050a5f1a11d00efbd7bd7d22298648468a0	2026-08-06	feat(tokens): add xavani tokens CLI — one credential vault for all products
+97469a6badc0daf275c22265d72e3f25e219bbf4	2026-08-06	docs(readme): replace stale v0.3.0 section with accurate 0.1.1 + 0.1.1.5 release notes
+c829eb2596234cdb7be832d7d3726ea086915635	2026-08-06	docs(readme): replace stale v0.3.0 section with accurate 0.1.1 + 0.1.1.5 release notes
+d80c791bb83253d9f791b5b0979244afdc39444d	2026-08-06	feat(harness): add 5 harness features for 0.1.1.5 (HARNESS_UPGRADES_0115.md items 1-5) + pinned deps
+f0e0a098ac5d87c0689837d4a297a443bae56a0b	2026-08-06	feat(harness): add 5 harness features for 0.1.1.5 (HARNESS_UPGRADES_0115.md items 1-5) + pinned deps
+b10cf2c7c971cba2f25c7f7af4b02728d52c04d9	2026-08-06	feat(harness): complete 50-update matrix, harness research, D07 sandbox + fix subcommand gating
+bdd3aad9c109c57bd93d0de0166f7a685585dc3d	2026-08-06	feat(harness): complete 50-update matrix, harness research, D07 sandbox + fix subcommand gating
+92a0153dc1f13b18dfbd73b7b932e9fbae698834	2026-08-06	fix(update): refresh pinned deps with --upgrade on xavani update
+7c6a0ab70be3b07be1aca8ffe57e557e53ae2b1c	2026-08-06	fix(update): refresh pinned deps with --upgrade on xavani update
+fd7f36b54fbd5a0b5f7ab5ac206cc2c087810a07	2026-08-06	fix(ci): pin github-script to resolvable commit SHA (v7.1.0)
+f05cbb7633af2e012b25399e97ef2dcf32171806	2026-08-06	fix(ci): pin github-script to resolvable commit SHA (v7.1.0)
+cc515ebd43beb7348bb6ea3d661fe38e47f5d971	2026-08-06	fix: PTY/xdist forked isolation, ACP registry version sync, mutation-audit fixture, CodeQL sanitizer, skills-index watchdog
+e8723bdc0fc814c5b848303d497abd0c2f9ce465	2026-08-06	fix: PTY/xdist forked isolation, ACP registry version sync, mutation-audit fixture, CodeQL sanitizer, skills-index watchdog
+922e920575de4a8949b6a9b41c1be93f06e71666	2026-08-05	release: 0.1.1 — Reliability & Steer (patch; fixes, CI hardening, 50-update tranche 1)
+13b648481520fa850fff3559121402fe6161a216	2026-08-05	release: 0.1.1 — Reliability & Steer (patch; fixes, CI hardening, 50-update tranche 1)
+546787cbfd23a63f3e528526c89b5e7bd6932f31	2026-08-05	ci(nix): 60-min ceiling for the matrix job — cold ubuntu nix builds were killed at exactly 30:00 twice in a row
+6ce632526cf10eb9e11e5ab7c5f3ad5c5067e102	2026-08-05	ci(nix): 60-min ceiling for the matrix job — cold ubuntu nix builds were killed at exactly 30:00 twice in a row
+73c63817181f2e4e58a8d9d22af7cd7dec3c3709	2026-08-05	feat(harness): graph-engineering research skill + agentic-gauntlet efficiency skill
+78f645856a80be60c5bae3777678a0a3eddb87df	2026-08-05	feat(harness): graph-engineering research skill + agentic-gauntlet efficiency skill
+f83e8b45c5fb1eb135f21446557b051e829bd2f3	2026-08-05	fix(cli): OAG process_command override crashed EVERY slash command (TypeError)
+b5dfa696bc4c714763cc4ed63e36fe59b8f95836	2026-08-05	fix(cli): OAG process_command override crashed EVERY slash command (TypeError)
+49899fe4bafac801bdffc2ab16aaa0c63fe85f0f	2026-08-05	chore(deps): msgpack 1.1.2 -> 1.2.1 (via direct uv.lock update; closes dependabot PR #60)
+562b0c815f963357c7ba7b568a0729c6c7e569ea	2026-08-05	chore(deps): msgpack 1.1.2 -> 1.2.1 (via direct uv.lock update; closes dependabot PR #60)
+4a8009c19ab3e653590fd1fb72c6f2f10a3415eb	2026-08-05	fix(security): CodeQL 1277 clear-text logging (safe log labels) + 1276 URL sanitization; fix skills-freshness workflow SHA pins
+df0651898781f2e7ca159b0f1c94e1bd27e1b590	2026-08-05	fix(security): CodeQL 1277 clear-text logging (safe log labels) + 1276 URL sanitization; fix skills-freshness workflow SHA pins
+cc9a197f6542099e4a3847d0e4ccb82e908dceef	2026-08-05	chore(deps): Bump tornado from 6.5.6 to 6.5.7 (#59)
+0f3d66b1f4161bd1ae36fac41c03c2338d66e102	2026-08-05	chore(deps): Bump tornado from 6.5.6 to 6.5.7 (#59)
+9f2875fe9bfea8fc900d9544209fb3b5ffe93f83	2026-08-05	chore(deps): Bump pydantic-settings from 2.13.1 to 2.14.2 (#61)
+8de7160a9dca28f8876a157c573d9b9eec21b7c3	2026-08-05	chore(deps): Bump pydantic-settings from 2.13.1 to 2.14.2 (#61)
+06a4d026ceab60474fe6f5d47115ec315ffbe1c6	2026-08-05	chore(actions)(deps): Bump cachix/cachix-action (#62)
+61e15b86dfca13a37640995c86d0b214094ed600	2026-08-05	chore(actions)(deps): Bump cachix/cachix-action (#62)
+f7da797ad85d9127c18cd59b876d66ce91e7063d	2026-08-05	chore(actions)(deps): Bump docker/setup-buildx-action (#64)
+06effd6ea72469acb16d4290c3e3383b13686c17	2026-08-05	chore(actions)(deps): Bump docker/setup-buildx-action (#64)
+eb751101fbde1b1c2adc1b8726efa317eb213359	2026-08-05	chore(actions)(deps): Bump marocchino/sticky-pull-request-comment (#65)
+0bdeca399f85eb1926e4b62f07f8d2fd1c45a7db	2026-08-05	chore(actions)(deps): Bump marocchino/sticky-pull-request-comment (#65)
+13ee381b073d5d1ff8f988cd27fd9561137cc45e	2026-08-05	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 4 updates (#91)
+7682703972a8446d8ebf817c412c088dec4125df	2026-08-05	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 4 updates (#91)
+904e44a464ac65a0c565b6e8980384a1083531bc	2026-08-05	ci(tests): 45-min ceiling for the full suite + xdist worker-restart resilience
+b5d33ddca809d5c971b3f4bc0a623aa44f5ec710	2026-08-05	ci(tests): 45-min ceiling for the full suite + xdist worker-restart resilience
+57d342f4802daab9122f739fcf70cc6895e03608	2026-08-05	feat(50-updates): C02 model cost guard, C07 bang shell, B02 context breakdown, C08 prompt stash
+0fd20b47b11e11dea67fad01c88238b9cc8d47d4	2026-08-05	feat(50-updates): C02 model cost guard, C07 bang shell, B02 context breakdown, C08 prompt stash
+80465b0d277c09633e7af240311632c69df856ee	2026-08-05	fix(reliability): memory executor Python 3.14 compat, D01 redaction regression, deps-provenance gating, export TZ test; version 0.1.0 + consolidated changelog
+c68ea6ae3b10d2f3cb5eca9cb1616abfdcda52bc	2026-08-05	fix(reliability): memory executor Python 3.14 compat, D01 redaction regression, deps-provenance gating, export TZ test; version 0.1.0 + consolidated changelog
+d3f14ba29940a9aa4d069ef6cfef6fa38136eca4	2026-08-05	fix(ci): Windows footgun in long_running.py (psutil.pid_exists) + stale nix npm-deps hash
+473c8bb14af2b8402169b846d705c12c8c7f9574	2026-08-05	fix(ci): Windows footgun in long_running.py (psutil.pid_exists) + stale nix npm-deps hash
+5d8f53adcb6d82116081cbbcd77226eb775ce067	2026-08-05	fix(deps-provenance): complete PEP 503 name-form coverage (dots/dashes/underscores) — all 18 direct deps now resolve in uv.lock
+5baae32b74cfc7bce87610bd9c6ee85494267daa	2026-08-05	fix(deps-provenance): complete PEP 503 name-form coverage (dots/dashes/underscores) — all 18 direct deps now resolve in uv.lock
+ce26939bf0b41059e7ede78e2aa77dc3e73b87d1	2026-08-04	fix(deps-provenance): resolve both name forms against uv.lock (prompt_toolkit/prompt-toolkit)
+db3bb33405e6693ea86e0ca3b9a173e3c4abe45f	2026-08-04	fix(deps-provenance): resolve both name forms against uv.lock (prompt_toolkit/prompt-toolkit)
+656404f430ae7cb5d9240cfdac5bb5b1c10147a9	2026-08-04	fix(deps-provenance): normalize PEP 503 names for uv.lock lookup (prompt-toolkit -> prompt_toolkit)
+78fc444ac1ff2b0299b8d36168cb9e0905957bc1	2026-08-04	fix(deps-provenance): normalize PEP 503 names for uv.lock lookup (prompt-toolkit -> prompt_toolkit)
+d3800c5df3f00fa6d5af0767edc0ae0ea91c8fcf	2026-08-04	feat(ops): D08 dependency provenance — xavani deps-provenance lists direct deps with source, lockfile hash, and audit date (table + JSON)
+f2f0c67ff40d6e6375fbff4811e7c4ad89fd321b	2026-08-04	feat(ops): D08 dependency provenance — xavani deps-provenance lists direct deps with source, lockfile hash, and audit date (table + JSON)
+7d78d0bc8fafed39fac9747da8ef44c8d219a40a	2026-08-04	feat(security): D06 append-only mutation audit — JSONL of memory + skill writes with origin (assistant_tool/background_review), truncated previews, fail-open
+e712a97c046f09772d189941e35d518fe5dca5de	2026-08-04	feat(security): D06 append-only mutation audit — JSONL of memory + skill writes with origin (assistant_tool/background_review), truncated previews, fail-open
+7c84785f038066d675dfc508976653560790f01e	2026-08-04	feat(security): D05 credential rotation reminders — doctor warns when credential files are older than 90 days (mtime-only, no plaintext access)
+f167be21b6866ed67377c6bbf2472bd98998969a	2026-08-04	feat(security): D05 credential rotation reminders — doctor warns when credential files are older than 90 days (mtime-only, no plaintext access)
+4ca30bd90de803db976b18b52eab225dbc3d38fa	2026-08-04	feat(ops): A10 systemd readiness + E01 health export — /health /ready /metrics endpoint wired into gateway startup (port-gated), readiness requires a connected messaging platform
+23e40fedcddf3dcd7a8960bb83818797f27fe778	2026-08-04	feat(ops): A10 systemd readiness + E01 health export — /health /ready /metrics endpoint wired into gateway startup (port-gated), readiness requires a connected messaging platform
+0cc3b1e35315f15a59154493b4d3619b0c87298c	2026-08-04	feat(reliability): A08 code-skew detection + A09 restart-loop breaker — boot fingerprint + persisted rolling boot window; gateway refuses to crash-loop and warns on stale code
+6d1dd1a04c1e564e20a59f373ef6a778313b4620	2026-08-04	feat(reliability): A08 code-skew detection + A09 restart-loop breaker — boot fingerprint + persisted rolling boot window; gateway refuses to crash-loop and warns on stale code
+b8df50046769873393299ed88002c90c11106890	2026-08-04	feat(security): D01 secret redaction on tool output — mask API-key-shaped strings in tool results at the model-content chokepoint (string + multimodal text parts, env-gated, dict results untouched)
+3d75ae57011096130be4b47d459365541f729c85	2026-08-04	feat(security): D01 secret redaction on tool output — mask API-key-shaped strings in tool results at the model-content chokepoint (string + multimodal text parts, env-gated, dict results untouched)
+e08f8d3601b78bc8e4bbf5c68ebcd4dd53f20767	2026-08-04	feat(reliability): A02 stream single-writer fence — monotonic writer tokens fence superseded streams at the delta chokepoint (no ghost text after interrupts/retries); best-effort helpers never crash guard-less agents
+5ed0de25e3628e0a36a48a1f7ab0417845dc5561	2026-08-04	feat(reliability): A02 stream single-writer fence — monotonic writer tokens fence superseded streams at the delta chokepoint (no ghost text after interrupts/retries); best-effort helpers never crash guard-less agents
+a7b1198c386810bc5450d976c00e81c97ded44d4	2026-08-04	feat(reliability): A03 turn persistence drain under one lock — scaffolding drop + JSON log + SQLite flush as a single critical section (no duplicate durable rows on concurrent persist paths)
+c477019bf1094222bc8d23f802f73caeb09b1d19	2026-08-04	feat(reliability): A03 turn persistence drain under one lock — scaffolding drop + JSON log + SQLite flush as a single critical section (no duplicate durable rows on concurrent persist paths)
+c8b49d6288b815acaab0bf45066304b71e3dca3a	2026-08-04	feat(reliability): A01 session redirect with lock — hard stop and accepted correction share _pending_redirect_lock so /stop can never race into a retry (redirect/hard_interrupt/preserve_redirect API)
+4f8d92b22ad481541a428d97fc5b3a1d6f0a4f6e	2026-08-04	feat(reliability): A01 session redirect with lock — hard stop and accepted correction share _pending_redirect_lock so /stop can never race into a retry (redirect/hard_interrupt/preserve_redirect API)
+eeaf622271bc055f82546a0f6ee3f8242f9a80b4	2026-08-04	feat(security): D03 egress enforcement at client-factory layer — async transport, client_or_enforced helpers, wired into all agent HTTP factories (fail closed when default-deny)
+7cf947a54d1131ef616ffcbfd5c49a104e24aa33	2026-08-04	feat(security): D03 egress enforcement at client-factory layer — async transport, client_or_enforced helpers, wired into all agent HTTP factories (fail closed when default-deny)
+065f5b4af708ae74f3b345cbb856595a5f13e01d	2026-08-04	fix(test): dashboard lifecycle rebinds cmd_dashboard to live module — patch no-op after env_loader/skills_subparser reload xavani_cli.main (full-suite-only flake, mirrors test_update_stale_dashboard defense)
+58deb37ad4ec86685ea8a173cb3594713c101177	2026-08-04	fix(test): dashboard lifecycle rebinds cmd_dashboard to live module — patch no-op after env_loader/skills_subparser reload xavani_cli.main (full-suite-only flake, mirrors test_update_stale_dashboard defense)
+87045c48b71b16a2b7ec920ec02634b06b3a1ab9	2026-08-04	fix(instincts): rank ties by chain length — clock-tick last_seen ties ranked short subchains above the full chain (full-suite-only flake, root-caused via instrumentation)
+1e6fcbd50cc1e297e1be0babadcb7bbb95f0dabd	2026-08-04	fix(instincts): rank ties by chain length — clock-tick last_seen ties ranked short subchains above the full chain (full-suite-only flake, root-caused via instrumentation)
+67e6b6088187d73837795dce9499d948ddf73c2e	2026-08-04	release: bump to 0.1.0 — first official release (100-update program complete, full sync: pyproject/__init__/agent.json/uvx/plugin-api/CHANGELOG)
+de43fb73c60cfb93cc5f6f29a0f7ba176dae6280	2026-08-04	release: bump to 0.1.0 — first official release (100-update program complete, full sync: pyproject/__init__/agent.json/uvx/plugin-api/CHANGELOG)
+5c7dd52bfcf6c31c3c9ade223b970ac42a3ccf8e	2026-08-04	chore(release): strict release-policy gates — mcp 1.28.1, react-router 8.3.0 (web), xavani_memory in wheel, CHANGELOG program entry, long_running test-timeout marker
+da7e3743575a4259fe3ca969d375f59b0473fb5b	2026-08-04	chore(release): strict release-policy gates — mcp 1.28.1, react-router 8.3.0 (web), xavani_memory in wheel, CHANGELOG program entry, long_running test-timeout marker
+c0c18f94443e12cfb14882a24c46b3b63b0ee9b5	2026-08-04	revert(test): drop contextvar-clear from acp isolation test — superseded by conftest XAVANI_CRON_SESSION blanking
+07c6740acf339a68f07d75db67816db11ced5a4c	2026-08-04	revert(test): drop contextvar-clear from acp isolation test — superseded by conftest XAVANI_CRON_SESSION blanking
+851c792e5c6e000ec373e50bb94e06f50e33c433	2026-08-04	fix(test): hermetic env blanks XAVANI_CRON_SESSION — root cause of acp full-suite-only failure (cron scheduler sets it process-wide; cron-deny branch then blocked dangerous commands in later tests)
+e470dcc9eb8e01bc9ec3d79a947b96439cee2c40	2026-08-04	fix(test): hermetic env blanks XAVANI_CRON_SESSION — root cause of acp full-suite-only failure (cron scheduler sets it process-wide; cron-deny branch then blocked dangerous commands in later tests)
+2073f225f117574da2a56355e5703dc307ebfda2	2026-08-04	fix(test): acp approval isolation clears session contextvars — full-suite-only flake fixed (gateway contextvar residue routed approvals to pending_approval)
+7a2f8a6b86572524c5d8e61545a75b16da4bf672	2026-08-04	fix(test): acp approval isolation clears session contextvars — full-suite-only flake fixed (gateway contextvar residue routed approvals to pending_approval)
+416a2ef311a9879b1265577931945e3d2d5bf4fa	2026-08-04	fix(test): declare plugin api_version in fixtures for C12 gate (pre-existing regression, 46 full-suite failures)
+7f34ac3c9fd98b74c9fa4511a1e6e90e784598d1	2026-08-04	fix(test): declare plugin api_version in fixtures for C12 gate (pre-existing regression, 46 full-suite failures)
+7b635797d29a3e0d4e1984ad5766676a080d5797	2026-08-04	fix(test): terminal transform plugin test declares api_version for C12 gate (pre-existing regression)
+a5bb07cdd798df77b62058fcdc8512e15905dbb6	2026-08-04	fix(test): terminal transform plugin test declares api_version for C12 gate (pre-existing regression)
+b9243cf95d129946c2c6919a149410f81b566f16	2026-08-04	feat(observability): C03 real-time dashboard TUI — snapshot data source over metrics collector, error budgets, cost ledger; tested renderer
+f5c3ec8b48086afee9fbfd06eab227e12dc0fa86	2026-08-04	feat(observability): C03 real-time dashboard TUI — snapshot data source over metrics collector, error budgets, cost ledger; tested renderer
+924a42576c7c8b4d0b03da04b0033a704818987c	2026-08-04	feat(ecosystem): F10 cloud instance manifest — provisioning spec with SSH + API-key auth, bootstrap script, validation
+5b351d6f7bde49beaec2476f86a4ffa411703194	2026-08-04	feat(ecosystem): F10 cloud instance manifest — provisioning spec with SSH + API-key auth, bootstrap script, validation
+3d63d6b4fba2376f332b22d5d3f6b3e3299b196c	2026-08-04	feat(ecosystem): F09 JetBrains plugin — deterministic plugin.xml descriptor with tool window + actions, validation
+a7f4d2dc63900e2545815e63fbb16e2b8cc2d314	2026-08-04	feat(ecosystem): F09 JetBrains plugin — deterministic plugin.xml descriptor with tool window + actions, validation
+94180fcb866531efd8996d0483134ecf3f2f5a52	2026-08-04	feat(ecosystem): F08 Neovim plugin — lua module, gateway RPC client, entry point with validation
+c2f580f4d10b4866ed7231d3611c63498dc9e56d	2026-08-04	feat(ecosystem): F08 Neovim plugin — lua module, gateway RPC client, entry point with validation
+eb9d32d36d29fdfc455b71762d10c39803184f33	2026-08-04	feat(ecosystem): F07 VS Code extension — deterministic manifest with command palette + config, validation
+cecd8b54a0ba6425c83612b2c672f8dd6fec4acd	2026-08-04	feat(ecosystem): F07 VS Code extension — deterministic manifest with command palette + config, validation
+8869faa46d49437a2ef25e55be86566640f4c16d	2026-08-04	feat(ecosystem): F06 xavani-core npm scaffold — deterministic package.json + TypeScript client + README with validation
+f4c1ff1f219aacd2f6e6a183a5617db61f5d1d26	2026-08-04	feat(ecosystem): F06 xavani-core npm scaffold — deterministic package.json + TypeScript client + README with validation
+47ee4dddeb6c6cb544b95fc701fe5abd5a0436e6	2026-08-04	fix(ecosystem): F05 run plugin via interpreter (no exec bit required)
+e1f4cfb097b9968b826f9a436c1465abaab8b2b5	2026-08-04	fix(ecosystem): F05 run plugin via interpreter (no exec bit required)
+8c5a2ce4f085f8e5687996120a9f9a785eb6cabc	2026-08-04	feat(ecosystem): F05 sandboxed plugin framework — scrubbed env (no secrets/network vars), isolated workdir, timeout-enforced execution
+e9cac226dbc7c5fecf1967cbd4357d4d38aced17	2026-08-04	feat(ecosystem): F05 sandboxed plugin framework — scrubbed env (no secrets/network vars), isolated workdir, timeout-enforced execution
+9341f4d3faf5da77f5957723e3612b2c594567a7	2026-08-04	feat(ecosystem): F04 plugin marketplace — index parsing, provenance-pinned installs (sha256 verify before extract), transactional
+d069f9f117c05795a9752dde3f11da1a40fa826e	2026-08-04	feat(ecosystem): F04 plugin marketplace — index parsing, provenance-pinned installs (sha256 verify before extract), transactional
+051878efb99bb2ed5d5dc51eefab8b8dc91da3d1	2026-08-04	feat(release): F03 native installers — deterministic bash/PowerShell installer generation with committed goldens
+bcc66ab8f6c2d4c89d4973c6f021facb7e502e90	2026-08-04	feat(release): F03 native installers — deterministic bash/PowerShell installer generation with committed goldens
+699003773191a66b773b1fac7f418ab32ecb315b	2026-08-04	feat(release): F02 universal binary build — PyInstaller plan with CI-safe dry-run validation
+36902f0717571306e02ddbdf26ffcbe415c34447	2026-08-04	feat(release): F02 universal binary build — PyInstaller plan with CI-safe dry-run validation
+684ce90282978c910dc767cd8d2bd06f4e0051f6	2026-08-04	feat(observability): E02 distributed tracing — ring-buffer trace store, span begin/end lifecycle, cid-correlated reconstruction
+e759c754a982370576e770f28213c42e30c87b6a	2026-08-04	feat(observability): E02 distributed tracing — ring-buffer trace store, span begin/end lifecycle, cid-correlated reconstruction
+e557f28e231638475d489205d7a76cea6131c40e	2026-08-04	fix(test): E09 tail keeps last 50 lines — corrected markers
+83be74e2afa19c669e1aad80fbe272d5c0a6df12	2026-08-04	fix(test): E09 tail keeps last 50 lines — corrected markers
+96f577cce3db9bef891cf13127a356aa8ccd5088	2026-08-04	fix(test): E09 log-cap test accounts for the 50-line build cap
+f48dd9891737e94e2b40526c437887f7c3054b6a	2026-08-04	fix(test): E09 log-cap test accounts for the 50-line build cap
+ff4768af4d12b7300e4761b3dee92de6a888eb4f	2026-08-04	fix(test): E09 log-cap assertion uses exact line markers
+5fd2460c0f4251eaf0e1871339b088d6f73ca4e4	2026-08-04	fix(test): E09 log-cap assertion uses exact line markers
+a1cae50e637a61b521e599887a4f8cb1875dc7e2	2026-08-04	feat(observability): E09 LLM-as-debugger — structured debug briefs (error, traceback, log tail, environment) for LLM analysis
+fc2d566e5c378ca1ca580faf57d15f33d42b7b76	2026-08-04	feat(observability): E09 LLM-as-debugger — structured debug briefs (error, traceback, log tail, environment) for LLM analysis
+5f8dfe907af30496fd975a0a9298caa2dd222f39	2026-08-04	fix(test): E04 bar scaling test renders both spans in one waterfall
+9a87456571ffd1406746730792210337459c461f	2026-08-04	fix(test): E04 bar scaling test renders both spans in one waterfall
+28a9d99a06e16c11ba231c301da6368166893fa5	2026-08-04	feat(observability): E04 span waterfall — ASCII span/tree rendering with duration bars and nesting
+db67038ac3ea0e858dee21a3c121a9e811207681	2026-08-04	feat(observability): E04 span waterfall — ASCII span/tree rendering with duration bars and nesting
+013234dc6c055f2534fdb917b33ba60698309b96	2026-08-04	feat(autonomy): G03 self-healing degradation — safe reversible recovery actions, rate-limited execution
+b46b6ebd817da567e0bc619a4fc7acb1fbc028b7	2026-08-04	feat(autonomy): G03 self-healing degradation — safe reversible recovery actions, rate-limited execution
+0949219738cba5399d6d50b6686a868ecdcf2cda	2026-08-04	feat(autonomy): G01 autonomous diagnosis — health-signal scoring with ranked issues and severity
+fbedc0898e5ed55c5ff28cb4cac27049de555ca5	2026-08-04	feat(autonomy): G01 autonomous diagnosis — health-signal scoring with ranked issues and severity
+6042b20cde882b11956cc06564e9145c9eee348e	2026-08-04	feat(autonomy): G10 learning rate limits — per-hour learning event cap (XAVANI_LEARN_RATE), windowed expiry
+e2b9ed106343774192f1b027c9c029b038fd7fc3	2026-08-04	feat(autonomy): G10 learning rate limits — per-hour learning event cap (XAVANI_LEARN_RATE), windowed expiry
+5bc08ce62238ba114bc8d0ab8ac43e8fadbcf710	2026-08-04	feat(autonomy): G02 pattern consolidation — prefix-chain merging with combined frequency, dedup aggregation
+243b669ed9a1d128ccc9428fced78c4edeb7076a	2026-08-04	feat(autonomy): G02 pattern consolidation — prefix-chain merging with combined frequency, dedup aggregation
+5a880636e908e466167f2b15e1a94cb64b5ccd94	2026-08-04	fix(autonomy): G06 add 'completed' to valid continuation statuses
+6b5acd9910cae0dbf3d489bd4c9c8bb36c94463d	2026-08-04	fix(autonomy): G06 add 'completed' to valid continuation statuses
+ff0fb210e6c42d93295e200aba76f3e2721f48ba	2026-08-04	feat(autonomy): G06 agent-initiated continuation — persistent task continuations with stopping point and hints, injected at session start
+739b674cdd982553a35a7f65f96070550a45464a	2026-08-04	feat(autonomy): G06 agent-initiated continuation — persistent task continuations with stopping point and hints, injected at session start
+6162e7bb681586cc20a4779c6b2b5af39dbfd261	2026-08-04	feat(autonomy): G05 scheduled maintenance — weekly/monthly maintenance planner with due detection and completion history
+404c7e0de139bc63a5c98939f00b59257309a493	2026-08-04	feat(autonomy): G05 scheduled maintenance — weekly/monthly maintenance planner with due detection and completion history
+d13816efc1193763121f9de2c41df7d523747012	2026-08-04	feat(intelligence): B15 calendar activation — ISO-scheduled one-shot/recurring tasks with due detection
+846fd0254d56623c96c26a6cb875ad7a88c3fe6a	2026-08-04	feat(intelligence): B15 calendar activation — ISO-scheduled one-shot/recurring tasks with due detection
+bebe065cae557d7416e6d0157fdcee7425adcf32	2026-08-04	fix(intelligence): B04 consensus — abstentions excluded from denominator, ratio tolerance
+6ce6eeeef7a03fad1c43f588d78ea63935203261	2026-08-04	fix(intelligence): B04 consensus — abstentions excluded from denominator, ratio tolerance
+34c41778dc73a84a6b097b71d61c7fd476e3d850	2026-08-04	feat(intelligence): B04 multi-agent consensus — normalized verdict clustering, agreement ratio, disagreement surfacing
+ef50f2850d8435e8734f52b505fae72f91a590f3	2026-08-04	feat(intelligence): B04 multi-agent consensus — normalized verdict clustering, agreement ratio, disagreement surfacing
+4e174ea3de64bf6c522793c1a2031c0f0862384a	2026-08-04	feat(intelligence): B11 tool complementarity matrix — co-occurrence tracking with per-pair success rates, ranked complements
+be0ee4abd736fde225041b96c9083edd9ac30916	2026-08-04	feat(intelligence): B11 tool complementarity matrix — co-occurrence tracking with per-pair success rates, ranked complements
+1ed6d846320041e965468a9abe8911998a79ece6	2026-08-04	feat(intelligence): B09 metacognition — confidence calibration tracking with over/underconfident bucket detection
+67e65c7022a72f6e748b23ee605005ebfd2a71c6	2026-08-04	feat(intelligence): B09 metacognition — confidence calibration tracking with over/underconfident bucket detection
+56e69f4cfda1c091c1cb4b351ca6de3b27c88fb0	2026-08-04	feat(intelligence): B07 model capability self-assessment — per-model per-task success profiles, best_for routing input
+1d9ffeb30c874090473ebdaeb9cc31c7e3652271	2026-08-04	feat(intelligence): B07 model capability self-assessment — per-model per-task success profiles, best_for routing input
+e1042e3b5c23c2f1f0412b24106a9c84c785c771	2026-08-04	fix(intelligence): B13 struggling_tasks deadlock — compute satisfaction under the held lock instead of re-acquiring
+8c951cf1a7ff38f221a94f09937ef97e35fa5aeb	2026-08-04	fix(intelligence): B13 struggling_tasks deadlock — compute satisfaction under the held lock instead of re-acquiring
+79828287bacb8cf084445c22682c956fd4be7852	2026-08-04	feat(intelligence): B13 feedback loop — explicit up/down/retry tracking, satisfaction trends, struggling-task detection
+7fdb621ad928916e56f3116a63751566b81b6531	2026-08-04	feat(intelligence): B13 feedback loop — explicit up/down/retry tracking, satisfaction trends, struggling-task detection
+bef489e29ca0c5489a00d6602462c272f053a60f	2026-08-04	feat(intelligence): B14 hierarchical memory — working/episodic/procedural tiers with deterministic promotion on repeated success
+c8db629f346dd38457b045f93b40a3daa55623be	2026-08-04	feat(intelligence): B14 hierarchical memory — working/episodic/procedural tiers with deterministic promotion on repeated success
+9a1400d38488b5e8bec7b277afeba4b28795596f	2026-08-04	feat(intelligence): B03 active learning loop — failure tracking with skill-suggestion cycle (threshold, validate, merge)
+eec0357a25125905c7ec9f89293f322c79d4daf5	2026-08-04	feat(intelligence): B03 active learning loop — failure tracking with skill-suggestion cycle (threshold, validate, merge)
+abf6c00f69c87163b238dfed5680d99d2e255e03	2026-08-04	feat(observability): C04 latency comparison report — per-model median/p95 ranking with min-calls evidence floor
+3cf74ef0979af43e152b8bcd1140ebff5c98745f	2026-08-04	feat(observability): C04 latency comparison report — per-model median/p95 ranking with min-calls evidence floor
+cfa51b25295f27072021fd6d99ba9dc2b753139a	2026-08-04	feat(observability): C05 cost attribution — session/task/model cost ledger with aggregate reports
+66a9ae9584d3dfdf3637661098b72da2c673cb3d	2026-08-04	feat(observability): C05 cost attribution — session/task/model cost ledger with aggregate reports
+c4798947ed40c3254f45c2f0bc52628032b2241e	2026-08-04	feat(testing): C14 xavani-first integration suite — real-module end-to-end flow (config, sessions, memory, preferences, approval, statusline, auto-discovery)
+b69af21f7bbd31013ad6c89aa1e5c2876483ce1e	2026-08-04	feat(testing): C14 xavani-first integration suite — real-module end-to-end flow (config, sessions, memory, preferences, approval, statusline, auto-discovery)
+2e522d856ea4499628d08e57fc74e22ab57c1f1c	2026-08-04	fix(test): C08 most-confirmed-first assertion matches punctuation-stripped storage
+a7fdd6489c7ee7ee594b39da3df492e627a566f1	2026-08-04	fix(test): C08 most-confirmed-first assertion matches punctuation-stripped storage
+a671dcf33a3aa33ffef8e5788f0f0e910be4ad63	2026-08-04	feat(autonomy): C08 per-user preference learning — deterministic extraction of explicit preferences, per-user persistence, confirmation counting
+b3d934fd595181dc6c7720e35ae1df19ce1d7a76	2026-08-04	feat(autonomy): C08 per-user preference learning — deterministic extraction of explicit preferences, per-user persistence, confirmation counting
+0efce560b14e2e4dd1a1950ba681c1b7f7439d17	2026-08-04	feat(tools): C07 tool auto-discovery — declarative user YAML tools (/tools/*.yaml), provenance records, idempotent aggregation
+86c497d32b113ac15f60f179e3dde8a15f78fa5c	2026-08-04	feat(tools): C07 tool auto-discovery — declarative user YAML tools (/tools/*.yaml), provenance records, idempotent aggregation
+62e9edf10474282a77ad4a8df60172432583dc07	2026-08-04	feat(context): C09 progressive compaction — oldest-first staged compression with structured no-LLM chunk summaries, stops once under target
+139780825c1c095a57c202c9dd8bf73a58a05ad9	2026-08-04	feat(context): C09 progressive compaction — oldest-first staged compression with structured no-LLM chunk summaries, stops once under target
+4cf46f780ebc79887069b42caf8288f31342ee2a	2026-08-04	feat(ux): C15 statusline API — segment builder (model/context/turn/session) with tier semantics, standalone-testable
+22c32bd0064163e1899e92443a87fba215d7bc23	2026-08-04	feat(ux): C15 statusline API — segment builder (model/context/turn/session) with tier semantics, standalone-testable
+becc3d731df6a00451862a955aa86d97426506f3	2026-08-04	feat(plugins): C12 plugin API versioning gate — api_version manifest check (user/entrypoint plugins), bundled exempt, loud skip on mismatch
+dbfe38f1f87453f3835a6a37810b3e0b8e929296	2026-08-04	feat(plugins): C12 plugin API versioning gate — api_version manifest check (user/entrypoint plugins), bundled exempt, loud skip on mismatch
+667fb8d5a6013aee46fc55db13ac0f41c5164c09	2026-08-04	feat(ux): C11 --brief/--verbose output modes — per-run display overrides (tool progress, metadata, reasoning), XAVANI_OUTPUT_MODE env default
+3b29859d7679c8eee112586367b5900790c637b4	2026-08-04	feat(ux): C11 --brief/--verbose output modes — per-run display overrides (tool progress, metadata, reasoning), XAVANI_OUTPUT_MODE env default
+3f498799fce6643ca9cd308d4665333129f9d180	2026-08-04	feat(ux): C10 quick-session aliases — cli_aliases field (cm/r/ls/st/g/who), CLI-only shortcuts that never consume Slack's 50-slot cap
+5df9d975af58c9efbd0e838e799460b2d1580d56	2026-08-04	feat(ux): C10 quick-session aliases — cli_aliases field (cm/r/ls/st/g/who), CLI-only shortcuts that never consume Slack's 50-slot cap
+64f00b7ab87b45ae19ae3f102a554381a8ae2e77	2026-08-04	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 4 updates
+8f4427a94d9f913934b2ce8a206574ebdd7c06f5	2026-08-04	chore(deps): Bump mcp from 1.27.2 to 1.28.1
+28ea2c1d623af796da798e4e17581842ddd1e731	2026-08-04	fix(test): D06 consent gate — tirith pipeline tests bypass via explicit env in autouse fixture
+60c15cafeaac3b391c1d94f99efb28f27987f291	2026-08-04	fix(test): D06 consent gate — tirith pipeline tests bypass via explicit env in autouse fixture
+57d07e88579cdf84c9d2e0cdba698940c41658b0	2026-08-04	feat(safety): D06 install-time EULA — consent-gated auto-installs (tirith), CLI/gateway scopes, XAVANI_ALLOW_AUTO_INSTALL headless opt-in
+7d709f5b67890d263c765d64d24fb36e6dd95028	2026-08-04	feat(safety): D06 install-time EULA — consent-gated auto-installs (tirith), CLI/gateway scopes, XAVANI_ALLOW_AUTO_INSTALL headless opt-in
+d2e9a23434a59600964757e01ab7fcc1198d3178	2026-08-04	fix(test): D02 telemetry assertions — rate tolerance and breakdown key handling
+a0b5a0341a8550bb3f65f26d9a9f781e5cdef236	2026-08-04	fix(test): D02 telemetry assertions — rate tolerance and breakdown key handling
+d8b69700a212996f3f3200b78eed5f5afe07d5db	2026-08-04	feat(safety): D02 dangerous-command telemetry — aggregates the D09 reasoning log into deny/allow rates, top reasons, top patterns
+eb375672f63f27cc829acf70de0ee1b2f401fed9	2026-08-04	feat(safety): D02 dangerous-command telemetry — aggregates the D09 reasoning log into deny/allow rates, top reasons, top patterns
+57edd6f30bbfb6e87bf7621370615e44a56fb12f	2026-08-04	feat(safety): D08 elevated-privilege re-verification — sudo approvals accumulate (allowlist path) until threshold forces explicit re-confirmation (XAVANI_PRIVILEGE_RECHECK)
+e9808f8ec68480ad29785dee00d2338923702c39	2026-08-04	feat(safety): D08 elevated-privilege re-verification — sudo approvals accumulate (allowlist path) until threshold forces explicit re-confirmation (XAVANI_PRIVILEGE_RECHECK)
+19ffe694be8ced15d66419a64ee12dad1fb03cf1	2026-08-04	feat(safety): D07 per-user approval scope — user-scoped session approvals (session_key::user_id), shared-session leakage prevention
+5d87d38935450da753be75536fc942d236b2a6fd	2026-08-04	feat(safety): D07 per-user approval scope — user-scoped session approvals (session_key::user_id), shared-session leakage prevention
+d450ce90a8169695d65d819a30bc73a71ef6892e	2026-08-04	feat(safety): D14 prompt injection detection — known-pattern scanner (instruction override, role confusion, jailbreaks) + gateway metadata tripwire
+376376a8744690ddbf5e1864fc321e904dc5a4d3	2026-08-04	feat(safety): D14 prompt injection detection — known-pattern scanner (instruction override, role confusion, jailbreaks) + gateway metadata tripwire
+787140f7a7b8ca5282ac424e6ea7fd11c257929c	2026-08-04	feat(safety): D12 outbound rate limiting — per-provider token buckets + global concurrency cap (XAVANI_OUTBOUND_RPS_<PROVIDER>)
+b7513f3b3940580c411f57a11590a8d358afc3a8	2026-08-04	feat(safety): D12 outbound rate limiting — per-provider token buckets + global concurrency cap (XAVANI_OUTBOUND_RPS_<PROVIDER>)
+1bfa587bb5438169143724ad30a73ccca43518b9	2026-08-04	feat(safety): D04 cost-per-minute spending guard — sliding-window burn-rate tracker, threshold alert (XAVANI_COST_PER_MINUTE_ALERT), wired into metrics collector
+00689bb26b28adf8c734bfa7d8a0a4bbf56f9e35	2026-08-04	feat(safety): D04 cost-per-minute spending guard — sliding-window burn-rate tracker, threshold alert (XAVANI_COST_PER_MINUTE_ALERT), wired into metrics collector
+614b6a841be8e3e5642709885d24ccc8355f627c	2026-08-04	feat(safety): D03 per-agent risk budgets — session budget with tier-weighted spending, exhausted budget forces re-approval (XAVANI_RISK_BUDGET)
+0570ee6943ecfc9c501c1d078c5b4cf87cd7d06c	2026-08-04	feat(safety): D03 per-agent risk budgets — session budget with tier-weighted spending, exhausted budget forces re-approval (XAVANI_RISK_BUDGET)
+c57384237a0ae8cb81077196ac83444372015cc0	2026-08-04	feat(reliability): A06 forked race detector — pytest-forked runner over race-prone modules (approval/MOA/gateway/tirith/cron), guard tests pin the contract
+f390f1f91349de876f2c8ab8d31115c061d09806	2026-08-04	feat(reliability): A06 forked race detector — pytest-forked runner over race-prone modules (approval/MOA/gateway/tirith/cron), guard tests pin the contract
+c4ae390d3520e7e97a3177536fb3ed2ee93fa9b1	2026-08-04	feat(reliability): A09 real-SQLite session fixtures — shared SessionStore/DB fixtures on tempdir homes, guard tests against mock drift
+4bcd9cf69caf19b5dd74178d8f8b4afe9461b53b	2026-08-04	feat(reliability): A09 real-SQLite session fixtures — shared SessionStore/DB fixtures on tempdir homes, guard tests against mock drift
+d836d1188c6630167cb1fac1953ed3b0881a4411	2026-08-04	feat(reliability): A16 preflight gate for long ops — writable/disk/stale-lock/network checks with named-resource failures
+7fcecb470ca39a88ee63eba4b423e049e0907f4a	2026-08-04	feat(reliability): A16 preflight gate for long ops — writable/disk/stale-lock/network checks with named-resource failures
+ae884d2c17f4e5723dd37651b626763961c08f29	2026-08-04	fix(test): A04 guard test REPO_ROOT path (tests/ is one level deep)
+0ee3adaccadb77145a850bc0a3b6735e5e701949	2026-08-04	fix(test): A04 guard test REPO_ROOT path (tests/ is one level deep)
+4f66894bb16039c3d052f75b62d30eaf2accd6a6	2026-08-04	feat(reliability): A04 deterministic xdist ordering — --dist=loadscope in canonical runner + CI core job (module tests stay on one worker)
+74c5e9dc9d6ff817a2a86eff606f76487ba8106e	2026-08-04	feat(reliability): A04 deterministic xdist ordering — --dist=loadscope in canonical runner + CI core job (module tests stay on one worker)
+cc2d71dd8398302f48962e7c9aacce2d84c5047e	2026-08-04	fix(gateway): C17 cid binding via _handle_message_traced wrapper — keeps _handle_message source intact for command-introspection tests (3 full-suite failures fixed)
+abde11a2a0c09431623771acf42c098ff405087c	2026-08-04	fix(gateway): C17 cid binding via _handle_message_traced wrapper — keeps _handle_message source intact for command-introspection tests (3 full-suite failures fixed)
+c225e88808f4ecafd78f4d44204db3cfcf1305ac	2026-08-04	feat(autonomy): G09 autonomous dependency scanning — OSV scan script over all lockfiles, summary + opt-in remediation PR (XAVANI_AUTO_DEP_PR=1)
+02b6147aa48d6aa5074b1c84df911aec4ade38f2	2026-08-04	feat(autonomy): G09 autonomous dependency scanning — OSV scan script over all lockfiles, summary + opt-in remediation PR (XAVANI_AUTO_DEP_PR=1)
+a073372b95adbdf861170327ea0e8ce010d009a7	2026-08-04	feat(autonomy): G04 proactive disclosure — risk + rollback blocks for risky command families, attached to approved guard results
+5a1eb80a1bc1926fa2e43b83bc0c043523e5c0cd	2026-08-04	feat(autonomy): G04 proactive disclosure — risk + rollback blocks for risky command families, attached to approved guard results
+0ef003d8a9d063ee85aa75044e22302810f362d4	2026-08-04	feat(autonomy): G08 context prefetch — git state + durable facts + pattern instincts injected at session start (XAVANI_DISABLE_PREFETCH opt-out)
+6ea4228c29504fa62762c10477acf7ad083c362b	2026-08-04	feat(autonomy): G08 context prefetch — git state + durable facts + pattern instincts injected at session start (XAVANI_DISABLE_PREFETCH opt-out)
+4b696a890f052d11c3329f400149306bdfb01e7c	2026-08-04	feat(intelligence): B01 instinct registry — persistent tool-chain pattern store with frequency confidence, contiguous matching, advisory hint formatting
+14b1cc3ed86ad67b8034c127dd04229aa4721b7a	2026-08-04	feat(intelligence): B01 instinct registry — persistent tool-chain pattern store with frequency confidence, contiguous matching, advisory hint formatting
+ac365263856bd458ef55a9a048f66f4f4ec45cd0	2026-08-04	feat(intelligence): B05 model router V2 — cost+latency-aware routing engine (ProviderStats rolling window, SLA compliance, cheapest-viable pick)
+046371670c12c4ce1a5efdb8d2e5453231e11a24	2026-08-04	feat(intelligence): B05 model router V2 — cost+latency-aware routing engine (ProviderStats rolling window, SLA compliance, cheapest-viable pick)
+1d60ac342dbf7db672c10235d29793ef0bb026db	2026-08-04	feat(intelligence): B10 goal decomposition with progress tracking — deterministic subgoal splitting, per-subgoal status, back-compat string preservation
+374d9d496df6637dbbae43e2f6419bd172721b7c	2026-08-04	feat(intelligence): B10 goal decomposition with progress tracking — deterministic subgoal splitting, per-subgoal status, back-compat string preservation
+c390ab728f7df13fac710e789c7af0a8300b83ea	2026-08-04	feat(intelligence): B02 session summarizer with confidence scoring — deterministic fact extraction, threshold-filtered recall injected into agent context
+f2ea72141a09b3accabd31c74cd439d640bf7a72	2026-08-04	feat(intelligence): B02 session summarizer with confidence scoring — deterministic fact extraction, threshold-filtered recall injected into agent context
+d6d71be49d5d6b30a4b59f5a80fe4d0cf7386438	2026-08-04	feat(observability): E10 perf regression detector — cold-import p95 benchmarks vs committed baseline, CI gate at +20%
+2251e78b44941fe32c357c71d7c74ac5960dd484	2026-08-04	feat(observability): E10 perf regression detector — cold-import p95 benchmarks vs committed baseline, CI gate at +20%
+67ce77bb17e928266011e6e8b6c752d8c27b1b10	2026-08-04	feat(observability): E06 error budgets — per-subsystem SLO trackers (gateway 99.9/agent 99.5/tools 99), 1h rolling window, wired into metrics collector
+e13d34d6f40d612c8b0ef88bbd574e5d479273aa	2026-08-04	feat(observability): E06 error budgets — per-subsystem SLO trackers (gateway 99.9/agent 99.5/tools 99), 1h rolling window, wired into metrics collector
+9e6d6492a10845ff2e173f36326347d72a84179c	2026-08-04	feat(observability): E08 tool-level health checks — registry health_fn contract + aggregation, terminal backend probe wired
+7b8427fb1219361535e08e393851adbc2eff0ff0	2026-08-04	feat(observability): E08 tool-level health checks — registry health_fn contract + aggregation, terminal backend probe wired
+b6e96d0b196d74cf4a9a0c0293716b883eae6ff5	2026-08-04	feat(observability): E01 latency histograms — p50/p95/p99 per tool in summaries + Prometheus text renderer
+ea2a8ec802664390a1c1fc02729db6db96a83af5	2026-08-04	feat(observability): E01 latency histograms — p50/p95/p99 per tool in summaries + Prometheus text renderer
+b3d22277d363ed80953f4fd17786ae79d80527ba	2026-08-04	feat(ops): C20 error recovery map — 10 error categories to actionable fixes, surfaced on top-level crashes
+604850a53029f4d0a68df62776c49e301aff7020	2026-08-04	feat(ops): C20 error recovery map — 10 error categories to actionable fixes, surfaced on top-level crashes
+3d198b232a9ef04abb9dfb156a158b728f0c8c7c	2026-08-04	feat(ops): C19 config diff — xavani config diff [backup.yaml] with flat-key added/removed/changed report (defaults view when no backup)
+a0692e62e0320108df617c6a65d94ec09c4cd06e	2026-08-04	feat(ops): C19 config diff — xavani config diff [backup.yaml] with flat-key added/removed/changed report (defaults view when no backup)
+e271acdc63f5f82d061dfc78ab712c46f65d172b	2026-08-04	feat(ops): C18 env var documentation generator — scans os.getenv/os.environ/get_session_env call sites, emits docs/reference/env-vars.md (753 vars)
+2e4fca714d85aa1044760ede6cd12a79fd7a69f8	2026-08-04	feat(ops): C18 env var documentation generator — scans os.getenv/os.environ/get_session_env call sites, emits docs/reference/env-vars.md (753 vars)
+b8dfe4a9420977a19f53786937f382c04aebd487	2026-08-04	feat(ops): C17 gateway correlation IDs — task-local cid bound per message, injected into every log record via record factory (end-to-end tracing)
+b90a0d62c4d74dd0e4f0ad644aee8d64b569448d	2026-08-04	feat(ops): C17 gateway correlation IDs — task-local cid bound per message, injected into every log record via record factory (end-to-end tracing)
+e24b6a9517c1f4763474c3f5768b9a7a87572ee1	2026-08-04	feat(safety): D09 approval reasoning log — JSONL trail of every decision (allow/deny/timeout) with reason category, pattern, session (XAVANI_APPROVAL_REASON_LOG=0 opt-out)
+28ba06eb91275097878348d820a5ec2c3df5a064	2026-08-04	feat(safety): D09 approval reasoning log — JSONL trail of every decision (allow/deny/timeout) with reason category, pattern, session (XAVANI_APPROVAL_REASON_LOG=0 opt-out)
+926c4b21240bcfaab84f1d199a49c8c0cbab151c	2026-08-04	feat(safety): D13 execution-input sanitizer — unwrap markdown-fenced code args, drop trailing prose after closing fence (execute_code entry)
+7f3742f330d89f31328547a2a40eb983dcc922b8	2026-08-04	feat(safety): D13 execution-input sanitizer — unwrap markdown-fenced code args, drop trailing prose after closing fence (execute_code entry)
+97e3ca99c9acb6dfbdd7d88b16f307d29c60b200	2026-08-04	feat(safety): D11 skill modification audit trail — JSONL before/after SHA-256 records for every skill_manage mutation (XAVANI_SKILL_AUDIT=0 opt-out)
+87d65bf80315b50413f6c81c4d217c5731c05f11	2026-08-04	feat(safety): D11 skill modification audit trail — JSONL before/after SHA-256 records for every skill_manage mutation (XAVANI_SKILL_AUDIT=0 opt-out)
+f303d4c57fec59596e1f6e07914d4ae2c736d6a7	2026-08-04	feat(safety): D10 session data lifecycle — inactivity-based expiry (last_active_at maintained per append/reopen), permanent opt-in, XAVANI_SESSION_EXPIRE_DAYS gate in auto-maintenance
+593310397de51c1c1de2b94bf1620829f198dc02	2026-08-04	feat(safety): D10 session data lifecycle — inactivity-based expiry (last_active_at maintained per append/reopen), permanent opt-in, XAVANI_SESSION_EXPIRE_DAYS gate in auto-maintenance
+4e32f94373e86f44a9c597bf78f6e280d243be11	2026-08-04	feat(reliability): A03 ContextVar verification harness — thread isolation, copy_context propagation, asyncio isolation, token reset, applied to all 18 session-state ContextVars
+cc10ee049f1f78ef11625fd8e002b109d7eb4505	2026-08-04	feat(reliability): A03 ContextVar verification harness — thread isolation, copy_context propagation, asyncio isolation, token reset, applied to all 18 session-state ContextVars
+c73ce82b8fb1928c0acc1e8bd2294a0de237b586	2026-08-04	fix(version): sync xavani.py VERSION banner to 0.7.2 (drifted from ACP/pyproject sync contract)
+33ef0a78a466b08d7cbf48506bdf9d36b3fd6883	2026-08-04	fix(version): sync xavani.py VERSION banner to 0.7.2 (drifted from ACP/pyproject sync contract)
+4f2c00d723b4da45f23b0a9ada6b6b2a92bb2e8c	2026-08-04	feat(reliability): A18 XAVANI_HOME filesystem validation — writability, free-space, flock, and network-FS probes at CLI startup (XAVANI_SKIP_HOME_CHECK=1 opt-out)
+beea284c69a13764174b57b56a9bcdde9213c57f	2026-08-04	feat(reliability): A18 XAVANI_HOME filesystem validation — writability, free-space, flock, and network-FS probes at CLI startup (XAVANI_SKIP_HOME_CHECK=1 opt-out)
+60a5d9771a70b959b8dd1c64e7eb1ee8ad215dbc	2026-08-04	feat(reliability): A10 audit logging verbosity — XAVANI_AUDIT_LOG 0/1/2 gates AuditLog + OAG audit writes (denials survive at level 1)
+eb6513f840aaae18acbcfde6f05723c60e0f236b	2026-08-04	feat(reliability): A10 audit logging verbosity — XAVANI_AUDIT_LOG 0/1/2 gates AuditLog + OAG audit writes (denials survive at level 1)
+c177697bb88513e84e13e91f71658732ac44c352	2026-08-04	feat(reliability): A12 hash-based state file integrity — SHA-256 sidecars for config.yaml, PRAGMA quick_check for session/memory DBs (StateCorruptionError on mismatch)
+00848c20f5210f059804deb81457f91a84820cad	2026-08-04	feat(reliability): A12 hash-based state file integrity — SHA-256 sidecars for config.yaml, PRAGMA quick_check for session/memory DBs (StateCorruptionError on mismatch)
+568d1425989bc89468e47ecd9934efd6413169bb	2026-08-04	security(privacy): lock session DB + dir to owner-only (0600/0700) — transcripts protected at rest
+1148df93469728017ffe48f85e4d0955b1a0a928	2026-08-04	security(privacy): lock session DB + dir to owner-only (0600/0700) — transcripts protected at rest
+84050c029647ef238beb74bfe4ae57516f3653b4	2026-08-04	security(egress): enforce egress allowlist at the httpx transport layer (D03) — default-deny blocks non-allowlisted hosts before any socket opens
+a77e2404b10145d3210d61ffff30aef0e0a6f442	2026-08-04	security(egress): enforce egress allowlist at the httpx transport layer (D03) — default-deny blocks non-allowlisted hosts before any socket opens
+f9affd79ce1530c56c5e16b3c9b76b28d59e40c4	2026-08-04	chore(deps): update to latest releases — aiohttp 3.14.3, anthropic 0.120.2, cryptography 50, croniter 6.2.4, boto3, firecrawl, fastapi, ACP 0.12
+94a16963cb93d85054d911f66e0d16830d8d8ada	2026-08-04	chore(deps): update to latest releases — aiohttp 3.14.3, anthropic 0.120.2, cryptography 50, croniter 6.2.4, boto3, firecrawl, fastapi, ACP 0.12
+26c63e73139f2f6a0091717a092050734761133e	2026-08-04	feat(quality): B06 reasoning budget cap, B12 adversarial injection tests, E03 anomaly detection
+5e50672b6aebbd85512afa9c5507b5a8147d0cd0	2026-08-04	feat(quality): B06 reasoning budget cap, B12 adversarial injection tests, E03 anomaly detection
+51f39ff6ed5d0df6956ca669a04d921683b8ac44	2026-08-04	feat(quality): A17 flaky quarantine, A19 failure labeling, A14 seed capture, D15 signal timeout, E05 state dump, E07 full traceback, D01 risk tiers, D05 chain detection, C06 validate, C13 config schema, C16 title fallback, G07 notifications, session export HTML/MD
+c5e1b6fda4b88bf1653f10a4b199a55111d8bf75	2026-08-04	feat(quality): A17 flaky quarantine, A19 failure labeling, A14 seed capture, D15 signal timeout, E05 state dump, E07 full traceback, D01 risk tiers, D05 chain detection, C06 validate, C13 config schema, C16 title fallback, G07 notifications, session export HTML/MD
+d3d0c7b96541ad7c90a44fb7123b174342ea4f62	2026-08-04	feat(ops): systemd sd_notify support + gateway service unit (A10) — READY=1 on startup
+ac94df13dd398cf3e3c173b81d2d71e61c226f25	2026-08-04	feat(ops): systemd sd_notify support + gateway service unit (A10) — READY=1 on startup
+fa96256a53460586963c5edc84af400904354ffe	2026-08-04	ci: skills-index freshness watchdog (F06) — 4-hourly stale-index check + auto-issue
+25bbe4f4067943ed5c9dee279d4db6bfb76daf95	2026-08-04	ci: skills-index freshness watchdog (F06) — 4-hourly stale-index check + auto-issue
+09b0844be15f13be199216d2ff993c94ba4a3916	2026-08-04	feat(ops): warn at 80% RSS in memory monitor (E04)
+cd84d84aa48ebc11aa5cd5f361914639fe5ea8ce	2026-08-04	feat(ops): warn at 80% RSS in memory monitor (E04)
+a99307697cf2d8729b39f2de94e1b30f7bdbfefb	2026-08-04	docs: brainstorm 50 major updates (round 2) — reliability, intelligence, security, operability, distribution, autonomy
+0a76537b360e81491cc4f5b92e11e80314277f6d	2026-08-04	docs: brainstorm 50 major updates (round 2) — reliability, intelligence, security, operability, distribution, autonomy
+074b1573134b242419794607c7ed7eb46a9e6b7a	2026-08-04	fix(install): root installer delegates to canonical scripts/install.sh (kills dual-installer drift, adds Node/Termux path)
+516784a8f23d2003fd2f724f08c4bf9c211e00bb	2026-08-04	fix(install): root installer delegates to canonical scripts/install.sh (kills dual-installer drift, adds Node/Termux path)
+42d11dd15130dd912db0e8ccea023c361969c4a0	2026-08-04	feat(learning): learning graph + journey CLI — learned skills & memories on a timeline with detail/delete/edit
+bdff1e15ffd14475c8008b658791b7f569f157ac	2026-08-04	feat(learning): learning graph + journey CLI — learned skills & memories on a timeline with detail/delete/edit
+09f83655a2572b82fc764d714ca948f27f3b4f5a	2026-08-04	security(gateway): neutralize untrusted user names / topics / descriptions in session prompts (prompt-injection defense)
+df1fa406074d2ee6faa86d8ade10094cf4de6ae6	2026-08-04	security(gateway): neutralize untrusted user names / topics / descriptions in session prompts (prompt-injection defense)
+b2538e9d91e6ec422eed230a8d925741a9655e1e	2026-08-04	chore(deps): Bump aiohttp from 3.14.1 to 3.14.3
+95c3a64052dfeb2ce9f5532b6ddc353aa230231a	2026-08-04	chore(deps): Bump cryptography from 49.0.0 to 50.0.0
+adfc97eb226e9bae637ee707bf113e7746490bcc	2026-08-04	feat(memory): MemoryManager reliability port (background executor, flush_pending, notify_memory_tool_write, shutdown drain) + CLI exit flush
+565c62654bf67cc714a7f8295133bfc60e5c25bb	2026-08-04	feat(memory): MemoryManager reliability port (background executor, flush_pending, notify_memory_tool_write, shutdown drain) + CLI exit flush
+4e64593476b78839ce3e9427ae340d69e5056ad4	2026-08-04	feat(memory): wire xavani_memory episodic+procedural store into the agent loop (recall in prompt, record per turn)
+0e6d11c259543440ff4a273413582449b38f0d73	2026-08-04	feat(memory): wire xavani_memory episodic+procedural store into the agent loop (recall in prompt, record per turn)
+5079e1abc8736d74af895b84623057d4be2aa3be	2026-08-04	feat(agent): bounded error-body reads (anti-hang/anti-OOM) across Gemini + Code Assist adapters
+893e18c7c99b2519d5ce3d5e7aabd4ddcacfa914	2026-08-04	feat(agent): bounded error-body reads (anti-hang/anti-OOM) across Gemini + Code Assist adapters
+91eda641c34b986d8eb7fa7716e0e9e0c475a32a	2026-08-04	feat(quality): session-DB write lock, persist-isolated forks, Termux-aware skills, write-approval gate, ACP version CI check, pyproject hardening
+5dda9689e2159a676cdc91c32819a02537cd24ca	2026-08-04	feat(quality): session-DB write lock, persist-isolated forks, Termux-aware skills, write-approval gate, ACP version CI check, pyproject hardening
+688dfaaab33edade5f4ca720398775d0e5a10ea5	2026-08-04	feat(config): raise default iteration budget to 300 across agent, CLI, TUI, subagents
+2aa51fd4d36ef874b7579adaeb3cbbd33079168e	2026-08-04	feat(config): raise default iteration budget to 300 across agent, CLI, TUI, subagents
+7b8125281520dea0ec8d2489026a538bd8ba75a5	2026-08-04	docs(website): regenerate skill docs; remove stale the upstream project skill pages
+56808a565b93dc56eeec70df132b67e0f73d0a39	2026-08-04	docs(website): regenerate skill docs; remove stale hermes-agent skill pages
+5ad5bcf0d19ea423691cc270c568e7fe69515dbb	2026-08-04	feat(agent): kanban worker terminal-tool stop guard (port from upstream, XAVANI_* env)
+305a46bd2d5bacb12676617e15bc8920d9d5e1d3	2026-08-04	feat(agent): kanban worker terminal-tool stop guard (port from upstream, XAVANI_* env)
+3c8c5d4d4d616d8aa38fc3225e9ac84d7208403b	2026-08-04	feat(agent): runaway-loop detector (A11) — break on N identical tool-call repeats
+08ab266bdc0f1fff9e564fb0b7068388969c5844	2026-08-04	feat(agent): runaway-loop detector (A11) — break on N identical tool-call repeats
+158522d895121e1a14fd9e291bbd4d9e33e6cc18	2026-08-04	test: restore plugins package in managed-browser fixture (fixes cross-test sys.modules poisoning)
+d24cb4a7c08fc81d7642dbc0fd32971fb86a8dc0	2026-08-04	test: restore plugins package in managed-browser fixture (fixes cross-test sys.modules poisoning)
+4a3c7938bc2f60b1e5256b406679d5ce8b7d4014	2026-08-04	fix(security): upgrade mcp to 1.27.2 (GHSA-hvrp-rf83-w775); npm audit fix all lockfiles
+b98236d215d6ada4c89866091a7c26646a929d82	2026-08-04	fix(security): upgrade mcp to 1.27.2 (GHSA-hvrp-rf83-w775); npm audit fix all lockfiles
+141443c5db2646354bb1151576e1d3e8505768dd	2026-08-04	chore(deps): Bump undici from 7.28.0 to 7.29.0 in /website
+374b5d4e27b50f339ad3ea95843b48e4897b6919	2026-08-04	chore(deps): Bump fast-uri from 3.1.2 to 3.1.5 in /website
+b63db18f037be15d98f17113f4e681c01e196834	2026-08-04	chore(deps): Bump brace-expansion from 1.1.14 to 1.1.18 in /website
+75b7ff842b766be7cc1a16cce0e4db0b49f19e79	2026-08-04	chore(deps): Bump postcss from 8.5.19 to 8.5.25 in /web
+19a09f8ecfe13b3d57b2ac7dd328aa2cb364adcc	2026-08-04	test: add shared wait_for_state poller; de-flake gateway approval polls (A01); sync version to 0.7.2
+a3b9bfdb2cfc609a8e40649381e526c453bc11b6	2026-08-04	test: add shared wait_for_state poller; de-flake gateway approval polls (A01); sync version to 0.7.2
+0f14e223f0f66b807bc014c77ba1846961b863af	2026-08-01	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 5 updates
+c7cb428f0639e88c73e0f787dd0a3af6c21339ca	2026-08-01	chore(deps): Bump postcss from 8.5.15 to 8.5.25 in /website
+9b9b84a78fb0384cafd03ceca728482a77aa3c07	2026-08-01	chore(release): v0.7.2 deploy readiness - blocking core-gate CI failure budget
+f54dbd54ee5e1a2601efd6bc23729f0754fb7744	2026-08-01	chore(release): v0.7.2 deploy readiness - blocking core-gate CI failure budget
+0e3f68489a9f13ba07091bf4271f4465eaa3c381	2026-08-01	Fix tirith gateway install hang, MOA back-compat, approval import; harden gateway/MOA tests; add 100-update brainstorm
+55de3430670152707c7eceb87ec79c3b9e61a1c6	2026-08-01	Fix tirith gateway install hang, MOA back-compat, approval import; harden gateway/MOA tests; add 100-update brainstorm
+29604eb680bf5166db3cc7b891dc58c05e81d9aa	2026-08-01	chore(deps): Bump sanitize-html from 2.17.4 to 2.17.6 in /web
+33e22cf0e24227bbd826a77d6774128dc1d4be0f	2026-07-29	chore(deps): Bump body-parser from 1.20.5 to 1.20.6 in /website
+0c525f77f17753be57e3bf46b24cdf136c2428ea	2026-07-28	chore(deps): Bump js-yaml and eslint in /web
+f8f586bbb74a35d6c5dc45416c9f29d6d9d401f6	2026-07-27	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 4 updates
+1b50714603d8bb4429e9d3319aca30e99e881533	2026-07-27	chore(deps): Bump webpack-dev-server from 5.2.5 to 5.2.6 in /website
+d83e2426192ef387eaabb501509e6a4f08b1d24a	2026-07-26	chore(deps): Bump sharp in /scripts/whatsapp-bridge
+7274b94f5319ba33d7c3cb159b1eff7d5e15b889	2026-07-25	chore(deps): Bump shell-quote from 1.8.4 to 1.10.0 in /website
+747137a2da2cddd8ec70f8b7eeee2487d38d984a	2026-07-25	chore(deps): Bump fast-uri from 3.1.2 to 3.1.4 in /website
+3a30680e2e81175e2a063de5d1730d868348ddfa	2026-07-24	chore(deps): Bump dompurify from 3.4.11 to 3.4.12 in /website
+a8bdba3a996281a846f2c554bd36ebb562daa859	2026-07-24	chore(deps): Bump svgo in /website
+8fbdab1bd79bd6e6613d2851561eebc656c1f33e	2026-07-21	chore(deps-dev): Bump brace-expansion from 1.1.14 to 1.1.16 in /ui-tui
+cac87683be50a36e376e619964645076edcac83d	2026-07-20	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 5 updates
+036e4185fc620f4d6ceaa8410d9209d4755268ef	2026-07-16	chore(deps): Bump websocket-driver from 0.7.4 to 0.7.5 in /website
+5f947e3899a5eb99e544fcc77afb1c202e1f3fa9	2026-07-15	fix(nix): refresh npm lockfile hashes after @babel/core downgrade; make auto-fix resilient to missing APP_ID
+b90def005b230aba98d511566111827d66c3fce4	2026-07-15	fix(nix): refresh npm lockfile hashes after @babel/core downgrade; make auto-fix resilient to missing APP_ID
+f8b5c9bb435b0ba38c72d1657dacf553643572e0	2026-07-15	fix(build): pin @babel/core to v7 to resolve peer dep conflict with @babel/cli@7
+26938262517d19e6037f4794f37f76d5ab3b2c17	2026-07-15	fix(build): pin @babel/core to v7 to resolve peer dep conflict with @babel/cli@7
+134a817c5d996266bab7bf69e9153cb7383c2c5a	2026-07-13	fix(ci): update deprecated action SHAs to Node.js 22+ compatible versions
+981157600662e2480c97acb6050940470da04534	2026-07-13	fix(ci): update deprecated action SHAs to Node.js 22+ compatible versions
+bf0079933d745d2ecbfac0852d2e9f3ce8b8ea2e	2026-07-13	fix(pages): add .nojekyll to disable built-in Jekyll builder (conflicts with custom deploy workflow)
+f28020e0dbe534da80e72ec314b1178e1e21e9b7	2026-07-13	fix(pages): add .nojekyll to disable built-in Jekyll builder (conflicts with custom deploy workflow)
+2eaf2fc75bc739d85221f9d8c42db0e6b1a81a8f	2026-07-13	fix(nix): refresh npm lockfile hashes
+015f92e2b16d3259cf7226d014625fb8d75d81e1	2026-07-13	fix(nix): refresh npm lockfile hashes
+76b83f1530b43b7c4769fb327a1cea016a702458	2026-07-13	fix(ci): enable persist-credentials for nix-lockfile push
+6955bf737c93b2e71bdb33396f5375505841dd95	2026-07-13	fix(ci): enable persist-credentials for nix-lockfile push
+29f3b8f261914a45112a9e672dc74c8ae1a5fca9	2026-07-13	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 3 updates
+c979dadfc3a63ae6223a8c3924175ff2ff2db4c8	2026-07-13	fix(codeql): remove advanced workflow - default setup is active, config file path set in GH settings
+ece1b3274e767beda452ba2eac9db3ea80ec2893	2026-07-13	fix(codeql): remove advanced workflow - default setup is active, config file path set in GH settings
+b6ba1f53a0fb74de2def1ef4abdcf04261d1da9c	2026-07-13	fix(codeql): add CodeQL workflow with query filters for false positives
+27945955fd67c9649ce6cfaa1384142d3d414976	2026-07-13	fix(codeql): add CodeQL workflow with query filters for false positives
+f2f9d414d9f9a57acf22fa7b2ffcff60fe4e0485	2026-07-13	fix(codeql): add workflow with query filters for false positives
+81f9197706d256358cd5efdad5e0826df4de8efc	2026-07-13	fix(codeql): add workflow with query filters for false positives
+afa5365b7c7415d48f81e4b8bbd7c5aacfb09a24	2026-07-13	chore: trigger CodeQL re-scan on main
+2c85c249afc863533f5393bd68befd19693cd49d	2026-07-13	chore: trigger dependency graph re-scan after security fixes
+d8d2591674f97a25c0f7fb805d59624f29c138f5	2026-07-13	chore: trigger dependency graph re-scan after security fixes
+a5f6bdceb4f9eea40dfa8b9896554306deb75256	2026-07-13	fix(security): address all 112 GitHub security alerts
+cc4803b6fcb0d8a1e7bbdcb1943f0588c2e6f723	2026-07-13	fix(security): address all 112 GitHub security alerts
+b14f2ebc59b4a720728c195fe6c3da2ad1ffdf3f	2026-07-07	chore(deps-dev): Bump js-yaml from 4.1.1 to 4.3.0 in /ui-tui
+f1d14bde0533fde51dbf220072667c470a11820d	2026-07-07	fix(ci): add missing skill-doc generation step to Build Skills Index workflow
+8cf86e99d97a2d66d48651e9fc1912a214e6c34b	2026-07-07	fix(ci): add missing skill-doc generation step to Build Skills Index workflow
+99c6110a408c0dd70726fe299ac101feec5f3db7	2026-07-07	experiment: add defensive config type validation in _get_platform_tools
+e58b78f436f707fa93bc93529ac3ff23301d8672	2026-07-07	experiment: add defensive config type validation in _get_platform_tools
+ce6203f550355e9daa546655c6c66bf5dfa1da10	2026-07-06	chore(actions)(deps): Bump marocchino/sticky-pull-request-comment
+f45e94fdcb9dd438602ce9c40d163a987bd8a076	2026-07-06	chore(actions)(deps): Bump docker/setup-buildx-action
+f7ba2508ed46c5f2671dfa1de25df4f8354f9f07	2026-06-28	experiment: regenerate sidebar and skill docs from SKILL.md sources
+92d80a2930c0beb9bcfc2a3f09bc08bba1a28921	2026-06-28	experiment: add defensive config type validation in _get_platform_tools
+d0c57e388e8845b9364a36c19d63828808f7c0e1	2026-06-28	experiment: add missing registry tools to _XAVANI_CORE_TOOLS (organize_files, eval_harness, guidelines_gate, plan_emails, plan_day)
+8a8b986055e5d2b3a9a3309c2351dea1a26c03b0	2026-06-22	chore(actions)(deps): Bump cachix/cachix-action
+7f751e6558fd5bdd514f2668fd5bf736a5280983	2026-06-20	chore(deps): Bump pydantic-settings from 2.13.1 to 2.14.2
+3c71cb099c54c4857ddd65dd06ec657752c38e7f	2026-06-20	chore(deps): Bump msgpack from 1.1.2 to 1.2.1
+1208150d266cb102d4a03f5040bed371fe1f68aa	2026-06-19	chore(deps): Bump tornado from 6.5.6 to 6.5.7
+ca4df97e3d19bebd88d042479143b1e1af5cfab6	2026-06-19	chore(deps-dev): Bump js-yaml from 4.1.1 to 4.2.0 in /web
+f69dfa32c444a3227473cc92bb5b561928960fe5	2026-06-19	chore(deps): Bump starlette from 1.0.1 to 1.3.1
+627c27f3082e9bf0038068aaf40c83ff1e758c34	2026-06-19	chore(deps-dev): Bump vite from 8.0.13 to 8.0.16 in /ui-tui
+2b9cd026b5e388ebc820d8680e90713824053ecc	2026-06-19	chore(actions)(deps): Bump actions/checkout from 4 to 7 (#41)
+fd4125e978fcb22936ec3ca9fe415063a4cb162c	2026-06-19	chore(actions)(deps): Bump actions/checkout from 4 to 7 (#41)
+2bce26025712ec2afba95a49e5e7e1a111609921	2026-06-19	chore(deps): Bump dompurify from 3.4.5 to 3.4.11 in /website (#50)
+40df8e53b3923c8c7bbe587ed9b96a826e5ae0ab	2026-06-19	chore(deps): Bump dompurify from 3.4.5 to 3.4.11 in /website (#50)
+0141f921f837bceee27eae853bc70ec8f57bd4b7	2026-06-19	chore(deps): Bump undici from 7.25.0 to 7.28.0 in /website (#49)
+40e2406b112345df82bcc77e733ba4f1a150e2a2	2026-06-19	chore(deps): Bump undici from 7.25.0 to 7.28.0 in /website (#49)
+b93546094ee96accd8b054c5475eb59390085dd0	2026-06-19	chore(actions)(deps): Bump actions/checkout from 4 to 7
+6a19b9f5b7c0787e1a55046485cdc194bb3f0db3	2026-06-19	chore(deps): Bump webpack-dev-server from 5.2.4 to 5.2.5 in /website (#48)
+d61bd62091975ecd21f8bfd1cb7eb899944f4761	2026-06-19	chore(deps): Bump webpack-dev-server from 5.2.4 to 5.2.5 in /website (#48)
+7d077a7c0612d68d14825d967f468015b604927b	2026-06-19	chore(deps): Bump ws in /website (#47)
+fcfe67b26cf8db5fef7f99861df9f176e41831c4	2026-06-19	chore(deps): Bump ws in /website (#47)
+ffe06907381f9e03fe7d9400902a79a3cdc336bb	2026-06-19	chore(deps): Bump launch-editor from 2.13.2 to 2.14.1 in /website (#46)
+936cd3cc98558348dcf85d5638172a8a48fe91fe	2026-06-19	chore(deps): Bump launch-editor from 2.13.2 to 2.14.1 in /website (#46)
+f33ba62bbfd25032eb24c05f4020749c648d4739	2026-06-19	chore(deps): Bump python-multipart from 0.0.27 to 0.0.31 (#43)
+58d3965ee7f120228062c2128149e14402ce6f84	2026-06-19	chore(deps): Bump python-multipart from 0.0.27 to 0.0.31 (#43)
+0077c3332d42b6e4eecc355e13ba6b43287fd7d3	2026-06-19	chore(actions)(deps): Bump astral-sh/setup-uv from 5.4.2 to 8.2.0 (#42)
+7a84ff27ff4e03f14f6d9401f1958da7a84e048a	2026-06-19	chore(actions)(deps): Bump astral-sh/setup-uv from 5.4.2 to 8.2.0 (#42)
+7badd887e330c0d85f235a780c497e1af84d256a	2026-06-19	chore(actions)(deps): Bump gitleaks/gitleaks-action from 2 to 3 (#40)
+64ad19e51741cef0d4488c15260f3cdbc53471c6	2026-06-19	chore(actions)(deps): Bump gitleaks/gitleaks-action from 2 to 3 (#40)
+dc3c30ee7598c3016b45063ce924986476dc51df	2026-06-19	chore(actions)(deps): Bump actions/setup-python from 5 to 6 (#39)
+38d0f32b48c5f110347633af445a1b41d3aea08e	2026-06-19	chore(actions)(deps): Bump actions/setup-python from 5 to 6 (#39)
+e0a9e313b45033595514144d2f9091d1f611ebe6	2026-06-19	chore(actions)(deps): Bump sigstore/gh-action-sigstore-python (#38)
+7266a376c4d1030ae4ed8bc826ef91c24c7717ca	2026-06-19	chore(actions)(deps): Bump sigstore/gh-action-sigstore-python (#38)
+2ebfe22cf0e171203c48cd8176a3e7865a67432f	2026-06-19	fix(skill): scrub upstream -> xavani in kanban-video-orchestrator setup template (#56)
+b3d4902ebd2a7f8dc0a006ca3299f3ee30c18e68	2026-06-19	fix(skill): scrub hermes -> xavani in kanban-video-orchestrator setup template (#56)
+c77edac2f49d4e9529d70a61ac37652b3430739b	2026-06-19	fix(skill): scrub upstream -> xavani in kanban-video-orchestrator setup template
+86fd79c1ed7e493386790df55f4c571803657095	2026-06-19	docs(config): scrub upstream -> xavani in cli-config.yaml.example (#55)
+a7b8431899a02ca7583c53220e29ffbde451811d	2026-06-19	docs(config): scrub hermes -> xavani in cli-config.yaml.example (#55)
+9a357e91448b4ba0279b5729e6d546b2a403bcd4	2026-06-19	docs(config): scrub upstream -> xavani in cli-config.yaml.example
+d797a8b0bbcb4d0f300face6e158673fafd48f6d	2026-06-19	chore(web): scrub @the upstream project/ui → @xavani/ui (npm alias) (#51)
+1fb9fa537622841e5a7704f7c872d7896ddb45ca	2026-06-19	chore(web): scrub @nous-research/ui → @xavani/ui (npm alias) (#51)
+f02b6b1cbc54b7db93e9078f88cda1926003f55a	2026-06-19	chore(gateway): scrub upstream -> xavani + migrate legacy service/data (#54)
+17a0ccdd53137224af6f4349f180719c206fa53f	2026-06-19	chore(gateway): scrub hermes -> xavani + migrate legacy service/data (#54)
+cdb60a82b7406f7cbd6ecc07241fa4355f36d6e8	2026-06-19	fix(install): port Windows installer upstream -> xavani + migrate legacy home (#52)
+321f2b1218d21e8c0f218a4919cbc427529f97d3	2026-06-19	fix(install): port Windows installer hermes -> xavani + migrate legacy home (#52)
+4db9f3af9fd497a564c5b34fca27fd99b145af0a	2026-06-19	Merge branch 'main' into chore/scrub-ui-alias
+4a6acb32e0642e992a12e6e0b4b39d233d553231	2026-06-19	fix(windows): replace os.kill(pid,0) liveness probe with psutil.pid_exists (#53)
+28d0c071d9b88e2f5117a286d804672c9999276f	2026-06-19	fix(windows): replace os.kill(pid,0) liveness probe with psutil.pid_exists (#53)
+f3b445e8123fc9514c6beab87d2175857e90203e	2026-06-19	chore(gateway): scrub upstream -> xavani + migrate legacy service/data
+fc15ebf77d0a73531b8d2785c97cde59e9f31d2f	2026-06-19	fix(windows): replace os.kill(pid,0) liveness probe with psutil.pid_exists
+91e509821979b276cd1f6b5f49257c7140716ba4	2026-06-19	fix(nix): refresh web npm lockfile hash for @xavani/ui alias
+d7d311fcebf4eb13c7b6f6eb5fc5fa6841046658	2026-06-19	fix(install): port Windows installer upstream -> xavani + migrate legacy home
+f1071cd1871e987932df5fd1898dcf809b84bd80	2026-06-19	chore(web): scrub @the upstream project/ui -> @xavani/ui via npm alias
+0d174fdf603bcadddd2768bec8d3d5b574a9a332	2026-06-18	chore(deps): Bump dompurify from 3.4.5 to 3.4.11 in /website
+a22a99a0618f61e180ec56ff624064efb609698a	2026-06-18	feat(tools): email & day planner — triage, action items, unified plan
+4c5d2512bc3c3d07e97c13d96b01e1cf429211ec	2026-06-18	feat(tools): email & day planner — triage, action items, unified plan
+3ef108d19099266f0053c0648c4b397cfe18fea8	2026-06-18	chore(deps): Bump undici from 7.25.0 to 7.28.0 in /website
+03d18693129a2c207b14c3beb42b1e0246717192	2026-06-18	feat(tools): automatic file organizer — safe, reversible, real-time watcher
+24b167b20130f996f0a40bff1c45846ff7ad62e6	2026-06-18	feat(tools): automatic file organizer — safe, reversible, real-time watcher
+3af2ac9c0b829417093c4b4be051542a2bbba755	2026-06-18	chore(actions)(deps): Bump astral-sh/setup-uv from 5.4.2 to 8.2.0
+f3a9be40e78419de548af0ef44e8092fc255d1c6	2026-06-18	test(windows): skip POSIX-only live-system-guard self-test on win32
+1ca2651a4e01ee8d2880ee8045ffdf4fe976f69f	2026-06-18	test(windows): skip POSIX-only live-system-guard self-test on win32
+486dde05053a7f646d2421f3696eca91d6cc2aa6	2026-06-18	ci(windows): make test run resilient to xdist worker crashes
+9e21528357ff442c3bed3e5c22928f886f31e2e2	2026-06-18	ci(windows): make test run resilient to xdist worker crashes
+fe5dc1ec059c21d3f88a73273f3d7f6dde317612	2026-06-18	ci(windows): run test suite on windows-latest + enforce LF line endings
+18137bf84fa9522e35fbab4937fc112035edcf9e	2026-06-18	ci(windows): run test suite on windows-latest + enforce LF line endings
+a7bdb4e1766077995de3df924566d8b5bac4e324	2026-06-17	chore(deps): Bump webpack-dev-server from 5.2.4 to 5.2.5 in /website
+2ddf2c5b7c82c5c79e7c7617ffc5c8bc573aa07c	2026-06-17	chore(deps): Bump ws in /website
+1a4dd5d50fc3f93c40f510f812cd6b62d2bf2977	2026-06-17	chore(deps): Bump launch-editor from 2.13.2 to 2.14.1 in /website
+0e0747c62cf291c81def22c2c8146893fe54e8c6	2026-06-17	chore(deps): Bump dompurify from 3.4.5 to 3.4.10 in /website
+094c328ffc30c8f6729c95630c7b51456c2da074	2026-06-16	chore(deps): Bump python-multipart from 0.0.27 to 0.0.31
+34ccfc595d1e4edf19a54a854f02465cc3422147	2026-06-15	chore(actions)(deps): Bump gitleaks/gitleaks-action from 2 to 3
+b4b8c173de3c782ccdc75a8f6eff3cb3967d0965	2026-06-15	chore(actions)(deps): Bump actions/setup-python from 5 to 6
+5e3902f9023e6976da82a7bb6c9c5beee3b54d96	2026-06-15	chore(actions)(deps): Bump sigstore/gh-action-sigstore-python
+020ca79897d0e5766bbb3a2608ff3b5c9b059a0f	2026-06-15	test(windows): skip POSIX-only live-system-guard self-test on win32
+9e71e2976bce523d0b33fe1ade80e23a5d33ec04	2026-06-15	ci(windows): make test run resilient to xdist worker crashes
+d80e98ac592facad4cc1ac3d6a80b862132653f8	2026-06-15	fix(security): esbuild→0.28.1 + baileys→7.0.0-rc12 (6 Dependabot alerts) (#36)
+e6102c051f563208bf031a95112a7ae8b37e9ba2	2026-06-15	fix(security): esbuild→0.28.1 + baileys→7.0.0-rc12 (6 Dependabot alerts) (#36)
+9fd665d368764bdd58c0e219ae8349a8ad3bd810	2026-06-15	ci(windows): run test suite on windows-latest + enforce LF line endings
+81a69c22b5f4265fe290d51efb0b8c3836c9b96c	2026-06-15	fix(nix): refresh npm lockfile hashes for esbuild bump
+83339174efd6ea9efae4076d7fc08f7d4e03ee22	2026-06-15	fix(security): bump esbuild->0.28.1 + baileys->7.0.0-rc12
+45012f48723024d3bc1af57468ed3f5383dca05e	2026-06-14	chore(deps-dev): Bump esbuild in /ui-tui/packages/xavani-ink
+2cc62de6370d699c50bf53b60c3b7469d10baa8c	2026-06-13	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 2 updates (#30)
+3d98e5943d1f80fe073e5188ee0fc8abb9837590	2026-06-13	chore(actions)(deps): Bump the actions-minor-patch group across 1 directory with 2 updates (#30)
+9a49911640f0e3aa93edb15e8309717144686a33	2026-06-13	build(deps): Bump tornado from 6.5.5 to 6.5.6 (#33)
+0a935b33ecff87c36cf3e3421de7cc32dd2c24fb	2026-06-13	build(deps): Bump tornado from 6.5.5 to 6.5.6 (#33)
+b6d5b987c1c2139f62785b7a2a5d3801ab14ce42	2026-06-13	v0.7.0 "Quantum Sentience" — Quantum Cortex, Oracle, Always-On Companion, Mission Control (#32)
+1940e5500e7ddc5dc2ba7a0b19613ef1e59faa69	2026-06-13	v0.7.0 "Quantum Sentience" — Quantum Cortex, Oracle, Always-On Companion, Mission Control (#32)
+195f586bf163881673e16d56f24c61b1d85c6dee	2026-06-12	build(deps): Bump esbuild and vite in /web
+b1973bf85558d6d2d2dbe7dfd5f9926f132f0575	2026-06-10	feat(skills): add design-craft skill (high-level design, learned-taste, anti-generic)
+6b624ac36603f21d24b97dea2d8fabfc08b9af1d	2026-06-10	feat(skills): add design-craft skill (high-level design, learned-taste, anti-generic)
+17e8eeea642a97e1c657fee9e4df771c9a18c099	2026-06-06	feat(learner): design-capabilities layer — distilled high-level design craft + design skill
+14a3d1ea93e3b979be8be4972763b77215aa27bf	2026-06-06	feat(learner): design-capabilities layer — distilled high-level design craft + design skill
+3e2f5302e544f8db47c06699344ad6f6f492b40b	2026-06-06	feat(operator): M-Biz finance complete — SARS categorizer, audit, xavani finance CLI
+a37dea3d8879773e10dcc41c09cd717c715cad81	2026-06-06	feat(operator): M-Biz finance complete — SARS categorizer, audit, xavani finance CLI
+ce6875d6e9e3a0adb4761c3b4ac9c9c51cecdf46	2026-06-06	fix(security): bump aiohttp 3.13.5 -> 3.14.0 (resolves 2 medium Dependabot CVEs)
+c394881b62afe48b753bcce26107a9de6a3f1dc1	2026-06-06	fix(security): bump aiohttp 3.13.5 -> 3.14.0 (resolves 2 medium Dependabot CVEs)
+25cae207f4d5ff50eac0417c5e513eb920cb82e8	2026-06-06	feat(operator): M-Biz finance — ledger + SA payment-instruction generator
+edaee7c96998180ced2d68a23098949286b1e05d	2026-06-06	feat(operator): M-Biz finance — ledger + SA payment-instruction generator
+7b20fc6ae5dc26ca63fce3aa7c33b2d323b43a85	2026-06-06	feat(operator): M-Biz finance — exact ZAR/VAT money core (integer cents, Decimal half-up)
+07bcae279595e2bf1de428a8c2d6f13e902ee788	2026-06-06	feat(operator): M-Biz finance — exact ZAR/VAT money core (integer cents, Decimal half-up)
+92e84372a3cfe2fed61bba5d2aa450df3746045a	2026-06-05	feat(operator): M-Biz capability layer — agent tools + skills wired into the operator
+d24bba96f51c3fc3c351386721a65a36dc292dcc	2026-06-05	feat(operator): M-Biz capability layer — agent tools + skills wired into the operator
+9de1c8110c441bd7445d958136877c41af16dcd5	2026-06-05	feat(operator): M6 durability — durable DAG engine + continuous run
+2922ed11be9ef26230535ba0500fc329a981b645	2026-06-05	feat(operator): M6 durability — durable DAG engine + continuous run
+66054522071128bf1ea8a8ce735db7fcedee72fe	2026-06-05	feat(operator): M5 promote workstream — on-brand multi-channel outreach
+b6d7d811a87c624da2725cb876356b0b4e23d028	2026-06-05	feat(operator): M5 promote workstream — on-brand multi-channel outreach
+a68ddbce573db822b59f087d1f7975d716d4498c	2026-06-05	feat(operator+learning): autonomous operator + design-taste learning (M0-M4)
+7ceacac1176c921f00a44b691c1773f4d0ec4968	2026-06-05	feat(operator+learning): autonomous operator + design-taste learning (M0-M4)
+473b76eb3d0fe86b4ec3b7a08d68adf2f4a39ab4	2026-06-03	Release v0.6.0 — zero-cost cognition, MCP server, document tools, full-stack security (#27)
+5bc6841179d86903b2bb0b41d9c464adec9b62cf	2026-06-03	Release v0.6.0 — zero-cost cognition, MCP server, document tools, full-stack security (#27)
+7ca738348a0a77afa95a600cf79fa20bb73bcbbf	2026-05-31	v0.3.0 Perpetuity — guidelines enforcement, 754 cyber skills, new tools
+258ec6b6dc0daec3d8088d834b195467dc34f93a	2026-05-31	v0.3.0 Perpetuity — guidelines enforcement, 754 cyber skills, new tools
+6e73787dd55741122f0cd0915c42bd2dc60913b0	2026-05-30	Xavani Agent — initial public release
+eed43e441bb14b2135a3c09323111ac25ba307da	2026-05-30	Xavani Agent — initial public release
+eb2d9a56874bea0dd174bdf05809d338ed48bc98	2026-05-22	fix(deps): force uuid>=11.1.1 via override (closes dependabot #47)
+78e8870add154ab8c919b60f58d6d36abe397cd6	2026-05-22	fix(security): explicit validatedPath variable in bridge.js /send-media
+bd26c14adb7a4ef0bda5254aaae65af764d69d67	2026-05-22	fix(security): route remaining user-input paths through validate_path
+124ce07f49e0dc8f936bbb1cb8c4eb2bd9256069	2026-05-22	fix(security): drop redundant validate_path calls in web_server.py
+7b2761a4c35524ee73a0a1c4a39fa2a4f2e8f9f7	2026-05-22	chore(lint): add explicit encoding="utf-8" to text-mode opens (31 sites)
+910aa58d3c2cc7a5a9ac2ca5d09e38035bf868ff	2026-05-22	fix(security): enforce TLS 1.2+ and adopt path.relative() containment
+a327b4bc59b467a33fc536864d790e6186873cd6	2026-05-22	fix(security): propagate validate_path's return value at chokepoints
+42fa429f65767675232efc895dcbade848abd743	2026-05-21	fix(security): close 2 CodeQL critical + 1 secret-scanning alert
+ba227e71aaa1df7d2bd53a94da41684c334f289d	2026-05-21	feat: rebrand + institutional hardening + mandatory research guidelines pack
+d3278d02946e3d75f994623f27742df2d5d4ab44	2026-05-20	feat: security hardening, global CLI, subagent personas, researcher skills
+02e49ba49982e79f6d7a42efab9d345f33456349	2026-05-19	docs: add comprehensive session handoff for security audit
+eb6607b6aebf5449ad0165aceef1da648c3ded19	2026-05-19	deps: fork discord.py to fix PyNaCl CVE-2025-69277
+d05abb160c417b85196d8777ca5a8725a54ecb40	2026-05-19	deps: fix remaining npm vulns in xavani-ink and whatsapp-bridge
+bf0e76214d755257318ac87ea8c9234e1f66bc6c	2026-05-19	deps: regenerate all package-lock.json files after npm audit fix
+86269d1577d03fcb2eca4edef8282a959abbcfec	2026-05-19	deps: upgrade vulnerable npm and python dependencies
+b6b24baeed3b45e4437976756be7060e2ca63057	2026-05-19	fix: validate_path regressions and broken test assertions
+4be6614ca98bb171cd99152a2bdae43212d53488	2026-05-19	security: resolve 700+ CodeQL alerts across 52 files
+23df0817fdd9bcc8a41173d885af2a2d9a81590c	2026-05-19	feat: xavani-agent — full rename, security hardening, token optimizer
+c79f3c54637f4657d8a4172dd805a5d11fd0d50d	2026-05-19	fix: security hardening — XSS, CORS, cert verification, shell injection, pickle deserialization
+b5c8c16cff8ec6da0600cb27eb4cc95d67ae8efe	2026-05-19	fix: add path traversal protection, docstrings, and security hardening to token optimizer
+94c3e1c202adbc563b33efa8e528aa26f1bca370	2026-05-19	feat: add accuracy degradation model and safe compression to token optimizer
+702b81bbea726ea75d6b30240aee98c15c610f18	2026-05-19	feat: add token optimizer tool for cost-efficient prompt compression
+833db8759e92624571e013893df5015886a0d6bf	2026-05-19	fix: final the upstream project→xavani-agent tarball name, homepage URL
+9f7b79138d530d3ebfb9ddecd55ba09d6a0bb6de	2026-05-19	fix: final upstream→xavani cleanup, attribution, and org references
+4647f7eb2c5617cb81e452512770f7702ca5eedf	2026-05-19	fix: update all upstream URLs to enternovate/xavani-agent, add attribution
+dac41d5d52f448cd854d54e0ff084910192f5fe3	2026-05-19	feat: rename upstream → xavani across entire codebase + fix all CodeQL security alerts
+af291e0caf21ec86a5a7433c86dd441439cb9068	2026-05-19	Security: fix all 10 CodeQL alerts + credential leak
+b82bcdc134c6da4dbc65bfc71ebd2af6d821d8a8	2026-05-19	Security: fix all 10 CodeQL alerts + credential leak
+99ad702f4d6f38204cddfe700da4a55b8c7689dc	2026-05-19	Branch protection, contribution guide updated, CI/CD repointed to enternovate
+5b07a508e75f092cb7697ff4b730bdeee7afd4d5	2026-05-19	Add buffalo photo credit (Andy McClanahan/Unsplash), pronunciation verified
+fe1be3bcfd694caf2fa977fac5ebae4a79bd17e3	2026-05-19	Fix: xavani-darkblue skin registered as built-in, pronunciation corrected
+b674ac75f42e7b19920fb26ac5bfcee5f8480d82	2026-05-19	Fix pronunciation: shahr-vaa-nee
+45e38542d44a2719e3c69e576c14873e9a6e8f09	2026-05-19	Final: complete provider tables, Telegram control, NVIDIA/Groq added to global providers
+4e80c1d5ed47afa486cf2a3fd1485ac8f78f770c	2026-05-19	Final Xavani v0.1.0 — zero third-party refs, all Chinese AI providers, clean branding
+8cf0450ffa354476868397f7451ea72ad77ea601	2026-05-19	Xavani v0.1.0 — Complete upstream parity + model/reasoning/steer documented
+e8b566f9ceeeaaca0a6b33fa51c2d5679809724f	2026-05-19	Final README: comprehensive public docs, maximum potential usage guide
+7907bf75eec149e66d3b1c2b3e028040822279c2	2026-05-19	Xavani Agent v0.1.0 — Complete 6-phase build + ultra-review fixes
+9b243c1de6b1bef02acb80819150e8fe2d2b65ef	2026-05-19	Initial release: Xavani Agent v0.1.0

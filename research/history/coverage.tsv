@@ -1,0 +1,514 @@
+symbol	path	state	commit	subject	decision
+Branch	agent/tool_metrics.py	present	5a4e182f	chore(security): remove internal planning docs and scrub ref	kept
+ClaudeMarketplaceSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+ClawHubSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+ContextTokenStore	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+FakeAdapter	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+GitHubAuth	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+GitHubSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+HermesACPAgent	acp_adapter/server.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HermesAgent	packaging/homebrew/xavani-agent.rb	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HermesCLI	cli.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HermesIndexSource	tools/skills_hub.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HermesOverlay	xavani_cli/providers.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HermesTokenStorage	tools/mcp_oauth.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+HubLockFile	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+LobeHubSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+MyCLI	website/docs/developer-guide/extending-the-cli.md	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+NousPortalAdapter	xavani_cli/proxy/adapters/base.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+NousProfile	plugins/model-providers/minimax/plugin.yaml	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+OAGCLI	oag_cli.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+OptionalSkillSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+SafeLogFilter	xavani_cli/safe_logging.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+SkillBundle	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+SkillMeta	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+SkillSource	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+SkillsShSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+Superposition	agent/tool_metrics.py	absent	5a4e182f	chore(security): remove internal planning docs and scrub ref	review
+TapsManager	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+TestApplyProfileOverrideHermesHomeGuard	tests/gateway/test_yolo_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestAuxiliaryClientIntegration	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestClearNousRateLimit	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestEnsureHermesHome	tests/xavani_cli/test_config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestFindHermesMd	tests/agent/test_prompt_builder.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestFormatRemaining	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestGetDefaultHermesRoot	tests/test_xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestGetHermesHome	tests/xavani_cli/test_config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestGetHermesHomeProfileWarning	tests/test_gateway_streaming_nested_config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesApiServerToolset	tests/gateway/test_api_server_toolset.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesConstantsFallback	tests/skills/test_google_oauth_setup.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesHomeForTargetUser	tests/xavani_cli/test_gateway_service.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesHomeIsolation	tests/tools/test_tirith_security.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesHomeLeakGuard	tests/xavani_cli/test_codex_runtime_plugin_migration.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesTimeNow	tests/test_timezone.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesTokenStorage	tests/tools/test_mcp_oauth.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestHermesToolsGeneration	tests/tools/test_code_execution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestIsGenuineNousRateLimit	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestLegacyHermesUnitDetection	tests/xavani_cli/test_gateway_service.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestLoginNousSkipKeepsCurrent	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestNousRateLimitRemaining	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestParseResetSeconds	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestRecordNousRateLimit	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestRemoveLegacyHermesUnits	tests/xavani_cli/test_gateway_service.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestResolveHermesBin	tests/xavani_cli/test_relaunch.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestResolveHermesBinWindowsPyGuard	tests/xavani_cli/test_relaunch.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TestResolveVerifyFallback	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+TestSystemUnitHermesHome	tests/xavani_cli/test_gateway_service.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+TypingTicketCache	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+UrlSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+WeixinAdapter	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+WellKnownSkillSource	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+Workstream	agent/tool_metrics.py	absent	5a4e182f	chore(security): remove internal planning docs and scrub ref	review
+XavaniCLI	xavani.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+XavaniIndexSource	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_absolute_hermes_path	xavani_cli/kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_account_dir	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_account_file	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_aes128_ecb_decrypt	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_aes128_ecb_encrypt	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_aes_padded_size	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_api_get	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_api_post	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_assert_weixin_cdn_url	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_base_info	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_build_fake_upstream	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_build_hermes_tools_mcp_entry	xavani_cli/codex_runtime_plugin_migration.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_build_retrying_fake_upstream	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_bump_view_many	tests/tools/test_skill_usage.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_cdn_download_url	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_cdn_upload_url	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_check_hermes_model_warning	xavani_cli/model_switch.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_check_xavani_model_warning	xavani_cli/model_switch.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_coerce_bool	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_copy_skills	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_count_skills	xavani_cli/dump.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_count_stripped	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_cron_summary	xavani_cli/dump.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_download_and_decrypt_media	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_download_bytes	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_enable	tests/xavani_cli/test_plugin_scanner_recursion.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_ensure_hermes_home_managed	xavani_cli/config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_env_value	tests/xavani_cli/test_whatsapp_setup_ordering.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_extract_text	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_fetch_pypi_latest	xavani_cli/banner.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_find_bundled_tui	xavani_cli/main.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_find_hermes_md	agent/prompt_builder.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_find_legacy_hermes_units	xavani_cli/gateway.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_full_state_fixture	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_future_iso	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_get_config	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_get_default_hermes_home	xavani_cli/profiles.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_get_hermes_home	cron/scheduler.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_get_hermes_home	tools/tirith_security.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_get_hermes_version	agent/transports/codex_app_server_session.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_get_hermes_version	gateway/platforms/qqbot/utils.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_get_updates	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_get_upload_url	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_guarded_http_get	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_guess_chat_type	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_guest_mention_entity	tests/gateway/test_telegram_format.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_has_exhausted_bucket	agent/nous_rate_guard.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_has_exhausted_bucket_in_object	agent/nous_rate_guard.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_has_hermes_agent_browser	xavani_cli/dep_ensure.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_has_sensitive_name	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_headers	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_hermes_bin_dir	tools/tirith_security.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_exe_shims	xavani_cli/main.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	oag_skills/blockchain/hyperliquid/scripts/hyperliquid_client.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	oag_skills/productivity/telephony/scripts/telephony.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	optional-skills/blockchain/hyperliquid/scripts/hyperliquid_client.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	optional-skills/productivity/telephony/scripts/telephony.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	plugins/platforms/google_chat/oauth.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home	xavani_cli/webhook.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home_for_target_user	xavani_cli/gateway.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_home_path	agent/file_safety.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_path_argv	xavani_cli/kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_path_markers	xavani_cli/uninstall.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_hermes_version	agent/portal_tags.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_idempotency_race_worker	tests/stress/test_atypical_scenarios.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_inject_context_hermes_home	tools/environments/local.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_invoke_jwt	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_is_default_hermes_home	xavani_cli/uninstall.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_is_hermes_provider_credential	tools/env_passthrough.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_is_nous_auxiliary_client	tools/web_tools.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_is_stale_session_ret	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_is_trading_dir	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_isolate_hermes	tests/run_agent/test_concurrent_interrupt.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_isolate_hermes_home	tests/conftest.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_isolate_hermes_home	tests/test_mcp_serve.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_isolate_hermes_home	tests/tools/test_local_interrupt_cleanup.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_isolated_hermes_home	tests/xavani_cli/test_set_config_value.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_json_dumps	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_jwt_with_claims	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_kanban_worker_skill_available	xavani_cli/kanban_db.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_load_hermes_env	xavani_cli/send_cmd.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_load_hermes_env_vars	tools/environments/docker.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_load_hermes_index	tools/skills_hub.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_load_hermes_md	agent/prompt_builder.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_load_stale_index_cache	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_load_supermemory_config	plugins/memory/supermemory/__init__.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_load_sync_buf	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_load_xavani_index	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_load_yaml	scripts/lib/node-bootstrap.sh	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_looks_like_chatty_line_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_looks_like_heading_line_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_make_channel_message	tests/gateway/test_telegram_channel_posts.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_cli	tests/cli/test_cli_copy_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_enabled_plugin	tests/test_transform_llm_output_hook.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_get_files	tests/tools/test_file_sync.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_hermes_provider_class	tools/mcp_oauth_manager.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_hermes_tree	tests/xavani_cli/test_backup.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_manager	tests/tools/test_file_sync.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_runner	tests/gateway/test_update_streaming.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_make_ssl_connector	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_manager_provider_with_context	tests/tools/test_mcp_oauth_metadata.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_map_outcome_to_hermes	acp_adapter/permissions.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_media_reference	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_mention_entity	tests/gateway/test_telegram_group_gating.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_mention_entity	tests/gateway/test_telegram_mention_boundaries.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_message_type_from_media	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_mime_from_filename	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_mint_payload	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_module_hermes_argv	xavani_cli/kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_normalize_bundle_path	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_normalize_markdown_blocks	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_offer_openclaw_migration	xavani_cli/setup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_pack_markdown_blocks_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_parse_aes_key	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_parse_buckets_from_headers	agent/nous_rate_guard.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_parse_reset_seconds	agent/nous_rate_guard.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_pkcs7_pad	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_plant_skill	tests/cron/test_cron_prompt_injection_skill.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_pre_update_backup_dir	xavani_cli/backup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_print_setup_summary	xavani_cli/setup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_profile_arg	xavani_cli/gateway.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_quarantine_running_hermes_exe	xavani_cli/main.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_quick_snapshot_root	xavani_cli/backup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_random_wechat_uin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_read_index_cache	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_register_handler	xavani_cli/oag_commands.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+_register_into_hermes_commands	xavani_cli/oag_commands.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_remove_hermes_pkce	agent/credential_sources.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_reset_hermes_time_cache	tests/test_timezone.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_resolve_hermes_argv	xavani_cli/kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_resolve_hermes_bin	gateway/run.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_resolve_hermes_home	tools/credential_files.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_rewrite_headers_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_rewrite_table_block_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_run	tui_gateway/slash_worker.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_run_apply_profile_override	tests/gateway/test_yolo_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_run_first_time_quick_setup	xavani_cli/setup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_run_gateway_import	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_run_migrate_agent	xavani.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_run_migrate_openclaw	xavani.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_run_quick_setup	xavani_cli/setup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_safe_id	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_save_supermemory_config	plugins/memory/supermemory/__init__.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_save_sync_buf	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_search_one_source	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_send_message	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_send_typing	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_setup_hermes_auth	tests/xavani_cli/test_auth_codex_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_setup_hermes_auth	tests/xavani_cli/test_auth_xai_oauth_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_setup_nous_auth	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_should_split_short_chat_block_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_skill_meta_to_dict	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_source_matches	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_spawn_hermes_action	xavani_cli/web_server.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_split_delivery_units_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_split_markdown_blocks	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_split_table_row	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_split_text_for_weixin_delivery	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_start_runner	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_state_path	agent/nous_rate_guard.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+_strip_sensitive	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_sync_buf_path	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_sync_hermes_home_from_systemd_unit	xavani_cli/gateway.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_tmp_hermes_home	tests/plugins/image_gen/test_openai_codex_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_tmp_hermes_home	tests/plugins/image_gen/test_openai_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_upload_ciphertext	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_validate_bundle_rel_path	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_validate_category_name	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_validate_skill_name	tools/skills_hub.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_verifier_exit_code	scripts/task_bench/run_bench.py	absent	0a6e634c	feat(bench): llm_judge verifier, per-task timeout, category 	review
+_verifier_pytest	scripts/task_bench/run_bench.py	absent	0a6e634c	feat(bench): llm_judge verifier, per-task timeout, category 	review
+_wrap_copy_friendly_lines_for_weixin	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+_write_auth_store	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_write_auth_store	tests/xavani_cli/test_proxy.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_write_full_zip_backup	xavani_cli/backup.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+_write_index_cache	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+_write_xai_pool_entry	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+_write_yaml	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+_xavani_version	agent/portal_tags.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+append_audit_log	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+bundle_content_hash	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+check_for_skill_updates	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+check_hermes_requires	xavani_cli/profile_distribution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+check_weixin_requirements	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+create_source_router	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+display_hermes_home	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+ensure_hermes_home	xavani_cli/config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+ensure_hub_dirs	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+format_managed_message	xavani_cli/config.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+format_remaining	agent/nous_rate_guard.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+fresh_constants	tests/test_gateway_streaming_nested_config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+generate_changelog	scripts/release.py	absent	4647f7eb	fix: update all upstream URLs to enternovate/xavani-agent, a	review
+generate_hermes_tools_module	tools/code_execution_tool.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+get_default_hermes_root	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+get_hermes_dir	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+get_hermes_home	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+get_hermes_home_override	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+has_legacy_hermes_units	xavani_cli/gateway.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_auth_only_env	tests/xavani_cli/test_codex_cli_model_picker.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_available	oag_skills/creative/kanban-video-orchestrator/scripts/monitor.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_available	optional-skills/creative/kanban-video-orchestrator/scripts/monitor.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_client_tag	agent/portal_tags.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_env	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/agent/test_external_skills.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/agent/test_skill_commands_reload.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/cli/test_cli_goal_interrupt.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/cli/test_save_conversation_location.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/test_xavani_logging.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/tools/test_delegate_subagent_timeout_diagnostic.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/tui_gateway/test_goal_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/xavani_cli/test_debug.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home	tests/xavani_cli/test_goals.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_home_with_config	tests/agent/test_external_skills_dirs_cache.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_lsp_bin_dir	agent/lsp/install.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+hermes_xai_user_agent	tools/xai_http.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+install	xavani_cli/safe_logging.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+install_from_quarantine	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+is_genuine_nous_rate_limit	agent/nous_rate_guard.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+is_nous_hermes_non_agentic	xavani_cli/model_switch.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+is_nous_xavani_non_agentic	xavani_cli/model_switch.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+is_safe_url	gateway/security.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+isolated_hermes_home	tests/tools/test_credential_pool_env_fallback.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+iter_sync_files	tools/environments/file_sync.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+load_hermes_dotenv	xavani_cli/env_loader.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+load_weixin_account	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+main	scripts/lib/node-bootstrap.sh	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+main	xavani.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+migrate_hermes	scripts/lib/node-bootstrap.sh	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+nous_portal_tags	agent/portal_tags.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+parallel_search_sources	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+parse_verifier	scripts/task_bench/run_bench.py	present	0a6e634c	feat(bench): llm_judge verifier, per-task timeout, category 	kept
+qr_login	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+quarantine_bundle	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+rate_guard_env	tests/agent/test_moonshot_schema.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+read_hermes_oauth_credentials	agent/anthropic_adapter.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+reclaimer_loop	tests/stress/test_concurrency_mixed.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+reclaimer_loop	tests/stress/test_concurrency_reclaim_race.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+record_nous_rate_limit	agent/nous_rate_guard.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+remove_hermes_env_vars_windows	xavani_cli/uninstall.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+remove_legacy_hermes_units	xavani_cli/gateway.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+remove_path_from_windows_registry	xavani_cli/uninstall.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+remove_portable_tooling_windows	xavani_cli/uninstall.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+reset_hermes_home_override	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+resolve_hermes_bin	xavani_cli/relaunch.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+route	agent/tool_metrics.py	present	5a4e182f	chore(security): remove internal planning docs and scrub ref	kept
+run_hermes_oauth_login_pure	agent/anthropic_adapter.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+save_config	website/docs/developer-guide/memory-provider-plugin.md	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+save_weixin_account	gateway/platforms/weixin.py	absent	d3278d02	feat: security hardening, global CLI, subagent personas, res	review
+send_weixin_direct	gateway/platforms/weixin.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+server	tests/tui_gateway/test_goal_command.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+set_hermes_home_override	xavani_constants.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+shared_store_env	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+show_startup_explanation	xavani.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+show_xavani_banner	xavani.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+slack_app_manifest	xavani_cli/commands.py	present	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	kept
+test_auto_create_thread_falls_back_to_hermes_when_only_mentions	tests/gateway/test_discord_slash_commands.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_auxiliary_client_nous_extra_body_uses_helper	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_blocks_sensitive_home_and_hermes_paths	tests/agent/test_context_references.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cache_invalidates_on_mtime_change	tests/agent/test_external_skills_dirs_cache.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cache_reuses_result_without_reparsing	tests/agent/test_external_skills_dirs_cache.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_check_website_access_uses_dynamic_hermes_home	tests/tools/test_website_policy.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cmd_proxy_providers_runs	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_cmd_proxy_start_refuses_unknown_provider	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_cmd_proxy_start_refuses_when_unauthenticated	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_cmd_proxy_status_runs	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_codex_picker_uses_live_codex_catalog	tests/xavani_cli/test_codex_cli_model_picker.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_config_display_busy_input_mode_wins_over_stale_env	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_config_gateway_timeout_wins_over_stale_env	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_config_max_turns_wins_over_stale_env	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_config_timezone_wins_over_stale_env	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_copilot_uses_hermes_slug	tests/xavani_cli/test_overlay_slug_resolution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_create_job_default_is_not_no_agent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_create_job_no_agent_requires_script	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_create_job_no_agent_stores_field	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cronjob_tool_create_does_not_require_prompt_when_no_agent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cronjob_tool_create_no_agent_with_script_succeeds	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cronjob_tool_create_no_agent_without_script_errors	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cronjob_tool_update_no_agent_without_script_errors	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_cronjob_tool_update_toggles_no_agent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_dockerfile_chowns_runtime_node_modules_to_hermes_user	tests/tools/test_dockerfile_node_modules_perms.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_does_not_match_unrelated_models	tests/gateway/test_yolo_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_does_not_match_unrelated_models	tests/xavani_cli/test_nous_subscription.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_env_lookup_reads_hermes_dotenv	tests/skills/test_hyperliquid_skill.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_env_value_survives_when_config_omits_key	tests/gateway/test_config_env_bridge_authority.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_forced_legacy_env_skips_invoke_scope_and_jwt_storage	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_adapter_case_insensitive	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_adapter_returns_instance	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_adapter_returns_xai_instance	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_adapter_unknown_provider_raises	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_container_exec_info_not_skipped_when_hermes_dev_zero	tests/xavani_cli/test_container_aware_cli.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_get_container_exec_info_skipped_when_hermes_dev	tests/xavani_cli/test_container_aware_cli.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_get_nous_auth_status_auth_store_fallback	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_nous_auth_status_checks_credential_pool	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_nous_auth_status_empty_returns_not_logged_in	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_nous_auth_status_prefers_runtime_auth_store_over_stale_pool	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_get_nous_auth_status_reports_revoked_refresh_session	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_goal_verdict_budget_exhausted_sends_pause	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_goal_verdict_continue_enqueues_continuation	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_goal_verdict_done_sent_via_adapter_send	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_goal_verdict_skipped_when_no_active_goal	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_goal_verdict_survives_adapter_without_send	tests/gateway/test_goal_verdict_send.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_has_hermes_agent_browser_legacy_node_modules_path	tests/xavani_cli/test_dep_ensure.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_has_hermes_agent_browser_posix_path	tests/xavani_cli/test_dep_ensure.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_has_hermes_agent_browser_windows_path	tests/xavani_cli/test_dep_ensure.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_cli_init_does_not_eagerly_resolve_runtime_provider	tests/cli/test_cli_provider_resolution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_client_tag_format	tests/agent/test_portal_tags.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_client_tag_includes_current_version	tests/agent/test_portal_tags.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_launcher_wrapper_clears_python_env_before_exec	tests/test_install_sh_pythonpath_sanitization.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_provider_forwards_401_triggers_refresh	tests/tools/test_mcp_oauth_bidirectional.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_provider_forwards_asend_values	tests/tools/test_mcp_oauth_bidirectional.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_provider_subclass_exists	tests/tools/test_mcp_oauth_manager.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_hermes_src_root_inserted_at_front	tests/tui_gateway/test_entry_sys_path.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_import_loads_env_from_hermes_home	tests/test_trajectory_compressor.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_init_env_args_prefers_shell_env_over_hermes_dotenv	tests/tools/test_docker_environment.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_init_env_args_uses_hermes_dotenv_for_allowlisted_env	tests/tools/test_docker_environment.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_kilo_overlay_uses_hermes_slug	tests/xavani_cli/test_overlay_slug_resolution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_kimi_for_coding_overlay_uses_hermes_slug	tests/xavani_cli/test_overlay_slug_resolution.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_legacy_auth_mode_bypasses_usable_invoke_jwt	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_load_hermes_env_bridges_config_yaml_scalars	tests/xavani_cli/test_send_cmd.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_load_hermes_env_does_not_override_existing	tests/xavani_cli/test_send_cmd.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_load_hermes_env_handles_missing_files	tests/xavani_cli/test_send_cmd.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_make_tui_argv_dev_prebuilds_hermes_ink	tests/xavani_cli/test_tui_resume_flow.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_managed_access_token_refresh_failure_quarantines_tokens	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_managed_gateway_access_token_uses_newer_shared_token	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_manager_builds_hermes_provider_subclass	tests/tools/test_mcp_oauth_manager.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_matches_real_nous_hermes_chat_models	tests/gateway/test_yolo_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_matches_real_nous_xavani_chat_models	tests/xavani_cli/test_nous_subscription.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_metadata_as_dict_with_hermes	tests/agent/test_skill_utils.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_mint_retry_uses_latest_rotated_refresh_token	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_none_like_inputs_are_safe	tests/gateway/test_yolo_command.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_none_like_inputs_are_safe	tests/xavani_cli/test_nous_subscription.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_normal_path_still_works	tests/xavani_cli/test_codex_cli_model_picker.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_nous_adapter_authenticated_with_agent_key	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_authenticated_with_refresh_token_only	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_concurrent_refresh_serialized	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_get_credential_raises_on_refresh_failure	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_get_credential_raises_when_no_agent_key_returned	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_get_credential_raises_when_not_logged_in	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_get_credential_uses_runtime_resolver	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_metadata	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_not_authenticated_when_no_auth_file	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_not_authenticated_when_provider_missing	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_quarantines_terminal_refresh_failure	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_retry_credential_forces_legacy_mint	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_adapter_retry_credential_skips_opaque_bearer	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_device_code_login_retries_legacy_scope_when_invoke_refused	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_inference_auth_logs_do_not_include_secret_values	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_portal_tags_contains_product_and_client	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_portal_tags_returns_fresh_list	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_nous_provider_profile_uses_helper	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_allows_recovery_from_401	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_custom_label_survives_reseed	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_embeds_custom_label	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_idempotent_no_duplicate_pool_entries	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_mirrors_to_shared_store	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_no_label_uses_auto_derived	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_reloads_pool_after_singleton_write	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_persist_nous_credentials_writes_both_pool_and_providers	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_recommended_update_command_defaults_to_hermes_update	tests/xavani_cli/test_managed_installs.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_refresh_non_reuse_error_keeps_original_description	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_refresh_token_exchange_sends_refresh_token_header	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_refresh_token_persisted_when_mint_returns_insufficient_credits	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_refresh_token_persisted_when_mint_times_out	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_refresh_token_reuse_detection_surfaces_actionable_message	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_refresh_token_reuse_error_code_is_terminal	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_registry_defaults_to_hermes_home	tests/plugins/test_google_meet_node.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_registry_lists_nous	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_registry_lists_xai	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_reload_env_rpc_calls_hermes_cli_reload_env	tests/test_tui_gateway_server.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_absolutizes_relative_exe_shim	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_avoids_implicit_windows_batch_shim	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_falls_back_to_module_form_when_no_path_shim	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_hermes_bin_bare_cmd_uses_module_fallback	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_hermes_bin_bare_name_ignores_cwd	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_hermes_bin_bare_name_uses_path	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_hermes_bin_unresolved_bare_name_falls_back	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_honors_hermes_bin_path_override	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_module_actually_runs	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_hermes_argv_prefers_path_shim	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_nous_runtime_credentials_does_not_apply_legacy_ttl_to_invoke_jwt	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_resolve_nous_runtime_credentials_falls_back_when_invoke_scope_missing	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_resolve_nous_runtime_credentials_invoke_jwt_is_idempotent	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_resolve_nous_runtime_credentials_prefers_invoke_jwt_and_mirrors	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_resolve_nous_runtime_credentials_trusts_invoke_jwt_exp_over_stale_metadata	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_resolve_returns_hermes_auth_store_source	tests/xavani_cli/test_auth_codex_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_resolve_stdio_command_falls_back_to_hermes_node_bin	tests/tools/test_mcp_tool_issue_948.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_returned_list_is_a_copy	tests/agent/test_external_skills_dirs_cache.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_returns_configured_external_dir	tests/agent/test_external_skills_dirs_cache.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_doctor_accepts_hermes_provider_ids_that_catalog_aliases	tests/xavani_cli/test_doctor.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_no_agent_empty_output_is_silent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_no_agent_never_invokes_aiagent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_no_agent_script_failure_delivers_error	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_no_agent_success_returns_script_stdout	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_no_agent_wake_gate_is_silent	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_script_bash_extension_also_runs_via_bash	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_script_path_traversal_still_blocked	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_script_python_still_runs_via_python	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_run_job_script_shell_script_runs_via_bash	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_runtime_refresh_uses_newer_shared_token_before_local_stale_token	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_save_conversation_empty_history_does_nothing	tests/cli/test_save_conversation_location.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_save_conversation_writes_under_hermes_home	tests/cli/test_save_conversation_location.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_save_platform_tools_does_not_preserve_hermes_telegram	tests/xavani_cli/test_tools_config.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_scratch_workspace_created_under_hermes_home	tests/xavani_cli/test_kanban_db.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_seed_from_singletons_respects_hermes_pkce_suppression	tests/xavani_cli/test_auth_commands.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_send_uses_reply_fallback_for_hermes_dm_topics	tests/gateway/test_telegram_thread_fallback.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_server_forwards_chat_completions	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_health_endpoint	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_rejects_disallowed_path	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_retries_once_with_adapter_retry_credential_on_401	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_returns_401_when_adapter_fails	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_streams_sse	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_server_strips_client_auth_header	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_service_path_includes_hermes_home_node_modules	tests/xavani_cli/test_gateway_service_paths.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_setup_hermes_script_has_termux_path	tests/xavani_cli/test_setup_xavani_script.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_setup_hermes_script_is_valid_shell	tests/xavani_cli/test_setup_xavani_script.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_shared_store_honors_env_override	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_read_malformed_returns_none	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_read_missing_required_fields_returns_none	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_read_missing_returns_none	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_seat_belt_refuses_real_home_under_pytest	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_survives_across_profile_switch	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_write_and_read_roundtrip	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_shared_store_write_skips_when_refresh_token_missing	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_subprocess_killall_hermes_blocked	tests/test_live_system_guard_self_test.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_subprocess_pkill_hermes_blocked	tests/test_live_system_guard_self_test.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_subprocess_pkill_hermes_gateway_blocked	tests/test_live_system_guard_self_test.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_terminal_refresh_failure_quarantines_tokens	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_try_import_shared_persists_rotated_token_when_mint_fails	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_try_import_shared_rehydrates_on_success	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_try_import_shared_returns_none_on_refresh_failure	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_try_import_shared_returns_none_when_store_missing	tests/xavani_cli/test_auth_manual_paste.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_update_job_roundtrips_no_agent_flag	tests/cron/test_cron_no_agent.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_xai_adapter_authenticated_with_pool_entry	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_adapter_get_credential_defaults_base_url	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_adapter_get_credential_uses_oauth_pool	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_adapter_metadata	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_adapter_not_authenticated_when_no_pool_entry	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_adapter_retry_refreshes_current_pool_entry	tests/xavani_cli/test_provider_config_validation.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xai_oauth_authorize_url_includes_referrer_hermes_agent	tests/xavani_cli/test_auth_xai_oauth_provider.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+test_xavani_client_tag_format	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+test_xavani_client_tag_includes_current_version	tests/agent/test_plugin_llm.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review
+unified_search	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+uninstall_skill	tools/skills_hub.py	present	d3278d02	feat: security hardening, global CLI, subagent personas, res	kept
+update_hermes	xavani_cli/web_server.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+validate_path	gateway/security.py	present	ba227e71	feat: rebrand + institutional hardening + mandatory research	kept
+worker_loop	tests/stress/test_concurrency.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+worker_loop	tests/stress/test_concurrency_mixed.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+worker_loop	tests/stress/test_concurrency_reclaim_race.py	absent	dac41d5d	feat: rename upstream → xavani across entire codebase + fix 	review
+xavani_client_tag	agent/portal_tags.py	absent	ba227e71	feat: rebrand + institutional hardening + mandatory research	review

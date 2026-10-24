@@ -1,0 +1,58 @@
+722ddc88f74b90ba70b88f11e363ad862100aca2	2026-10-24	fix: prefer search relevance and drop marketing text
+0decad8f8cda3a3a40c1fe09d0b19850046683f6	2026-09-14	chore(docs): regenerate the environment reference and drop a stale provider row
+d33cc414db3167b37025b85a51ff8d7e2817831d	2026-09-04	feat: port warn dropped write helper into goals
+1ad80b0e740e98e686a8523b28302876156e5636	2026-09-04	feat: port warn dropped write helper into goals
+14ab4adacff46683aea435514b2d0f898adb585d	2026-08-25	feat(cli): fuzzy slash suggestions + /fresh clears system-prompt cache
+1714ca21c98b5e21ac2c6e43f09b246912ac7308	2026-08-25	feat(cli): fuzzy slash suggestions + /fresh clears system-prompt cache
+0a2994647ff25678e846421d82dc3cd0de9ccfd9	2026-08-25	feat(agent): turn-completion explainer — agent never ends a turn silently
+56bd3a253a5d27274ad51748ba3abd9f888c02a6	2026-08-25	feat(agent): turn-completion explainer — agent never ends a turn silently
+a7f3459fbec8b435bc46ec94e5e1b67198cc7a7c	2026-08-22	feat(review): write staging wired into the live write path — /diff /apply /reject
+5ae424985a0ee89d88f4867585ff9ce9b484bb0b	2026-08-22	feat(review): write staging wired into the live write path — /diff /apply /reject
+116078ce024436e4c5136b82f8c3250f6dc74235	2026-08-22	feat(review): staged multi-file change set — review before apply
+53849bded6cde0fc0d893d0f33365b5261557e2d	2026-08-22	feat(review): staged multi-file change set — review before apply
+94a6db10c3fc5ff9b929979624068a6c17da048e	2026-08-22	feat(session): /fresh — rebuild provider stream state, keep transcript
+21ef814f6fd266f1b6f344a1fd9590478cc02f08	2026-08-22	feat(session): /fresh — rebuild provider stream state, keep transcript
+4f85f6bbb1fbda52abaa1c7ba2a5b8de61748744	2026-08-22	feat(macro): deterministic /macro define/run/list/remove
+8e9087ecba9266ec76e0f658398fcb4d20e3c923	2026-08-22	feat(macro): deterministic /macro define/run/list/remove
+0a6e634c2f7366ded0b592ee4a2e8936bd978dc8	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category filter, p95, flake detection, fingerprinted saves, leaderboard
+8b99d2eecf3b8544ac6da4f632f52f736ac84084	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category filter, p95, flake detection, fingerprinted saves, leaderboard
+6a42d3e763d407bfa0a49c56ff84a74773636869	2026-08-22	feat(loop): watchdog loops on the cron scheduler
+87e1b32e102772d7e5c6a4737a323728b58a87c7	2026-08-22	feat(loop): watchdog loops on the cron scheduler
+17ff08f757f11b7bdec2e2147a850bce7a8232d4	2026-08-22	feat(loops): /loops prune housekeeping — remove finished loop specs older than N days
+df4dc8e09eea9f30a72e1fa5f93b32cdc7df9821	2026-08-22	feat(loops): /loops prune housekeeping — remove finished loop specs older than N days
+68f142adfe9bdc853b10f933cd366b6db5511152	2026-08-22	feat(cli): /revert and /permissions commands; gateway menu curation for Slack 50-slash cap
+8ff162a447ac6aa50ce03306e93c3b863f34eda7	2026-08-22	feat(cli): /revert and /permissions commands; gateway menu curation for Slack 50-slash cap
+86ab7cd11ac26d5c8a410a75441ec4be884f6c03	2026-08-06	fix(security): remove unused diskcache dep, harden timeline redaction, eval-gate permissions
+6b2ed9ea02f131a53c85bfcb9dac781a41c337ee	2026-08-06	fix(security): remove unused diskcache dep, harden timeline redaction, eval-gate permissions
+5a4e182f29917a756233350c77fb70767096f0da	2026-08-06	chore(security): remove internal planning docs and scrub references
+456115545ee5316eed052927012a6b961c06fe41	2026-08-06	chore(security): remove internal planning docs and scrub references
+e7635037b68b8f55a27442f14685df23e48ea64f	2026-08-06	feat(tokens): add xavani tokens CLI — one credential vault for all products
+5371d050a5f1a11d00efbd7bd7d22298648468a0	2026-08-06	feat(tokens): add xavani tokens CLI — one credential vault for all products
+a7b1198c386810bc5450d976c00e81c97ded44d4	2026-08-04	feat(reliability): A03 turn persistence drain under one lock — scaffolding drop + JSON log + SQLite flush as a single critical section (no duplicate durable rows on concurrent persist paths)
+c477019bf1094222bc8d23f802f73caeb09b1d19	2026-08-04	feat(reliability): A03 turn persistence drain under one lock — scaffolding drop + JSON log + SQLite flush as a single critical section (no duplicate durable rows on concurrent persist paths)
+c0c18f94443e12cfb14882a24c46b3b63b0ee9b5	2026-08-04	revert(test): drop contextvar-clear from acp isolation test — superseded by conftest XAVANI_CRON_SESSION blanking
+07c6740acf339a68f07d75db67816db11ced5a4c	2026-08-04	revert(test): drop contextvar-clear from acp isolation test — superseded by conftest XAVANI_CRON_SESSION blanking
+3d198b232a9ef04abb9dfb156a158b728f0c8c7c	2026-08-04	feat(ops): C19 config diff — xavani config diff [backup.yaml] with flat-key added/removed/changed report (defaults view when no backup)
+a0692e62e0320108df617c6a65d94ec09c4cd06e	2026-08-04	feat(ops): C19 config diff — xavani config diff [backup.yaml] with flat-key added/removed/changed report (defaults view when no backup)
+926c4b21240bcfaab84f1d199a49c8c0cbab151c	2026-08-04	feat(safety): D13 execution-input sanitizer — unwrap markdown-fenced code args, drop trailing prose after closing fence (execute_code entry)
+7f3742f330d89f31328547a2a40eb983dcc922b8	2026-08-04	feat(safety): D13 execution-input sanitizer — unwrap markdown-fenced code args, drop trailing prose after closing fence (execute_code entry)
+7b8125281520dea0ec8d2489026a538bd8ba75a5	2026-08-04	docs(website): regenerate skill docs; remove stale the upstream project skill pages
+56808a565b93dc56eeec70df132b67e0f73d0a39	2026-08-04	docs(website): regenerate skill docs; remove stale hermes-agent skill pages
+c979dadfc3a63ae6223a8c3924175ff2ff2db4c8	2026-07-13	fix(codeql): remove advanced workflow - default setup is active, config file path set in GH settings
+ece1b3274e767beda452ba2eac9db3ea80ec2893	2026-07-13	fix(codeql): remove advanced workflow - default setup is active, config file path set in GH settings
+f02b6b1cbc54b7db93e9078f88cda1926003f55a	2026-06-19	chore(gateway): scrub upstream -> xavani + migrate legacy service/data (#54)
+17a0ccdd53137224af6f4349f180719c206fa53f	2026-06-19	chore(gateway): scrub hermes -> xavani + migrate legacy service/data (#54)
+f3b445e8123fc9514c6beab87d2175857e90203e	2026-06-19	chore(gateway): scrub upstream -> xavani + migrate legacy service/data
+b6d5b987c1c2139f62785b7a2a5d3801ab14ce42	2026-06-13	v0.7.0 "Quantum Sentience" — Quantum Cortex, Oracle, Always-On Companion, Mission Control (#32)
+1940e5500e7ddc5dc2ba7a0b19613ef1e59faa69	2026-06-13	v0.7.0 "Quantum Sentience" — Quantum Cortex, Oracle, Always-On Companion, Mission Control (#32)
+195f586bf163881673e16d56f24c61b1d85c6dee	2026-06-12	build(deps): Bump esbuild and vite in /web
+473b76eb3d0fe86b4ec3b7a08d68adf2f4a39ab4	2026-06-03	Release v0.6.0 — zero-cost cognition, MCP server, document tools, full-stack security (#27)
+5bc6841179d86903b2bb0b41d9c464adec9b62cf	2026-06-03	Release v0.6.0 — zero-cost cognition, MCP server, document tools, full-stack security (#27)
+124ce07f49e0dc8f936bbb1cb8c4eb2bd9256069	2026-05-22	fix(security): drop redundant validate_path calls in web_server.py
+42fa429f65767675232efc895dcbade848abd743	2026-05-21	fix(security): close 2 CodeQL critical + 1 secret-scanning alert
+ba227e71aaa1df7d2bd53a94da41684c334f289d	2026-05-21	feat: rebrand + institutional hardening + mandatory research guidelines pack
+d3278d02946e3d75f994623f27742df2d5d4ab44	2026-05-20	feat: security hardening, global CLI, subagent personas, researcher skills
+23df0817fdd9bcc8a41173d885af2a2d9a81590c	2026-05-19	feat: xavani-agent — full rename, security hardening, token optimizer
+4647f7eb2c5617cb81e452512770f7702ca5eedf	2026-05-19	fix: update all upstream URLs to enternovate/xavani-agent, add attribution
+dac41d5d52f448cd854d54e0ff084910192f5fe3	2026-05-19	feat: rename upstream → xavani across entire codebase + fix all CodeQL security alerts
+e8b566f9ceeeaaca0a6b33fa51c2d5679809724f	2026-05-19	Final README: comprehensive public docs, maximum potential usage guide

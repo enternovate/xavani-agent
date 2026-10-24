@@ -1,0 +1,528 @@
+commit	date	subject	path	symbol
+0a6e634c	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	_verifier_pytest
+0a6e634c	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	_verifier_exit_code
+0a6e634c	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	parse_verifier
+8b99d2ee	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	_verifier_pytest
+8b99d2ee	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	_verifier_exit_code
+8b99d2ee	2026-08-22	feat(bench): llm_judge verifier, per-task timeout, category 	scripts/task_bench/run_bench.py	parse_verifier
+5a4e182f	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Workstream
+5a4e182f	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Branch
+5a4e182f	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Superposition
+5a4e182f	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	route
+45611554	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Workstream
+45611554	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Branch
+45611554	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	Superposition
+45611554	2026-08-06	chore(security): remove internal planning docs and scrub ref	agent/tool_metrics.py	route
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	_state_path
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	_parse_reset_seconds
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	record_nous_rate_limit
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	format_remaining
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	is_genuine_nous_rate_limit
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	_parse_buckets_from_headers
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	_has_exhausted_bucket
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/nous_rate_guard.py	_has_exhausted_bucket_in_object
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/portal_tags.py	_xavani_version
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/portal_tags.py	xavani_client_tag
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	agent/portal_tags.py	nous_portal_tags
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	gateway/security.py	validate_path
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	gateway/security.py	is_safe_url
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	plugins/model-providers/minimax/plugin.yaml	NousProfile
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	rate_guard_env
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestRecordNousRateLimit
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestNousRateLimitRemaining
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestClearNousRateLimit
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestFormatRemaining
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestParseResetSeconds
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestAuxiliaryClientIntegration
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_moonshot_schema.py	TestIsGenuineNousRateLimit
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_xavani_client_tag_includes_current_version
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_xavani_client_tag_format
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_nous_portal_tags_contains_product_and_client
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_nous_portal_tags_returns_fresh_list
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_auxiliary_client_nous_extra_body_uses_helper
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/agent/test_plugin_llm.py	test_nous_provider_profile_uses_helper
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	TestResolveVerifyFallback
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_setup_nous_auth
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_mint_payload
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_jwt_with_claims
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_future_iso
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_invoke_jwt
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_resolve_nous_runtime_credentials_prefers_invoke_jwt_and_mirrors
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_resolve_nous_runtime_credentials_invoke_jwt_is_idempotent
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_resolve_nous_runtime_credentials_trusts_invoke_jwt_exp_over_stale_metadata
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_resolve_nous_runtime_credentials_does_not_apply_legacy_ttl_to_invoke_jwt
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_legacy_auth_mode_bypasses_usable_invoke_jwt
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_resolve_nous_runtime_credentials_falls_back_when_invoke_scope_missing
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_nous_device_code_login_retries_legacy_scope_when_invoke_refused
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_forced_legacy_env_skips_invoke_scope_and_jwt_storage
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_nous_inference_auth_logs_do_not_include_secret_values
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_get_nous_auth_status_checks_credential_pool
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_get_nous_auth_status_auth_store_fallback
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_get_nous_auth_status_prefers_runtime_auth_store_over_stale_pool
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_get_nous_auth_status_reports_revoked_refresh_session
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_get_nous_auth_status_empty_returns_not_logged_in
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_token_persisted_when_mint_returns_insufficient_credits
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_token_persisted_when_mint_times_out
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_terminal_refresh_failure_quarantines_tokens
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_managed_access_token_refresh_failure_quarantines_tokens
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_mint_retry_uses_latest_rotated_refresh_token
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	TestLoginNousSkipKeepsCurrent
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	_full_state_fixture
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_writes_both_pool_and_providers
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_allows_recovery_from_401
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_idempotent_no_duplicate_pool_entries
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_reloads_pool_after_singleton_write
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_embeds_custom_label
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_custom_label_survives_reseed
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_no_label_uses_auto_derived
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_token_reuse_detection_surfaces_actionable_message
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_token_reuse_error_code_is_terminal
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_token_exchange_sends_refresh_token_header
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_refresh_non_reuse_error_keeps_original_description
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	shared_store_env
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_seat_belt_refuses_real_home_under_pytest
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_honors_env_override
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_read_missing_returns_none
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_read_malformed_returns_none
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_read_missing_required_fields_returns_none
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_write_and_read_roundtrip
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_write_skips_when_refresh_token_missing
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_persist_nous_credentials_mirrors_to_shared_store
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_try_import_shared_returns_none_when_store_missing
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_try_import_shared_returns_none_on_refresh_failure
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_try_import_shared_persists_rotated_token_when_mint_fails
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_try_import_shared_rehydrates_on_success
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_shared_store_survives_across_profile_switch
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_runtime_refresh_uses_newer_shared_token_before_local_stale_token
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_auth_manual_paste.py	test_managed_gateway_access_token_uses_newer_shared_token
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_nous_subscription.py	test_matches_real_nous_xavani_chat_models
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_nous_subscription.py	test_does_not_match_unrelated_models
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_nous_subscription.py	test_none_like_inputs_are_safe
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_registry_lists_nous
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_registry_lists_xai
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_get_adapter_returns_instance
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_get_adapter_returns_xai_instance
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_get_adapter_case_insensitive
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_get_adapter_unknown_provider_raises
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	_write_auth_store
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_metadata
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_not_authenticated_when_no_auth_file
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_not_authenticated_when_provider_missing
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_authenticated_with_agent_key
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_authenticated_with_refresh_token_only
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_get_credential_uses_runtime_resolver
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_retry_credential_forces_legacy_mint
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_retry_credential_skips_opaque_bearer
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_get_credential_raises_when_not_logged_in
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_get_credential_raises_on_refresh_failure
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_quarantines_terminal_refresh_failure
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_get_credential_raises_when_no_agent_key_returned
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_nous_adapter_concurrent_refresh_serialized
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	_write_xai_pool_entry
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_metadata
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_not_authenticated_when_no_pool_entry
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_authenticated_with_pool_entry
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_get_credential_uses_oauth_pool
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_get_credential_defaults_base_url
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_xai_adapter_retry_refreshes_current_pool_entry
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	FakeAdapter
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	_start_runner
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	_build_fake_upstream
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	_build_retrying_fake_upstream
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_forwards_chat_completions
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_retries_once_with_adapter_retry_credential_on_401
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_rejects_disallowed_path
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_returns_401_when_adapter_fails
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_health_endpoint
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_streams_sse
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_server_strips_client_auth_header
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_cmd_proxy_status_runs
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_cmd_proxy_providers_runs
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_cmd_proxy_start_refuses_unknown_provider
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tests/xavani_cli/test_provider_config_validation.py	test_cmd_proxy_start_refuses_when_unauthenticated
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	tools/web_tools.py	_is_nous_auxiliary_client
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	show_startup_explanation
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	show_xavani_banner
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	XavaniCLI
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	_run_migrate_agent
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	_run_migrate_openclaw
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani.py	main
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/model_switch.py	is_nous_xavani_non_agentic
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/model_switch.py	_check_xavani_model_warning
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/oag_commands.py	_register_handler
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/proxy/adapters/base.py	NousPortalAdapter
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/safe_logging.py	SafeLogFilter
+ba227e71	2026-05-21	feat: rebrand + institutional hardening + mandatory research	xavani_cli/safe_logging.py	install
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_is_stale_session_ret
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_make_ssl_connector
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	check_weixin_requirements
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_safe_id
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_json_dumps
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_pkcs7_pad
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_aes128_ecb_encrypt
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_aes128_ecb_decrypt
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_aes_padded_size
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_random_wechat_uin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_base_info
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_headers
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_account_dir
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_account_file
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	save_weixin_account
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	load_weixin_account
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	ContextTokenStore
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	TypingTicketCache
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_cdn_download_url
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_cdn_upload_url
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_parse_aes_key
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_guess_chat_type
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_api_post
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_api_get
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_get_updates
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_send_message
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_send_typing
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_get_config
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_get_upload_url
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_upload_ciphertext
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_download_bytes
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_assert_weixin_cdn_url
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_media_reference
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_download_and_decrypt_media
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_mime_from_filename
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_split_table_row
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_rewrite_headers_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_rewrite_table_block_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_normalize_markdown_blocks
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_wrap_copy_friendly_lines_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_split_markdown_blocks
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_split_delivery_units_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_looks_like_chatty_line_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_looks_like_heading_line_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_should_split_short_chat_block_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_pack_markdown_blocks_for_weixin
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_split_text_for_weixin_delivery
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_coerce_bool
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_extract_text
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_message_type_from_media
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_sync_buf_path
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_load_sync_buf
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	_save_sync_buf
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	qr_login
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	WeixinAdapter
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	gateway/platforms/weixin.py	send_weixin_direct
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	SkillMeta
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	SkillBundle
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_normalize_bundle_path
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_validate_skill_name
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_validate_category_name
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_guarded_http_get
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_validate_bundle_rel_path
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	GitHubAuth
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	SkillSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	GitHubSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	WellKnownSkillSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	UrlSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	SkillsShSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	ClawHubSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	ClaudeMarketplaceSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	LobeHubSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	OptionalSkillSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_read_index_cache
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_write_index_cache
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_skill_meta_to_dict
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	HubLockFile
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	TapsManager
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	append_audit_log
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	ensure_hub_dirs
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	quarantine_bundle
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	install_from_quarantine
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	uninstall_skill
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	bundle_content_hash
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_source_matches
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	check_for_skill_updates
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_load_xavani_index
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_load_stale_index_cache
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	XavaniIndexSource
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	create_source_router
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	_search_one_source
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	parallel_search_sources
+d3278d02	2026-05-20	feat: security hardening, global CLI, subagent personas, res	tools/skills_hub.py	unified_search
+4647f7eb	2026-05-19	fix: update all upstream URLs to enternovate/xavani-agent, a	scripts/release.py	generate_changelog
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	acp_adapter/permissions.py	_map_outcome_to_hermes
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	acp_adapter/server.py	HermesACPAgent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/anthropic_adapter.py	run_hermes_oauth_login_pure
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/anthropic_adapter.py	read_hermes_oauth_credentials
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/credential_sources.py	_remove_hermes_pkce
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/file_safety.py	_hermes_home_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/lsp/install.py	hermes_lsp_bin_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/portal_tags.py	_hermes_version
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/portal_tags.py	hermes_client_tag
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/prompt_builder.py	_find_hermes_md
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/prompt_builder.py	_load_hermes_md
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	agent/transports/codex_app_server_session.py	_get_hermes_version
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	cli.py	HermesCLI
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	cron/scheduler.py	_get_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/qqbot/utils.py	_get_hermes_version
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	_account_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	_account_file
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	load_weixin_account
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	_sync_buf_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	_load_sync_buf
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/platforms/weixin.py	_save_sync_buf
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	gateway/run.py	_resolve_hermes_bin
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	oag_cli.py	OAGCLI
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	oag_skills/blockchain/hyperliquid/scripts/hyperliquid_client.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	oag_skills/creative/kanban-video-orchestrator/scripts/monitor.py	hermes_available
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	oag_skills/productivity/telephony/scripts/telephony.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	optional-skills/blockchain/hyperliquid/scripts/hyperliquid_client.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	optional-skills/creative/kanban-video-orchestrator/scripts/monitor.py	hermes_available
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	optional-skills/productivity/telephony/scripts/telephony.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	packaging/homebrew/xavani-agent.rb	HermesAgent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	plugins/memory/supermemory/__init__.py	_load_supermemory_config
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	plugins/memory/supermemory/__init__.py	_save_supermemory_config
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	plugins/platforms/google_chat/oauth.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_is_trading_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_has_sensitive_name
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_strip_sensitive
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_load_yaml
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_write_yaml
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_copy_skills
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	migrate_hermes
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	_count_stripped
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	scripts/lib/node-bootstrap.sh	main
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_context_references.py	test_blocks_sensitive_home_and_hermes_paths
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills_dirs_cache.py	hermes_home_with_config
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills_dirs_cache.py	test_returns_configured_external_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills_dirs_cache.py	test_cache_reuses_result_without_reparsing
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills_dirs_cache.py	test_cache_invalidates_on_mtime_change
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_external_skills_dirs_cache.py	test_returned_list_is_a_copy
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_portal_tags.py	test_hermes_client_tag_includes_current_version
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_portal_tags.py	test_hermes_client_tag_format
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_prompt_builder.py	TestFindHermesMd
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_skill_commands_reload.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/agent/test_skill_utils.py	test_metadata_as_dict_with_hermes
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_cli_copy_command.py	_make_cli
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_cli_goal_interrupt.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_cli_provider_resolution.py	test_hermes_cli_init_does_not_eagerly_resolve_runtime_provider
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_save_conversation_location.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_save_conversation_location.py	test_save_conversation_writes_under_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cli/test_save_conversation_location.py	test_save_conversation_empty_history_does_nothing
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/conftest.py	_isolate_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	hermes_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_create_job_no_agent_requires_script
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_create_job_no_agent_stores_field
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_create_job_default_is_not_no_agent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_update_job_roundtrips_no_agent_flag
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_cronjob_tool_create_no_agent_without_script_errors
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_cronjob_tool_create_no_agent_with_script_succeeds
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_cronjob_tool_update_toggles_no_agent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_cronjob_tool_update_no_agent_without_script_errors
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_cronjob_tool_create_does_not_require_prompt_when_no_agent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_no_agent_success_returns_script_stdout
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_no_agent_empty_output_is_silent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_no_agent_wake_gate_is_silent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_no_agent_script_failure_delivers_error
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_no_agent_never_invokes_aiagent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_script_shell_script_runs_via_bash
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_script_bash_extension_also_runs_via_bash
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_script_python_still_runs_via_python
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_no_agent.py	test_run_job_script_path_traversal_still_blocked
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/cron/test_cron_prompt_injection_skill.py	_plant_skill
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_api_server_toolset.py	TestHermesApiServerToolset
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	_run_gateway_import
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	test_config_max_turns_wins_over_stale_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	test_config_gateway_timeout_wins_over_stale_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	test_config_display_busy_input_mode_wins_over_stale_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	test_config_timezone_wins_over_stale_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_config_env_bridge_authority.py	test_env_value_survives_when_config_omits_key
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_discord_slash_commands.py	test_auto_create_thread_falls_back_to_hermes_when_only_mentions
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	test_goal_verdict_done_sent_via_adapter_send
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	test_goal_verdict_continue_enqueues_continuation
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	test_goal_verdict_budget_exhausted_sends_pause
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	test_goal_verdict_skipped_when_no_active_goal
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_goal_verdict_send.py	test_goal_verdict_survives_adapter_without_send
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_telegram_channel_posts.py	_make_channel_message
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_telegram_format.py	_guest_mention_entity
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_telegram_group_gating.py	_mention_entity
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_telegram_mention_boundaries.py	_mention_entity
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_telegram_thread_fallback.py	test_send_uses_reply_fallback_for_hermes_dm_topics
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_update_streaming.py	_make_runner
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_yolo_command.py	_run_apply_profile_override
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_yolo_command.py	TestApplyProfileOverrideHermesHomeGuard
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_yolo_command.py	test_matches_real_nous_hermes_chat_models
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_yolo_command.py	test_does_not_match_unrelated_models
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/gateway/test_yolo_command.py	test_none_like_inputs_are_safe
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/plugins/image_gen/test_openai_codex_provider.py	_tmp_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/plugins/image_gen/test_openai_provider.py	_tmp_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/plugins/test_google_meet_node.py	test_registry_defaults_to_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/run_agent/test_concurrent_interrupt.py	_isolate_hermes
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/skills/test_google_oauth_setup.py	TestHermesConstantsFallback
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/skills/test_hyperliquid_skill.py	test_env_lookup_reads_hermes_dotenv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_atypical_scenarios.py	_idempotency_race_worker
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_concurrency.py	worker_loop
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_concurrency_mixed.py	worker_loop
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_concurrency_mixed.py	reclaimer_loop
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_concurrency_reclaim_race.py	worker_loop
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/stress/test_concurrency_reclaim_race.py	reclaimer_loop
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_gateway_streaming_nested_config.py	fresh_constants
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_gateway_streaming_nested_config.py	TestGetHermesHomeProfileWarning
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_install_sh_pythonpath_sanitization.py	test_hermes_launcher_wrapper_clears_python_env_before_exec
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_live_system_guard_self_test.py	test_subprocess_pkill_hermes_blocked
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_live_system_guard_self_test.py	test_subprocess_pkill_hermes_gateway_blocked
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_live_system_guard_self_test.py	test_subprocess_killall_hermes_blocked
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_mcp_serve.py	_isolate_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_timezone.py	_reset_hermes_time_cache
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_timezone.py	TestHermesTimeNow
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_trajectory_compressor.py	test_import_loads_env_from_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_transform_llm_output_hook.py	_make_enabled_plugin
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_tui_gateway_server.py	test_reload_env_rpc_calls_hermes_cli_reload_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_xavani_constants.py	TestGetDefaultHermesRoot
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/test_xavani_logging.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_code_execution.py	TestHermesToolsGeneration
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_credential_pool_env_fallback.py	isolated_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_delegate_subagent_timeout_diagnostic.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_docker_environment.py	test_init_env_args_uses_hermes_dotenv_for_allowlisted_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_docker_environment.py	test_init_env_args_prefers_shell_env_over_hermes_dotenv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_dockerfile_node_modules_perms.py	test_dockerfile_chowns_runtime_node_modules_to_hermes_user
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_file_sync.py	_make_get_files
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_file_sync.py	_make_manager
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_local_interrupt_cleanup.py	_isolate_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth.py	TestHermesTokenStorage
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth_bidirectional.py	test_hermes_provider_forwards_asend_values
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth_bidirectional.py	test_hermes_provider_forwards_401_triggers_refresh
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth_manager.py	test_hermes_provider_subclass_exists
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth_manager.py	test_manager_builds_hermes_provider_subclass
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_oauth_metadata.py	_manager_provider_with_context
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_mcp_tool_issue_948.py	test_resolve_stdio_command_falls_back_to_hermes_node_bin
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_skill_usage.py	_bump_view_many
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_tirith_security.py	TestHermesHomeIsolation
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tools/test_website_policy.py	test_check_website_access_uses_dynamic_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tui_gateway/test_entry_sys_path.py	test_hermes_src_root_inserted_at_front
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tui_gateway/test_goal_command.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/tui_gateway/test_goal_command.py	server
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_auth_codex_provider.py	_setup_hermes_auth
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_auth_codex_provider.py	test_resolve_returns_hermes_auth_store_source
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_auth_commands.py	test_seed_from_singletons_respects_hermes_pkce_suppression
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_auth_xai_oauth_provider.py	_setup_hermes_auth
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_auth_xai_oauth_provider.py	test_xai_oauth_authorize_url_includes_referrer_hermes_agent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_backup.py	_make_hermes_tree
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_codex_cli_model_picker.py	hermes_auth_only_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_codex_cli_model_picker.py	test_normal_path_still_works
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_codex_cli_model_picker.py	test_codex_picker_uses_live_codex_catalog
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_codex_runtime_plugin_migration.py	TestHermesHomeLeakGuard
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_config.py	TestGetHermesHome
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_config.py	TestEnsureHermesHome
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_container_aware_cli.py	test_get_container_exec_info_skipped_when_hermes_dev
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_container_aware_cli.py	test_get_container_exec_info_not_skipped_when_hermes_dev_zero
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_debug.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_dep_ensure.py	test_has_hermes_agent_browser_windows_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_dep_ensure.py	test_has_hermes_agent_browser_posix_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_dep_ensure.py	test_has_hermes_agent_browser_legacy_node_modules_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_doctor.py	test_run_doctor_accepts_hermes_provider_ids_that_catalog_aliases
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_gateway_service.py	TestSystemUnitHermesHome
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_gateway_service.py	TestHermesHomeForTargetUser
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_gateway_service.py	TestLegacyHermesUnitDetection
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_gateway_service.py	TestRemoveLegacyHermesUnits
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_gateway_service_paths.py	test_service_path_includes_hermes_home_node_modules
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_goals.py	hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_scratch_workspace_created_under_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_prefers_path_shim
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_absolutizes_relative_exe_shim
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_avoids_implicit_windows_batch_shim
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_honors_hermes_bin_path_override
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_hermes_bin_bare_name_uses_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_hermes_bin_bare_name_ignores_cwd
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_hermes_bin_bare_cmd_uses_module_fallback
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_hermes_bin_unresolved_bare_name_falls_back
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_falls_back_to_module_form_when_no_path_shim
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_kanban_db.py	test_resolve_hermes_argv_module_actually_runs
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_managed_installs.py	test_recommended_update_command_defaults_to_hermes_update
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_overlay_slug_resolution.py	test_copilot_uses_hermes_slug
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_overlay_slug_resolution.py	test_kimi_for_coding_overlay_uses_hermes_slug
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_overlay_slug_resolution.py	test_kilo_overlay_uses_hermes_slug
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_plugin_scanner_recursion.py	_enable
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_proxy.py	_write_auth_store
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_relaunch.py	TestResolveHermesBin
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_relaunch.py	TestResolveHermesBinWindowsPyGuard
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_send_cmd.py	test_load_hermes_env_bridges_config_yaml_scalars
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_send_cmd.py	test_load_hermes_env_does_not_override_existing
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_send_cmd.py	test_load_hermes_env_handles_missing_files
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_set_config_value.py	_isolated_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_setup_xavani_script.py	test_setup_hermes_script_is_valid_shell
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_setup_xavani_script.py	test_setup_hermes_script_has_termux_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_tools_config.py	test_save_platform_tools_does_not_preserve_hermes_telegram
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_tui_resume_flow.py	test_make_tui_argv_dev_prebuilds_hermes_ink
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tests/xavani_cli/test_whatsapp_setup_ordering.py	_env_value
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/code_execution_tool.py	generate_hermes_tools_module
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/credential_files.py	_resolve_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/env_passthrough.py	_is_hermes_provider_credential
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/environments/docker.py	_load_hermes_env_vars
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/environments/file_sync.py	iter_sync_files
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/environments/local.py	_inject_context_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/mcp_oauth.py	HermesTokenStorage
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/mcp_oauth_manager.py	_make_hermes_provider_class
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/skills_hub.py	_load_hermes_index
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/skills_hub.py	HermesIndexSource
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/tirith_security.py	_get_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/tirith_security.py	_hermes_bin_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tools/xai_http.py	hermes_xai_user_agent
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	tui_gateway/slash_worker.py	_run
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	website/docs/developer-guide/extending-the-cli.md	MyCLI
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	website/docs/developer-guide/memory-provider-plugin.md	save_config
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani.py	XavaniCLI
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/backup.py	_quick_snapshot_root
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/backup.py	_write_full_zip_backup
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/backup.py	_pre_update_backup_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/banner.py	_fetch_pypi_latest
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/codex_runtime_plugin_migration.py	_build_hermes_tools_mcp_entry
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/commands.py	slack_app_manifest
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/config.py	format_managed_message
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/config.py	ensure_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/config.py	_ensure_hermes_home_managed
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/dep_ensure.py	_has_hermes_agent_browser
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/dump.py	_count_skills
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/dump.py	_cron_summary
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/env_loader.py	load_hermes_dotenv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	_sync_hermes_home_from_systemd_unit
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	_profile_arg
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	_find_legacy_hermes_units
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	has_legacy_hermes_units
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	remove_legacy_hermes_units
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/gateway.py	_hermes_home_for_target_user
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/kanban_db.py	_module_hermes_argv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/kanban_db.py	_absolute_hermes_path
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/kanban_db.py	_hermes_path_argv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/kanban_db.py	_resolve_hermes_argv
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/kanban_db.py	_kanban_worker_skill_available
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/main.py	_find_bundled_tui
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/main.py	_hermes_exe_shims
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/main.py	_quarantine_running_hermes_exe
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/model_switch.py	is_nous_hermes_non_agentic
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/model_switch.py	_check_hermes_model_warning
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/oag_commands.py	_register_into_hermes_commands
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/profile_distribution.py	check_hermes_requires
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/profiles.py	_get_default_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/providers.py	HermesOverlay
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/relaunch.py	resolve_hermes_bin
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/send_cmd.py	_load_hermes_env
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/setup.py	_print_setup_summary
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/setup.py	_offer_openclaw_migration
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/setup.py	_run_first_time_quick_setup
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/setup.py	_run_quick_setup
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/uninstall.py	_hermes_path_markers
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/uninstall.py	remove_path_from_windows_registry
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/uninstall.py	remove_hermes_env_vars_windows
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/uninstall.py	remove_portable_tooling_windows
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/uninstall.py	_is_default_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/web_server.py	_spawn_hermes_action
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/web_server.py	update_hermes
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_cli/webhook.py	_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	set_hermes_home_override
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	reset_hermes_home_override
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	get_hermes_home_override
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	get_hermes_home
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	get_default_hermes_root
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	get_hermes_dir
+dac41d5d	2026-05-19	feat: rename upstream → xavani across entire codebase + fix 	xavani_constants.py	display_hermes_home

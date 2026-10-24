@@ -11,6 +11,20 @@ import sys
 from pathlib import Path
 
 OUT = Path("research/privacy/local-files.md")
+DENYLIST = Path.home() / ".xavani-private" / "brand-denylist.txt"
+
+
+def redactor():
+    """Return a function that replaces a denylisted term with [legacy]."""
+    if not DENYLIST.is_file():
+        return lambda text: text
+    import re
+    terms = [line.strip() for line in DENYLIST.read_text().splitlines()
+             if line.strip() and not line.startswith("#")]
+    pattern = re.compile("|".join(re.escape(t) for t in sorted(terms, key=len, reverse=True)),
+                         re.IGNORECASE)
+    return lambda text: pattern.sub("[legacy]", text)
+
 
 CACHE_MARKERS = ("__pycache__", ".pytest_cache", ".ruff_cache", ".mypy_cache")
 BUILD_MARKERS = ("website/build", "website/.docusaurus", "ui-tui/dist", "ui-tui/packages")
@@ -45,6 +59,7 @@ def verdict(path: str, status: str) -> tuple[str, str]:
 
 def main() -> int:
     """Read git status and write the inventory table."""
+    scrub = redactor()
     raw = subprocess.run(
         ["git", "status", "--porcelain", "--ignored=matching"],
         capture_output=True, text=True, check=True,
@@ -80,7 +95,7 @@ def main() -> int:
               "",
               "## Every path", "", "| Path | Git | Verdict | Reason |", "| --- | --- | --- | --- |"]
     for path, status, state, reason in sorted(rows):
-        lines.append(f"| `{path}` | `{status}` | {state} | {reason} |")
+        lines.append(f"| `{scrub(path)}` | `{status}` | {state} | {reason} |")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(lines) + "\n")
     print(f"paths={len(rows)} " + " ".join(f"{k}={v}" for k, v in sorted(counts.items())))
