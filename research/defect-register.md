@@ -1,0 +1,45 @@
+# Defect register
+
+Every row was found by a study of our own code and then checked by the parent
+with a command. A row states what the code does today, not what it should do.
+
+Severity: **high** means data loss, a false measurement or an unenforced limit.
+**medium** means a trap for the next reader or the next subclass. **low** means a
+documentation gap.
+
+| # | Defect | Evidence | Severity | Closes in |
+| --- | --- | --- | --- | --- |
+| D1 | Two image token constants. The compressor counts 1600 and the estimator counts 1500. | `agent/context_compressor.py:87` against `agent/model_metadata.py:1749` | high | P3.T1 |
+| D2 | The 95 percent budget block never runs. `should_block_new_tools` has no production caller. | `agent/context_budget_ui.py:75`, no reference outside tests | high | P1.T3 |
+| D3 | The prompt measuring tool is dead. It imports a symbol that no longer exists. | `xavani_cli/prompt_size.py:68` raises `ImportError: parse_config_string_list` | high | P3.T6 |
+| D4 | The `system_prompts` table is never written. No insert exists in the tree. | `xavani_state_common.py:414`, `xavani_state_common.py:479`, `xavani_cli/session_recovery.py:1134` | high | P1.T3 |
+| D5 | The iteration cap is stated as 300 and as 90. | `run_agent.py:385` and `agent/agent_init.py:95` say 300, `agent/iteration_budget.py:25` says 90 | medium | P7.T1 |
+| D6 | The abstract context base declares a threshold the live engine never uses. | `agent/context_engine.py:68` says 0.75, the only subclass overrides it at `agent/context_compressor.py:531` with 0.50 | medium | P3.T1 |
+| D7 | Documentation drift on the skills index tier. | `agent/system_prompt.py:189` places it in stable, `xavani_cli/prompt_size.py:257` claims volatile | low | P3.T6 |
+| D8 | A summary failure drops the middle window by default and inserts a placeholder. The behaviour is deliberate and silent. | `agent/context_compressor.py:542` and the comment below it | high | P3.T4 |
+| D9 | A blocked provider call cannot be ended. The watchdog fires one warning at 120 seconds and the docstring states Python cannot terminate the callback. | `agent/api_call_watchdog.py:12` and `agent/api_call_watchdog.py:20` | medium | P2.T6 |
+
+## Rejected rows
+
+These were reported as defects and failed the check. They stay here so a reviewer
+does not raise them again.
+
+| Claim | Why it is not a defect |
+| --- | --- |
+| Two compression thresholds are a bug | The base class is an ABC with one subclass that overrides the value. Nothing instantiates the base. The real issue is D6, which is a documentation trap and not a live fault. |
+| The watchdog never kills a call | The docstring states the limit of the mechanism. It is a documented constraint, not a coding fault. The fix is a transport timeout, which P2.T6 owns. |
+
+## What the register is for
+
+1. A study finds something and cites the line.
+2. The parent checks it with a command.
+3. A real defect gets a severity and a task id.
+4. The task closes when a test fails before the fix and passes after it.
+
+## Open questions a study raised
+
+- The recent window may overshoot its budget by 1.5 times.
+- The `@` injection path may stop at 50 percent.
+- The summary target may range from 2000 to 12000 tokens.
+
+Each one needs a command before it becomes a row.
