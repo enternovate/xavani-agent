@@ -99,3 +99,8 @@ RELEASE_*.md
 .envrc
 tests/flakiness.json
 *.key
+
+# Rust build output
+rust/target/
+target/
+**/*.rs.bk
