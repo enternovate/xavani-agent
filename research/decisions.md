@@ -169,6 +169,18 @@ source, and the fix belongs in the filter. Two tests guard it: a long table row
 passes, a long prose sentence still fails. `tests/skills` moves from 213 to 215
 passed, which is the G4 target.
 
+## 2026-10-24, Five lost features and two causes
+
+Alternatives: treat each of the five `must restore` rows as its own restoration,
+or find the cause. Chosen: two tasks, RS1 and RS2. Reason: the skills hub is one
+stub and the Weixin adapter is another. Five restorations would rebuild one
+decision five times.
+
+The check earned its keep twice. I suspected the `SkillSource` row was a false
+positive because `OptionalSkillSource` and `WellKnownSkillSource` are alive. Then
+I read `_StubSource.search` at `tools/skills_hub.py:152` and it returns an empty
+list. The row was right and my suspicion was wrong.
+
 ## 2026-10-24, The close of G0 is a file count
 
 Alternatives: accept G0 on a review, or on counts. Chosen: counts. 11 studies, 60
