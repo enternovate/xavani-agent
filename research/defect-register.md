@@ -20,6 +20,10 @@ documentation gap.
 | D9 | A blocked provider call cannot be ended. The watchdog fires one warning at 120 seconds and the docstring states Python cannot terminate the callback. | `agent/api_call_watchdog.py:12` and `agent/api_call_watchdog.py:20` | medium | P2.T6 |
 | D10 | A child agent reports `completed` whenever its summary is not empty, even when it stopped at the step cap. The parent must read `exit_reason` to see the truth. | `tools/delegate_tool.py:1698` sets the status, `tools/delegate_tool.py:1744` carries the real reason | high | P4.T5 |
 | D11 | The path security module has no test. It has 13 call sites and no test names it. | `tools/path_security.py:46`, `rg -l path_security tests/` returns nothing | high | P2.T1 |
+| D12 | Two schema versions are live. The store stamps 11 and the recovery path imports 30. | `xavani_state.py:52` says 11, `xavani_state_common.py:357` says 30, `xavani_cli/session_recovery.py:24` imports the 30 one | high | P1.T3 |
+| D13 | The dollar cap is advisory. Over budget logs a warning and never stops the turn or trims the context. | `agent/conversation_loop.py:1813` calls `is_over_budget` and the branch only logs | high | P7.T4 |
+| D14 | A response with no usage block skips cost accounting, so the call vanishes from the ledger. | `agent/conversation_loop.py:1745` guards the whole accounting block on `response.usage` | high | P7.T4 |
+| D15 | 22 early returns inside the loop carry no turn exit reason, so those turns report nothing about their ending. | `agent/conversation_loop.py`, reported by the failure study | medium | P7.T1 |
 
 ## Rejected rows
 
