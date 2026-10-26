@@ -42,17 +42,32 @@ Output files are `research/dossiers/<study>.md` with the slugs above.
 
 ## Freeze rule
 
-After task 0.10 no dossier changes without a dated entry in `decisions.md`.
+After task 0.10 no study changes without a dated entry in `decisions.md`.
 
-## How to read a clone
+A change is allowed when a command proves the study wrong. It is not allowed to
+make the prose read better.
+
+## How to read a subsystem
 
 Read in this order: entrypoint, loop, context, prompt, tools, state, cost.
-Cite the path and the line range for every claim.
+Cite the path and the line for every claim. A claim without a path is deleted.
 
-## Pin rule
+## The evidence standard
 
-Record the commit the moment a clone lands. A dossier that cites a moving
-target is not evidence.
+A citation is a claim about one line. A path that resolves proves nothing. The
+cited line must say what the sentence says.
+
+A count must carry the command that produced it. A number without a command is a
+guess with a decimal point.
+
+## Closing condition, task 0.10
+
+Part 0 closes when all four hold at once:
+
+1. 11 studies exist, each with 12 sections, 800 words and a clean citation check.
+2. 60 rules exist, each with a source and a home crate.
+3. The gap map holds 60 rows and every task id resolves in the plan.
+4. The decision log holds 20 entries or more.
 
 ## Gate
 
