@@ -2,7 +2,7 @@
 
 60 rules. Each rule states a behaviour, the evidence for it, and the crate that
 owns it. A rule without a source is deleted. `holds` means the behaviour exists
-today and a test proves it. `gap` means Part 7 builds it.
+today and the cited evidence proves it. `gap` means Part 7 builds it or proves it.
 
 Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`
 
@@ -38,7 +38,7 @@ Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`
 
 ## Prompt, `xv-prompt`
 
-25. The prefix is the system prompt plus the sorted tool schemas plus the repo map. Source: `agent/system_prompt.py:64`. Home: `xv-prompt`. State: holds.
+25. The prefix is the system prompt plus the sorted tool schemas plus the repo map. Source: `agent/system_prompt.py:64`. Home: `xv-prompt`. State: gap.
 26. The prefix carries no timestamp, no session id and no file mtime. Source: `agent/context_prefetch.py:118` and `agent/system_prompt.py:309`. Home: `xv-prompt`. State: gap.
 27. Tool schemas sort by name so the block is byte stable. Source: `tools/registry.py:670`. Home: `xv-prompt`. State: holds.
 28. Volatile data enters the first user message after the breakpoint. Source: `agent/conversation_loop.py:918`. Home: `xv-prompt`. State: holds.
@@ -56,7 +56,7 @@ Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`
 37. The guard rejects a symlink escape. Source: Part 2, task P2.T1. Home: `xv-tools`. State: gap.
 38. The guard rejects a credential name class. Source: Part 2, task P2.T1. Home: `xv-tools`. State: gap.
 39. A write requires a fresh read with a matching content hash. Source: Part 2, task P2.T2. Home: `xv-tools`. State: gap.
-40. At most 8 read-only calls run at once. Source: `agent/tool_executor.py:64`. Home: `xv-tools`. State: holds.
+40. At most 8 read-only calls run at once and a test proves the peak. Source: `agent/tool_executor.py:64`. Home: `xv-tools`. State: gap.
 41. A write and a read on overlapping paths are serialized. Source: `agent/tool_executor.py:194`. Home: `xv-tools`. State: gap.
 42. One result is capped at 100,000 characters. Source: `tools/budget_config.py:21`. Home: `xv-tools`. State: holds.
 43. One turn is capped at 200,000 characters. Source: `tools/budget_config.py:22`. Home: `xv-tools`. State: holds.
@@ -91,6 +91,6 @@ Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`
 
 | State | Rules |
 | --- | --- |
-| holds | 27 |
-| gap | 33 |
+| holds | 25 |
+| gap | 35 |
 | total | 60 |

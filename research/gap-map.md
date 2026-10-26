@@ -24,7 +24,7 @@ rule	what Xavani has today	closes in
 22	pruning runs before summarization at context_compressor.py:1563	holds, context_compressor.py:1563
 23	assembly determinism is unproven	P3.T5
 24	a summary failure drops the middle in silence	P3.T4
-25	the prefix is system prompt plus sorted schemas plus map	holds, tests/agent/test_system_prompt.py
+25	the prefix is composed but no test proves the composition	P3.T6
 26	the prefix carries volatile data at context_prefetch.py:118	P3.T6
 27	tool schemas sort by name at tools/registry.py:670	holds, tests/tools/test_registry.py schema order
 28	volatile data enters the first user message at conversation_loop.py:918	holds, conversation_loop.py:918
@@ -39,7 +39,7 @@ rule	what Xavani has today	closes in
 37	no symlink escape test	P2.T1
 38	no credential name class test	P2.T1
 39	no read-before-write content hash	P2.T2
-40	at most 8 read-only calls at a time at tool_executor.py:64	holds, tests/agent/test_tool_executor.py concurrency
+40	8 workers exist at tool_executor.py:64 with no concurrency test	P2.T4
 41	a write is not serialized against a read on overlap	P2.T4
 42	one result is capped at 100,000 characters	holds, budget_config.py:21
 43	one turn is capped at 200,000 characters	holds, budget_config.py:22
