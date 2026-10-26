@@ -149,6 +149,18 @@ holds the design.
    A model pass rewrites the paragraph. A fact check runs after it. A
    failed fact check restores the repaired text.
 
+## Rhythm
+
+`references/rhythm.md` explains why a varied sentence length is part of the
+filter and not a matter of taste. The rhythm test fails a document whose
+sentence length has a standard deviation under 3.
+
+## Sources
+
+`references/sources.md` records where each rule came from, with its licence. A
+rule without a recorded source is a preference, and a preference does not fail a
+build.
+
 The layer is model-agnostic. Every provider response passes through it,
 including local models, because the filter sits after the stream and
 before the UI.

@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import sys
+
 from pathlib import Path
 from typing import Any
 
@@ -59,3 +61,20 @@ def get(name: str, root: str | Path | None = None) -> dict | None:
         if entry["name"] == name:
             return entry
     return None
+
+
+def _main(argv: list[str]) -> int:
+    """Print the catalog. This stands in for the xv mcp catalog verb."""
+    command = argv[1] if len(argv) > 1 else "list"
+    if command != "list":
+        print(f"unknown command: {command}", file=sys.stderr)
+        return 2
+    for entry in list_catalog():
+        manifest = entry["manifest"]
+        args = " ".join(manifest.get("args", []))
+        print(f"{entry['name']}\t{manifest.get('command', '')} {args}\tpinned={manifest.get('pinned')}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_main(sys.argv))
