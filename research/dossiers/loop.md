@@ -4,7 +4,7 @@
 
 One turn starts at the command line. The method at `run_agent.py:4192` forwards to the function at `agent/conversation_loop.py:334`. That function takes the user text and the prior history. It copies the history into a fresh list. It resets every retry counter for the turn. It builds a new budget at `agent/conversation_loop.py:477`. The loop condition sits at `agent/conversation_loop.py:765`. The condition tests the call count and the remaining budget. Each pass increments the count at line 777. The default cap is 300 calls at `agent/agent_init.py:95`. A shared counter enforces the cap at `agent/iteration_budget.py:41`. A grace call may run once past the cap. A text answer ends the turn at `agent/conversation_loop.py:4065`.
 
-The body lives in a 4,553-line module. Every stage sits inside one indentation tree. The model call, the tool batch, the retry ladder and the compressor share local state. That shape explains most of the failure modes in this study.
+The body lives in a 4,553-line module. Every stage sits inside one indentation tree. The model call, the tool batch, the retry ladder and the compressor share local state. That shape explains most of the failure modes in this study. The function also hosts the post-turn hooks and the background memory and skill review nudges (`agent/conversation_loop.py:10`).
 
 ## 2. Context management
 
@@ -36,7 +36,7 @@ The only outbound traffic is the model request. The approval reasoning log is a 
 
 ## 8. Failure handling
 
-Retries use a jittered backoff at `agent/conversation_loop.py:1455`. The count comes from `agent/conversation_loop.py:1090`. A stale call is killed at `agent/chat_completion_helpers.py:162`. A watchdog warns after 120 seconds at `agent/api_call_watchdog.py:12`. Error bodies stop at 64 KB at `agent/bounded_response.py:34`. A body read stops after 10 seconds at `agent/bounded_response.py:38`. A repeated tool signature ends the turn at `agent/conversation_loop.py:3355`. A guardrail stop exits at `agent/conversation_loop.py:3609`. A user cancel exits at `agent/conversation_loop.py:772`. A budget stop exits at `agent/conversation_loop.py:787`. The exit reason is one string. Every branch must set it or the log says unknown.
+Retries use a jittered backoff with a 5 second base and a 120 second cap (`agent/conversation_loop.py:1455`). The retry limit comes from the `_api_max_retries` setting (`agent/conversation_loop.py:1090`). The turn caps compression at three attempts (`agent/conversation_loop.py:1092`). A stale call is killed at `agent/chat_completion_helpers.py:162`. A watchdog warns after 120 seconds at `agent/api_call_watchdog.py:12`. Error bodies stop at 64 KB at `agent/bounded_response.py:34`. A body read stops after 10 seconds at `agent/bounded_response.py:38`. A repeated tool signature ends the turn at `agent/conversation_loop.py:3355`. A guardrail stop exits at `agent/conversation_loop.py:3609`. A user cancel exits at `agent/conversation_loop.py:772`. A budget stop exits at `agent/conversation_loop.py:787`. The exit reason is one string. Values are `interrupted_by_user`, `budget_exhausted`, `interrupted_during_api_call`, `all_retries_exhausted_no_response`, `guardrail_halt`, `partial_stream_recovery`, `fallback_prior_turn_content`, `empty_response_exhausted`, `text_response`, `error_near_max_iterations`, `max_iterations_reached`, set between `agent/conversation_loop.py:772` and `agent/conversation_loop.py:4128`. Every branch must set it or the log says unknown.
 
 ## 9. Desktop or CLI surface
 

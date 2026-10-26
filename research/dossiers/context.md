@@ -60,7 +60,7 @@ A 95% block helper exists (`agent/context_budget_ui.py:75`). A search of the tre
 
 ## 5. Planning and subagents
 
-A subagent gets a fresh conversation and its own task scope (`tools/delegate_tool.py:10`). The parent context sees the call and the final summary only (`tools/delegate_tool.py:20`). A child shares the 300 step limit (`agent/agent_init.py:95`). That split bounds parent growth, because no child tool output enters the parent list.
+A subagent gets a fresh conversation and its own task scope (`tools/delegate_tool.py:10`). The parent context sees the call and the final summary only (`tools/delegate_tool.py:20`). The child cap is 50 steps (`tools/delegate_tool.py:522`). Config sets that cap through `max_iterations` (`tools/delegate_tool.py:2054`). That split bounds parent growth, because no child tool output enters the parent list.
 
 The plan survives compaction. The todo store is formatted and appended after the summary (`agent/conversation_compression.py:476`). Loaded skill receipts survive too (`agent/conversation_compression.py:485-487`). The reload instruction keeps the receipt check honest (`agent/workflow_skills.py:50`).
 
