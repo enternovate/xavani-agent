@@ -1062,6 +1062,15 @@ display:
 #   # Names and usernames are NOT affected (user-chosen, publicly visible).
 #   # Routing/delivery still uses the original values internally.
 #   redact_pii: false
+#
+#   # The 0.4 defaults. These are the shipped values, not options to discover.
+#   telemetry: none              # none, ever. No analytics, no crash upload.
+#   egress_allowlist: true       # refuse a host that is not configured
+#   state_encryption: keychain   # the key lives in the OS keychain
+#   transcripts_retention_days: 30
+#   logs_retention_days: 7
+#   local_mode: false            # true refuses every remote provider
+#   prompt_guard: true           # block a request that carries a live secret
 
 # =============================================================================
 # Shell-script hooks
