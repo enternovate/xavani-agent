@@ -1,0 +1,19 @@
+# G3 gate, 2026-10-26T08:18:33Z
+
+## cargo test -p xv-plan
+running 10 tests
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+## clippy
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+
+## fmt
+format clean
+
+## cli end to end, against a copy of the plan in /tmp
+$ xv-plan import /tmp/testplan.md -> imported 245 tasks
+$ xv-plan prove 0.1 -- /bin/echo ok -> exit=0 hash=dc51b8c96c2d
+$ xv-plan status
+done=1
+todo=244
+blocked=0

@@ -9,8 +9,8 @@ Started: 2026-10-24
 | --- | --- | --- | --- |
 | G0 | Part 0 | **CLOSED** 2026-10-26 | `bench/gates/g0.txt`: toolchain 0, 11 studies, 60 rules, 60 gap rows |
 | G1 | Part 1 | **CLOSED** 2026-10-26 | `bench/gates/g1.txt`: 90 privacy tests against a target of 27 |
-| G2 | Parts 2, 3, 5 | open, in progress | |
-| G3 | Part 4 | open | |
+| G2 | Parts 2, 3, 5 | **CLOSED** 2026-10-26 | `bench/gates/g2.txt`: 229 skill tests, 3 pinned MCP entries, index 1959 of 2000 tokens |
+| G3 | Part 4 | open, in progress | |
 | G4 | Part 6 | open | |
 | G4B | Part 6.5 | open | |
 | G5 | Part 7 | open | |
