@@ -18,6 +18,8 @@ documentation gap.
 | D7 | Documentation drift on the skills index tier. | `agent/system_prompt.py:189` places it in stable, `xavani_cli/prompt_size.py:257` claims volatile | low | P3.T6 |
 | D8 | A summary failure drops the middle window by default and inserts a placeholder. The behaviour is deliberate and silent. | `agent/context_compressor.py:542` and the comment below it | high | P3.T4 |
 | D9 | A blocked provider call cannot be ended. The watchdog fires one warning at 120 seconds and the docstring states Python cannot terminate the callback. | `agent/api_call_watchdog.py:12` and `agent/api_call_watchdog.py:20` | medium | P2.T6 |
+| D10 | A child agent reports `completed` whenever its summary is not empty, even when it stopped at the step cap. The parent must read `exit_reason` to see the truth. | `tools/delegate_tool.py:1698` sets the status, `tools/delegate_tool.py:1744` carries the real reason | high | P4.T5 |
+| D11 | The path security module has no test. It has 13 call sites and no test names it. | `tools/path_security.py:46`, `rg -l path_security tests/` returns nothing | high | P2.T1 |
 
 ## Rejected rows
 
