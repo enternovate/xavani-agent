@@ -1,0 +1,802 @@
+[
+ {
+  "input": "The build is green — and the tests pass.",
+  "expected": "The build is green, and the tests pass."
+ },
+ {
+  "input": "Use red, green, and blue.",
+  "expected": "Use red, green, and blue."
+ },
+ {
+  "input": "Certainly! Here is the answer.",
+  "expected": "Here is the answer."
+ },
+ {
+  "input": "Hope this helps.",
+  "expected": ""
+ },
+ {
+  "input": "The value is 1–5 units.",
+  "expected": "The value is 1 to 5 units."
+ },
+ {
+  "input": "We leverage a seamless paradigm.",
+  "expected": "We leverage a seamless paradigm."
+ },
+ {
+  "input": "It's worth noting that the realm is intricate.",
+  "expected": "It's worth noting that the realm is intricate."
+ },
+ {
+  "input": "The function reads the file; it then writes the result.",
+  "expected": "The function reads the file; it then writes the result."
+ },
+ {
+  "input": "Not only fast but also correct.",
+  "expected": "Not only fast but also correct."
+ },
+ {
+  "input": "The price is $0.80 and the time is 45 minutes.",
+  "expected": "The price is $0.80 and the time is 45 minutes."
+ },
+ {
+  "input": "The path is agent/conversation_loop.py and the line is 765.",
+  "expected": "The path is agent/conversation_loop.py and the line is 765."
+ },
+ {
+  "input": "See https://example.com/a?b=c for more.",
+  "expected": "See https://example.com/a?b=c for more."
+ },
+ {
+  "input": "The result is 43.0 at $0.80 across 3 reps.",
+  "expected": "The result is 43.0 at $0.80 across 3 reps."
+ },
+ {
+  "input": "He said “run it” and then left.",
+  "expected": "He said \"run it\" and then left."
+ },
+ {
+  "input": "The model’s output is stable.",
+  "expected": "The model's output is stable."
+ },
+ {
+  "input": "A short line. A longer line follows it here.",
+  "expected": "A short line. A longer line follows it here."
+ },
+ {
+  "input": "Test coverage is 85 percent. That is the floor we set.",
+  "expected": "Test coverage is 85 percent. That is the floor we set."
+ },
+ {
+  "input": "The lock file pins 155 packages and 7 need review.",
+  "expected": "The lock file pins 155 packages and 7 need review."
+ },
+ {
+  "input": "Nothing changed. The suite still passes after 4 hours.",
+  "expected": "Nothing changed. The suite still passes after 4 hours."
+ },
+ {
+  "input": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all.",
+  "expected": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all."
+ },
+ {
+  "input": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong |",
+  "expected": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong |"
+ },
+ {
+  "input": "`inline code — with a dash` stays whole.",
+  "expected": "`inline code — with a dash` stays whole."
+ },
+ {
+  "input": "```python\nx = 1  # a comment — with a dash\n```",
+  "expected": "```python\nx = 1  # a comment — with a dash\n```"
+ },
+ {
+  "input": "The dash — here becomes a comma.",
+  "expected": "The dash, here becomes a comma."
+ },
+ {
+  "input": "No punctuation here at all",
+  "expected": "No punctuation here at all"
+ },
+ {
+  "input": "Every design target in this program has a basis row. A row states a behaviour\nand a number. The row does not name the product it came from.",
+  "expected": "Every design target in this program has a basis row. A row states a behaviour\nand a number. The row does not name the product it came from."
+ },
+ {
+  "input": "The underlying sources are held in a private research log outside this\nrepository. That log is reference material only. No line of it is shipped, and\nno task in this plan reads it.",
+  "expected": "The underlying sources are held in a private research log outside this\nrepository. That log is reference material only. No line of it is shipped, and\nno task in this plan reads it."
+ },
+ {
+  "input": "A target without a basis row is a guess. Delete it or mark it as a guess.",
+  "expected": "A target without a basis row is a guess. Delete it or mark it as a guess."
+ },
+ {
+  "input": "## Structure targets",
+  "expected": "## Structure targets"
+ },
+ {
+  "input": "## Measured score and cost targets",
+  "expected": "## Measured score and cost targets"
+ },
+ {
+  "input": "## Owner policy, not evidence",
+  "expected": "## Owner policy, not evidence"
+ },
+ {
+  "input": "## What a basis row may never contain",
+  "expected": "## What a basis row may never contain"
+ },
+ {
+  "input": "- A product name.\n- A repository name or URL.\n- A file path inside another product.\n- A commit hash from another product.",
+  "expected": "- A product name.\n- A repository name or URL.\n- A file path inside another product.\n- A commit hash from another product."
+ },
+ {
+  "input": "The brand check fails the build on any of these.",
+  "expected": "The brand check fails the build on any of these."
+ },
+ {
+  "input": "Every major choice in 0.4 records the alternatives and the reason. A reviewer\nreads this file before arguing with the architecture. A dated entry is the only\nway a frozen dossier changes.",
+  "expected": "Every major choice in 0.4 records the alternatives and the reason. A reviewer\nreads this file before arguing with the architecture. A dated entry is the only\nway a frozen dossier changes."
+ },
+ {
+  "input": "## 2026-10-24, The build stands on its own",
+  "expected": "## 2026-10-24, The build stands on its own"
+ },
+ {
+  "input": "Alternatives: keep a corpus of outside products and cite them, or study our own\nsystem. Chosen: study our own system. The design targets survive as numbered rows\nin `research/basis.md`. No product name, URL or foreign path enters the tree.\nReason: the owner directed an owned build. Attribution to a rival also invites a\ncomparison we do not control.",
+  "expected": "Alternatives: keep a corpus of outside products and cite them, or study our own\nsystem. Chosen: study our own system. The design targets survive as numbered rows\nin `research/basis.md`. No product name, URL or foreign path enters the tree.\nReason: the owner directed an owned build. Attribution to a rival also invites a\ncomparison we do not control."
+ },
+ {
+  "input": "## 2026-10-24, Part 0 studies 11 of our own subsystems",
+  "expected": "## 2026-10-24, Part 0 studies 11 of our own subsystems"
+ },
+ {
+  "input": "Alternatives: delete Part 0, or retarget it. Chosen: retarget to 11 subsystem\nstudies, one per area that 0.4 rewrites. Reason: a rewrite with no study of the\ncurrent code repeats its faults.",
+  "expected": "Alternatives: delete Part 0, or retarget it. Chosen: retarget to 11 subsystem\nstudies, one per area that 0.4 rewrites. Reason: a rewrite with no study of the\ncurrent code repeats its faults."
+ },
+ {
+  "input": "## 2026-10-24, We author the skill pack",
+  "expected": "## 2026-10-24, We author the skill pack"
+ },
+ {
+  "input": "Alternatives: vendor 25 outside skills and a curated subset, or author our own.\nChosen: author 25 core skills with our front matter and cap the shipped index at\n40. Reason: vendored skills freeze, carry foreign authorship and can name tools\nwe do not ship.",
+  "expected": "Alternatives: vendor 25 outside skills and a curated subset, or author our own.\nChosen: author 25 core skills with our front matter and cap the shipped index at\n40. Reason: vendored skills freeze, carry foreign authorship and can name tools\nwe do not ship."
+ },
+ {
+  "input": "## 2026-10-24, We ship our own MCP servers",
+  "expected": "## 2026-10-24, We ship our own MCP servers"
+ },
+ {
+  "input": "Alternatives: catalogue three outside servers, or ship three of ours. Chosen:\n`xv-plan`, `xv-repo` and `xv-audit`. Reason: every outside server is a process we\ndo not control inside a privacy-first product.",
+  "expected": "Alternatives: catalogue three outside servers, or ship three of ours. Chosen:\n`xv-plan`, `xv-repo` and `xv-audit`. Reason: every outside server is a process we\ndo not control inside a privacy-first product."
+ },
+ {
+  "input": "## 2026-10-24, The brand gate reads an external denylist",
+  "expected": "## 2026-10-24, The brand gate reads an external denylist"
+ },
+ {
+  "input": "Alternatives: keep the denylist in the repository, or hold it outside. Chosen:\noutside, at `~/.xavani-private/brand-denylist.txt`. Reason: a denylist must\ncontain the names it forbids. Keeping it in the tree would put every name in the\ntree. The gate exits 2 when the file is absent so a missing list cannot pass.",
+  "expected": "Alternatives: keep the denylist in the repository, or hold it outside. Chosen:\noutside, at `~/.xavani-private/brand-denylist.txt`. Reason: a denylist must\ncontain the names it forbids. Keeping it in the tree would put every name in the\ntree. The gate exits 2 when the file is absent so a missing list cannot pass."
+ },
+ {
+  "input": "## 2026-10-24, Two brand checks, not one",
+  "expected": "## 2026-10-24, Two brand checks, not one"
+ },
+ {
+  "input": "Alternatives: replace the existing boundary script, or add a second check.\nChosen: keep both. `scripts/check_product_boundary.py` is the established gate and\nalready runs in CI. `scripts/check_brand.py` adds an external denylist and a\nshipped-scope scan. Reason: replacing a working gate buys nothing and risks a\nregression. The two overlap by design and both must pass.",
+  "expected": "Alternatives: replace the existing boundary script, or add a second check.\nChosen: keep both. `scripts/check_product_boundary.py` is the established gate and\nalready runs in CI. `scripts/check_brand.py` adds an external denylist and a\nshipped-scope scan. Reason: replacing a working gate buys nothing and risks a\nregression. The two overlap by design and both must pass."
+ },
+ {
+  "input": "## 2026-10-24, The plan-command check is read-only",
+  "expected": "## 2026-10-24, The plan-command check is read-only"
+ },
+ {
+  "input": "Alternatives: run the plan snippet as written, or restrict it to read-only\ncommands. Chosen: read-only, with an explicit unsafe verdict. Reason: the snippet\nin the plan would have executed `gh pr close 149`. A checker that can close a pull\nrequest is a hazard, not a check.",
+  "expected": "Alternatives: run the plan snippet as written, or restrict it to read-only\ncommands. Chosen: read-only, with an explicit unsafe verdict. Reason: the snippet\nin the plan would have executed `gh pr close 149`. A checker that can close a pull\nrequest is a hazard, not a check."
+ },
+ {
+  "input": "## 2026-10-24, A pending command is not a failure",
+  "expected": "## 2026-10-24, A pending command is not a failure"
+ },
+ {
+  "input": "Alternatives: count every command whose target does not exist as failed, or\nseparate pending from broken. Chosen: three verdicts, `ok`, `pending`, `FAIL`.\nReason: at G0 most commands point at code that Part 7 has not built. A `failed=0`\nthat mixes the two hides a real break.",
+  "expected": "Alternatives: count every command whose target does not exist as failed, or\nseparate pending from broken. Chosen: three verdicts, `ok`, `pending`, `FAIL`.\nReason: at G0 most commands point at code that Part 7 has not built. A `failed=0`\nthat mixes the two hides a real break."
+ },
+ {
+  "input": "## 2026-10-24, Schedule re-based for 3 subagents per task",
+  "expected": "## 2026-10-24, Schedule re-based for 3 subagents per task"
+ },
+ {
+  "input": "Alternatives: keep the 172 engineer-day basis, or apply a measured factor per\npart. Chosen: a per-part factor, 1.46 overall, which gives 118 days and 14 to 17\nweeks. Reason: the owner runs 3 subagents per task. A factor of 1.46 is honest:\nthe review pair costs time and coupled crates do not parallelise. Three parts do\nnot compress at all and they are named in the schedule.",
+  "expected": "Alternatives: keep the 172 engineer-day basis, or apply a measured factor per\npart. Chosen: a per-part factor, 1.46 overall, which gives 118 days and 14 to 17\nweeks. Reason: the owner runs 3 subagents per task. A factor of 1.46 is honest:\nthe review pair costs time and coupled crates do not parallelise. Three parts do\nnot compress at all and they are named in the schedule."
+ },
+ {
+  "input": "## 2026-10-24, Every task keeps both reviews",
+  "expected": "## 2026-10-24, Every task keeps both reviews"
+ },
+ {
+  "input": "Alternatives: drop the quality review on small tasks, or keep both on every task.\nChosen: keep both. Reason: the speed comes from 3 builders in flight. Removing\nthe reviews would trade the standard for the speed and the owner asked for both.",
+  "expected": "Alternatives: drop the quality review on small tasks, or keep both on every task.\nChosen: keep both. Reason: the speed comes from 3 builders in flight. Removing\nthe reviews would trade the standard for the speed and the owner asked for both."
+ },
+ {
+  "input": "## 2026-10-24, The corpus stays outside the tree",
+  "expected": "## 2026-10-24, The corpus stays outside the tree"
+ },
+ {
+  "input": "Alternatives: delete the study material, or hold it outside as reference. Chosen:\nhold it outside, in a private log. Reason: the knowledge is already used. The\nrequirement is that it never appears in the plan or the build, and an external\nlog satisfies that.",
+  "expected": "Alternatives: delete the study material, or hold it outside as reference. Chosen:\nhold it outside, in a private log. Reason: the knowledge is already used. The\nrequirement is that it never appears in the plan or the build, and an external\nlog satisfies that."
+ },
+ {
+  "input": "## 2026-10-24, MIT notices are a legal fact, not a branding choice",
+  "expected": "## 2026-10-24, MIT notices are a legal fact, not a branding choice"
+ },
+ {
+  "input": "Alternatives: remove the notices to reach a clean tree, or keep them while the\ncode stays. Chosen: keep them, and reach a clean tree only by rewriting or\nremoving the derived code. Reason: removing a notice while the code remains is a\nlicence breach. The owner decides the scope in A6.",
+  "expected": "Alternatives: remove the notices to reach a clean tree, or keep them while the\ncode stays. Chosen: keep them, and reach a clean tree only by rewriting or\nremoving the derived code. Reason: removing a notice while the code remains is a\nlicence breach. The owner decides the scope in A6."
+ },
+ {
+  "input": "## 2026-10-24, LGPLv3 stays visible",
+  "expected": "## 2026-10-24, LGPLv3 stays visible"
+ },
+ {
+  "input": "Alternatives: ignore the licence register, or surface it. Chosen: surface it.\n`edge-tts` carries LGPLv3 and 6 packages have no licence metadata. Reason: a\nshipped proprietary artifact cannot carry LGPLv3 code without a review. Recorded\nin `research/dependency-licences.md`.",
+  "expected": "Alternatives: ignore the licence register, or surface it. Chosen: surface it.\n`edge-tts` carries LGPLv3 and 6 packages have no licence metadata. Reason: a\nshipped proprietary artifact cannot carry LGPLv3 code without a review. Recorded\nin `research/dependency-licences.md`."
+ },
+ {
+  "input": "## 2026-10-24, Rust waits for the lab",
+  "expected": "## 2026-10-24, Rust waits for the lab"
+ },
+ {
+  "input": "Alternatives: start the Rust workspace now, or hold it behind LAB6. Chosen: hold\nit. Part 4 is the only Rust before the lab and it is tooling, not the harness.\nReason: B13 shows a Rust harness at 33.2. The language does not buy the score, so\nthe policy must prove +3 points first.",
+  "expected": "Alternatives: start the Rust workspace now, or hold it behind LAB6. Chosen: hold\nit. Part 4 is the only Rust before the lab and it is tooling, not the harness.\nReason: B13 shows a Rust harness at 33.2. The language does not buy the score, so\nthe policy must prove +3 points first."
+ },
+ {
+  "input": "## 2026-10-24, The rival matrix keeps no command in the tree",
+  "expected": "## 2026-10-24, The rival matrix keeps no command in the tree"
+ },
+ {
+  "input": "Alternatives: ship the rival commands, or point at a private file. Chosen: ids in\n`bench/suites/rivals.json` and commands in `~/.xavani-private/rivals.json`.\nReason: a shipped command line names its product.",
+  "expected": "Alternatives: ship the rival commands, or point at a private file. Chosen: ids in\n`bench/suites/rivals.json` and commands in `~/.xavani-private/rivals.json`.\nReason: a shipped command line names its product."
+ },
+ {
+  "input": "## 2026-10-24, Depth-1 clones were not enough for history",
+  "expected": "## 2026-10-24, Depth-1 clones were not enough for history"
+ },
+ {
+  "input": "Alternatives: accept a one-commit history, or unshallow without blobs. Chosen:\n`git fetch --unshallow --filter=blob:none`. Reason: the commit graph is small and\nthe working tree is not. This kept full history for 11 trees on a full disk.",
+  "expected": "Alternatives: accept a one-commit history, or unshallow without blobs. Chosen:\n`git fetch --unshallow --filter=blob:none`. Reason: the commit graph is small and\nthe working tree is not. This kept full history for 11 trees on a full disk."
+ },
+ {
+  "input": "## 2026-10-24, Disk is a release risk",
+  "expected": "## 2026-10-24, Disk is a release risk"
+ },
+ {
+  "input": "Alternatives: ignore 3.7 GiB free, or treat it as a gate. Chosen: treat it as a\nblocker before G5. Reason: a 13-crate workspace with `lto=fat` and `codegen-units=1`\nwrites several GiB into `target/`. A failed link is a lost session.",
+  "expected": "Alternatives: ignore 3.7 GiB free, or treat it as a gate. Chosen: treat it as a\nblocker before G5. Reason: a 13-crate workspace with `lto=fat` and `codegen-units=1`\nwrites several GiB into `target/`. A failed link is a lost session."
+ },
+ {
+  "input": "## 2026-10-24, Voice runs for every provider",
+  "expected": "## 2026-10-24, Voice runs for every provider"
+ },
+ {
+  "input": "Alternatives: run the voice filter in the CLI, or in the provider adapter. Chosen:\nin the adapter, asserted once. Reason: a per-call-site check gets skipped by the\nnext call site. One assertion in the adapter cannot be bypassed.",
+  "expected": "Alternatives: run the voice filter in the CLI, or in the provider adapter. Chosen:\nin the adapter, asserted once. Reason: a per-call-site check gets skipped by the\nnext call site. One assertion in the adapter cannot be bypassed."
+ },
+ {
+  "input": "## 2026-10-24, The comma rule is a hard finding",
+  "expected": "## 2026-10-24, The comma rule is a hard finding"
+ },
+ {
+  "input": "Alternatives: warn on a comma before a conjunction, or fail. Chosen: fail, with a\nserial list of three or more exempt. Reason: a warning in a corpus of 213 tests is\nnoise. A hard finding is a pass or a fail and nothing in between.",
+  "expected": "Alternatives: warn on a comma before a conjunction, or fail. Chosen: fail, with a\nserial list of three or more exempt. Reason: a warning in a corpus of 213 tests is\nnoise. A hard finding is a pass or a fail and nothing in between."
+ },
+ {
+  "input": "## 2026-10-24, No general-purpose subagent",
+  "expected": "## 2026-10-24, No general-purpose subagent"
+ },
+ {
+  "input": "Alternatives: one free-form subagent, or four typed ones. Chosen: four typed:\n`repo-scout`, `test-runner`, `reviewer`, `migrator`. Reason: B3 and the paper\nfinding both say a general subagent hurts repository generation. A typed agent has\na tool subset, a step cap and a budget.",
+  "expected": "Alternatives: one free-form subagent, or four typed ones. Chosen: four typed:\n`repo-scout`, `test-runner`, `reviewer`, `migrator`. Reason: B3 and the paper\nfinding both say a general subagent hurts repository generation. A typed agent has\na tool subset, a step cap and a budget."
+ },
+ {
+  "input": "## 2026-10-24, The plan graph owns order, not the plan prose",
+  "expected": "## 2026-10-24, The plan graph owns order, not the plan prose"
+ },
+ {
+  "input": "Alternatives: track work in the markdown, or in a SQLite graph. Chosen: the graph,\nwith a mirror block inside the markdown. Reason: prose is for humans and a graph is\nfor order and evidence. The mirror keeps the file readable and the block machine\nexact.",
+  "expected": "Alternatives: track work in the markdown, or in a SQLite graph. Chosen: the graph,\nwith a mirror block inside the markdown. Reason: prose is for humans and a graph is\nfor order and evidence. The mirror keeps the file readable and the block machine\nexact."
+ },
+ {
+  "input": "## 2026-10-24, Evidence closes a task, not a look",
+  "expected": "## 2026-10-24, Evidence closes a task, not a look"
+ },
+ {
+  "input": "Alternatives: accept a task when the diff looks right, or require a command.\nChosen: a command with a stored output hash and exit code. Reason: `xv plan prove`\nmarks a task done only on exit 0. A task without evidence stays open.",
+  "expected": "Alternatives: accept a task when the diff looks right, or require a command.\nChosen: a command with a stored output hash and exit code. Reason: `xv plan prove`\nmarks a task done only on exit 0. A task without evidence stays open."
+ },
+ {
+  "input": "## 2026-10-24, The public line stops",
+  "expected": "## 2026-10-24, The public line stops"
+ },
+ {
+  "input": "Alternatives: keep pushing to the public repository, or start a private root.\nChosen: a private root with one commit, and no further public commit. Reason: the\npublic graph stays readable as history and the private line carries no reference\nto a public issue, pull request or contributor address. This is not a retraction\nand the plan does not describe it as one.",
+  "expected": "Alternatives: keep pushing to the public repository, or start a private root.\nChosen: a private root with one commit, and no further public commit. Reason: the\npublic graph stays readable as history and the private line carries no reference\nto a public issue, pull request or contributor address. This is not a retraction\nand the plan does not describe it as one."
+ },
+ {
+  "input": "## 2026-10-24, The voice filter skips table rows for sentence length",
+  "expected": "## 2026-10-24, The voice filter skips table rows for sentence length"
+ },
+ {
+  "input": "## 2026-10-24, Five lost features and two causes",
+  "expected": "## 2026-10-24, Five lost features and two causes"
+ },
+ {
+  "input": "Alternatives: treat each of the five `must restore` rows as its own restoration,\nor find the cause. Chosen: two tasks, RS1 and RS2. Reason: the skills hub is one\nstub and the Weixin adapter is another. Five restorations would rebuild one\ndecision five times.",
+  "expected": "Alternatives: treat each of the five `must restore` rows as its own restoration,\nor find the cause. Chosen: two tasks, RS1 and RS2. Reason: the skills hub is one\nstub and the Weixin adapter is another. Five restorations would rebuild one\ndecision five times."
+ },
+ {
+  "input": "The check earned its keep twice. I suspected the `SkillSource` row was a false\npositive because `OptionalSkillSource` and `WellKnownSkillSource` are alive. Then\nI read `_StubSource.search` at `tools/skills_hub.py:152` and it returns an empty\nlist. The row was right and my suspicion was wrong.",
+  "expected": "The check earned its keep twice. I suspected the `SkillSource` row was a false\npositive because `OptionalSkillSource` and `WellKnownSkillSource` are alive. Then\nI read `_StubSource.search` at `tools/skills_hub.py:152` and it returns an empty\nlist. The row was right and my suspicion was wrong."
+ },
+ {
+  "input": "## 2026-10-24, The close of G0 is a file count",
+  "expected": "## 2026-10-24, The close of G0 is a file count"
+ },
+ {
+  "input": "Alternatives: accept G0 on a review, or on counts. Chosen: counts. 11 studies, 60\nrules, 60 gap rows, 20 decisions. Reason: a count is a command and a review is an\nopinion.",
+  "expected": "Alternatives: accept G0 on a review, or on counts. Chosen: counts. 11 studies, 60\nrules, 60 gap rows, 20 decisions. Reason: a count is a command and a review is an\nopinion."
+ },
+ {
+  "input": "60 rules. Each rule states a behaviour, the evidence for it, and the crate that\nowns it. A rule without a source is deleted. `holds` means the behaviour exists\ntoday and the cited evidence proves it. `gap` means Part 7 builds it or proves it.",
+  "expected": "60 rules. Each rule states a behaviour, the evidence for it, and the crate that\nowns it. A rule without a source is deleted. `holds` means the behaviour exists\ntoday and the cited evidence proves it. `gap` means Part 7 builds it or proves it."
+ },
+ {
+  "input": "Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`",
+  "expected": "Format: `N. Rule. Source: path or basis row. Home: crate. State: holds or gap.`"
+ },
+ {
+  "input": "## Core loop, `xv-core`",
+  "expected": "## Core loop, `xv-core`"
+ },
+ {
+  "input": "## Context, `xv-ctx`",
+  "expected": "## Context, `xv-ctx`"
+ },
+ {
+  "input": "## Prompt, `xv-prompt`",
+  "expected": "## Prompt, `xv-prompt`"
+ },
+ {
+  "input": "## Tools, `xv-tools`",
+  "expected": "## Tools, `xv-tools`"
+ },
+ {
+  "input": "## Provider, `xv-provider`",
+  "expected": "## Provider, `xv-provider`"
+ },
+ {
+  "input": "## Policy, `xv-policy`",
+  "expected": "## Policy, `xv-policy`"
+ },
+ {
+  "input": "## Skills, plan and bench",
+  "expected": "## Skills, plan and bench"
+ },
+ {
+  "input": "| State | Rules |\n| --- | --- |\n| holds | 25 |\n| gap | 35 |\n| total | 60 |",
+  "expected": "| State | Rules |\n| --- | --- |\n| holds | 25 |\n| gap | 35 |\n| total | 60 |"
+ },
+ {
+  "input": "# Program status, Xavani 0.4",
+  "expected": "# Program status, Xavani 0.4"
+ },
+ {
+  "input": "Plan: `.hermes/plans/2026-10-24_120500-xavani-0.4-plan.md`\nStarted: 2026-10-24",
+  "expected": "Plan: `.hermes/plans/2026-10-24_120500-xavani-0.4-plan.md`\nStarted: 2026-10-24"
+ },
+ {
+  "input": "## Measured start state, 2026-10-24",
+  "expected": "## Measured start state, 2026-10-24"
+ },
+ {
+  "input": "## Measured progress, 2026-10-24",
+  "expected": "## Measured progress, 2026-10-24"
+ },
+ {
+  "input": "## Incident, 2026-10-24",
+  "expected": "## Incident, 2026-10-24"
+ },
+ {
+  "input": "The subagent provider returned HTTP 402 for six tasks in one batch. No work was\nlost: every finished edit was on disk and every partial edit was verified before\nit was kept. The owner restored the balance and the queue resumed. Lesson: a\nsubagent writes to disk as it goes, so an interrupted run leaves reviewable work\nand not a blank page.",
+  "expected": "The subagent provider returned HTTP 402 for six tasks in one batch. No work was\nlost: every finished edit was on disk and every partial edit was verified before\nit was kept. The owner restored the balance and the queue resumed. Lesson: a\nsubagent writes to disk as it goes, so an interrupted run leaves reviewable work\nand not a blank page."
+ },
+ {
+  "input": "| Item | Count | Owner task |\n| --- | --- | --- |\n| Plan prose style findings, long sentences and semicolons | 62 | P5V.T7 |\n| Brand hits in bundled skill and site pages | 118 | P9.T6 |\n| Packages with no licence metadata | 6 | CMP4 |\n| Files in `agent/` with no MIT header | 8 | CMP4 |\n| An Apache-2.0 skill pack that carries its own notice | 1 | A6, owner decision |",
+  "expected": "| Item | Count | Owner task |\n| --- | --- | --- |\n| Plan prose style findings, long sentences and semicolons | 62 | P5V.T7 |\n| Brand hits in bundled skill and site pages | 118 | P9.T6 |\n| Packages with no licence metadata | 6 | CMP4 |\n| Files in `agent/` with no MIT header | 8 | CMP4 |\n| An Apache-2.0 skill pack that carries its own notice | 1 | A6, owner decision |"
+ },
+ {
+  "input": "## Blockers that need the owner",
+  "expected": "## Blockers that need the owner"
+ },
+ {
+  "input": "## Corpus decision, 2026-10-24",
+  "expected": "## Corpus decision, 2026-10-24"
+ },
+ {
+  "input": "The owner directed that the build stand on its own. The external corpus left the\nrepository. Part 0 now studies our own 11 subsystems, the design targets live in\n`research/basis.md` as numbered rows with no product names, and\n`scripts/check_brand.py` fails the build on any outside name in shipped scope.\nThe private research log stays outside the tree as reference only.",
+  "expected": "The owner directed that the build stand on its own. The external corpus left the\nrepository. Part 0 now studies our own 11 subsystems, the design targets live in\n`research/basis.md` as numbered rows with no product names, and\n`scripts/check_brand.py` fails the build on any outside name in shipped scope.\nThe private research log stays outside the tree as reference only."
+ },
+ {
+  "input": "## Decisions taken without the owner, recorded for review",
+  "expected": "## Decisions taken without the owner, recorded for review"
+ },
+ {
+  "input": "G0. The corpus, the pins, the licences and the dossiers.",
+  "expected": "G0. The corpus, the pins, the licences and the dossiers."
+ },
+ {
+  "input": "Measured 2026-10-26 from `~/.xavani`. Every path that holds personal data is\nlisted with what it holds, its class, its retention rule and who can read it.",
+  "expected": "Measured 2026-10-26 from `~/.xavani`. Every path that holds personal data is\nlisted with what it holds, its class, its retention rule and who can read it."
+ },
+ {
+  "input": "Classes follow `docs/legal/data-classification.md`: public, internal, personal,\nsecret.",
+  "expected": "Classes follow `docs/legal/data-classification.md`: public, internal, personal,\nsecret."
+ },
+ {
+  "input": "The root directory is mode 0700, so only the owner can list it.",
+  "expected": "The root directory is mode 0700, so only the owner can list it."
+ },
+ {
+  "input": "## Size at measurement",
+  "expected": "## Size at measurement"
+ },
+ {
+  "input": "Total: about 3.3 GB.",
+  "expected": "Total: about 3.3 GB."
+ },
+ {
+  "input": "## Retention defaults this map sets",
+  "expected": "## Retention defaults this map sets"
+ },
+ {
+  "input": "| Class | Days |\n| --- | --- |\n| transcripts | 30 |\n| logs | 7 |\n| request dumps | 7 |\n| memory | until deleted |\n| secrets | until rotated |",
+  "expected": "| Class | Days |\n| --- | --- |\n| transcripts | 30 |\n| logs | 7 |\n| request dumps | 7 |\n| memory | until deleted |\n| secrets | until rotated |"
+ },
+ {
+  "input": "`xavani_privacy/retention.py` implements these. `xv privacy purge` applies them and\nprints a count per class.",
+  "expected": "`xavani_privacy/retention.py` implements these. `xv privacy purge` applies them and\nprints a count per class."
+ },
+ {
+  "input": "## What the owner can do today",
+  "expected": "## What the owner can do today"
+ },
+ {
+  "input": "| Command | Effect |\n| --- | --- |\n| `xv privacy purge --dry-run` | List what would go, delete nothing |\n| `xv privacy purge` | Delete expired data and print a count per class |\n| `xv privacy export --out FILE` | Write one archive with sessions, memory and settings |\n| `xv privacy delete --yes` | Remove every path in this map and report it |",
+  "expected": "| Command | Effect |\n| --- | --- |\n| `xv privacy purge --dry-run` | List what would go, delete nothing |\n| `xv privacy purge` | Delete expired data and print a count per class |\n| `xv privacy export --out FILE` | Write one archive with sessions, memory and settings |\n| `xv privacy delete --yes` | Remove every path in this map and report it |"
+ },
+ {
+  "input": "A command that refuses without `--yes` is the only safe form for a delete.",
+  "expected": "A command that refuses without `--yes` is the only safe form for a delete."
+ },
+ {
+  "input": "The build is green — and the tests pass. Variant 0.",
+  "expected": "The build is green, and the tests pass. Variant 0."
+ },
+ {
+  "input": "Use red, green, and blue. Variant 1.",
+  "expected": "Use red, green, and blue. Variant 1."
+ },
+ {
+  "input": "Certainly! Here is the answer. Variant 2.",
+  "expected": "Here is the answer. Variant 2."
+ },
+ {
+  "input": "Hope this helps. Variant 3.",
+  "expected": "Hope this helps. Variant 3."
+ },
+ {
+  "input": "The value is 1–5 units. Variant 4.",
+  "expected": "The value is 1 to 5 units. Variant 4."
+ },
+ {
+  "input": "We leverage a seamless paradigm. Variant 5.",
+  "expected": "We leverage a seamless paradigm. Variant 5."
+ },
+ {
+  "input": "It's worth noting that the realm is intricate. Variant 6.",
+  "expected": "It's worth noting that the realm is intricate. Variant 6."
+ },
+ {
+  "input": "The function reads the file; it then writes the result. Variant 7.",
+  "expected": "The function reads the file; it then writes the result. Variant 7."
+ },
+ {
+  "input": "Not only fast but also correct. Variant 8.",
+  "expected": "Not only fast but also correct. Variant 8."
+ },
+ {
+  "input": "The price is $0.80 and the time is 45 minutes. Variant 9.",
+  "expected": "The price is $0.80 and the time is 45 minutes. Variant 9."
+ },
+ {
+  "input": "The path is agent/conversation_loop.py and the line is 765. Variant 10.",
+  "expected": "The path is agent/conversation_loop.py and the line is 765. Variant 10."
+ },
+ {
+  "input": "See https://example.com/a?b=c for more. Variant 11.",
+  "expected": "See https://example.com/a?b=c for more. Variant 11."
+ },
+ {
+  "input": "The result is 43.0 at $0.80 across 3 reps. Variant 12.",
+  "expected": "The result is 43.0 at $0.80 across 3 reps. Variant 12."
+ },
+ {
+  "input": "He said “run it” and then left. Variant 13.",
+  "expected": "He said \"run it\" and then left. Variant 13."
+ },
+ {
+  "input": "The model’s output is stable. Variant 14.",
+  "expected": "The model's output is stable. Variant 14."
+ },
+ {
+  "input": "A short line. A longer line follows it here. Variant 15.",
+  "expected": "A short line. A longer line follows it here. Variant 15."
+ },
+ {
+  "input": "Test coverage is 85 percent. That is the floor we set. Variant 16.",
+  "expected": "Test coverage is 85 percent. That is the floor we set. Variant 16."
+ },
+ {
+  "input": "The lock file pins 155 packages and 7 need review. Variant 17.",
+  "expected": "The lock file pins 155 packages and 7 need review. Variant 17."
+ },
+ {
+  "input": "Nothing changed. The suite still passes after 4 hours. Variant 18.",
+  "expected": "Nothing changed. The suite still passes after 4 hours. Variant 18."
+ },
+ {
+  "input": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 19.",
+  "expected": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 19."
+ },
+ {
+  "input": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 20.",
+  "expected": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 20."
+ },
+ {
+  "input": "`inline code — with a dash` stays whole. Variant 21.",
+  "expected": "`inline code — with a dash` stays whole. Variant 21."
+ },
+ {
+  "input": "```python\nx = 1  # a comment — with a dash\n``` Variant 22.",
+  "expected": "```python\nx = 1  # a comment — with a dash\n``` Variant 22."
+ },
+ {
+  "input": "The dash — here becomes a comma. Variant 23.",
+  "expected": "The dash, here becomes a comma. Variant 23."
+ },
+ {
+  "input": "No punctuation here at all Variant 24.",
+  "expected": "No punctuation here at all Variant 24."
+ },
+ {
+  "input": "The build is green — and the tests pass. Variant 25.",
+  "expected": "The build is green, and the tests pass. Variant 25."
+ },
+ {
+  "input": "Use red, green, and blue. Variant 26.",
+  "expected": "Use red, green, and blue. Variant 26."
+ },
+ {
+  "input": "Certainly! Here is the answer. Variant 27.",
+  "expected": "Here is the answer. Variant 27."
+ },
+ {
+  "input": "Hope this helps. Variant 28.",
+  "expected": "Hope this helps. Variant 28."
+ },
+ {
+  "input": "The value is 1–5 units. Variant 29.",
+  "expected": "The value is 1 to 5 units. Variant 29."
+ },
+ {
+  "input": "We leverage a seamless paradigm. Variant 30.",
+  "expected": "We leverage a seamless paradigm. Variant 30."
+ },
+ {
+  "input": "It's worth noting that the realm is intricate. Variant 31.",
+  "expected": "It's worth noting that the realm is intricate. Variant 31."
+ },
+ {
+  "input": "The function reads the file; it then writes the result. Variant 32.",
+  "expected": "The function reads the file; it then writes the result. Variant 32."
+ },
+ {
+  "input": "Not only fast but also correct. Variant 33.",
+  "expected": "Not only fast but also correct. Variant 33."
+ },
+ {
+  "input": "The price is $0.80 and the time is 45 minutes. Variant 34.",
+  "expected": "The price is $0.80 and the time is 45 minutes. Variant 34."
+ },
+ {
+  "input": "The path is agent/conversation_loop.py and the line is 765. Variant 35.",
+  "expected": "The path is agent/conversation_loop.py and the line is 765. Variant 35."
+ },
+ {
+  "input": "See https://example.com/a?b=c for more. Variant 36.",
+  "expected": "See https://example.com/a?b=c for more. Variant 36."
+ },
+ {
+  "input": "The result is 43.0 at $0.80 across 3 reps. Variant 37.",
+  "expected": "The result is 43.0 at $0.80 across 3 reps. Variant 37."
+ },
+ {
+  "input": "He said “run it” and then left. Variant 38.",
+  "expected": "He said \"run it\" and then left. Variant 38."
+ },
+ {
+  "input": "The model’s output is stable. Variant 39.",
+  "expected": "The model's output is stable. Variant 39."
+ },
+ {
+  "input": "A short line. A longer line follows it here. Variant 40.",
+  "expected": "A short line. A longer line follows it here. Variant 40."
+ },
+ {
+  "input": "Test coverage is 85 percent. That is the floor we set. Variant 41.",
+  "expected": "Test coverage is 85 percent. That is the floor we set. Variant 41."
+ },
+ {
+  "input": "The lock file pins 155 packages and 7 need review. Variant 42.",
+  "expected": "The lock file pins 155 packages and 7 need review. Variant 42."
+ },
+ {
+  "input": "Nothing changed. The suite still passes after 4 hours. Variant 43.",
+  "expected": "Nothing changed. The suite still passes after 4 hours. Variant 43."
+ },
+ {
+  "input": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 44.",
+  "expected": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 44."
+ },
+ {
+  "input": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 45.",
+  "expected": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 45."
+ },
+ {
+  "input": "`inline code — with a dash` stays whole. Variant 46.",
+  "expected": "`inline code — with a dash` stays whole. Variant 46."
+ },
+ {
+  "input": "```python\nx = 1  # a comment — with a dash\n``` Variant 47.",
+  "expected": "```python\nx = 1  # a comment — with a dash\n``` Variant 47."
+ },
+ {
+  "input": "The dash — here becomes a comma. Variant 48.",
+  "expected": "The dash, here becomes a comma. Variant 48."
+ },
+ {
+  "input": "No punctuation here at all Variant 49.",
+  "expected": "No punctuation here at all Variant 49."
+ },
+ {
+  "input": "The build is green — and the tests pass. Variant 50.",
+  "expected": "The build is green, and the tests pass. Variant 50."
+ },
+ {
+  "input": "Use red, green, and blue. Variant 51.",
+  "expected": "Use red, green, and blue. Variant 51."
+ },
+ {
+  "input": "Certainly! Here is the answer. Variant 52.",
+  "expected": "Here is the answer. Variant 52."
+ },
+ {
+  "input": "Hope this helps. Variant 53.",
+  "expected": "Hope this helps. Variant 53."
+ },
+ {
+  "input": "The value is 1–5 units. Variant 54.",
+  "expected": "The value is 1 to 5 units. Variant 54."
+ },
+ {
+  "input": "We leverage a seamless paradigm. Variant 55.",
+  "expected": "We leverage a seamless paradigm. Variant 55."
+ },
+ {
+  "input": "It's worth noting that the realm is intricate. Variant 56.",
+  "expected": "It's worth noting that the realm is intricate. Variant 56."
+ },
+ {
+  "input": "The function reads the file; it then writes the result. Variant 57.",
+  "expected": "The function reads the file; it then writes the result. Variant 57."
+ },
+ {
+  "input": "Not only fast but also correct. Variant 58.",
+  "expected": "Not only fast but also correct. Variant 58."
+ },
+ {
+  "input": "The price is $0.80 and the time is 45 minutes. Variant 59.",
+  "expected": "The price is $0.80 and the time is 45 minutes. Variant 59."
+ },
+ {
+  "input": "The path is agent/conversation_loop.py and the line is 765. Variant 60.",
+  "expected": "The path is agent/conversation_loop.py and the line is 765. Variant 60."
+ },
+ {
+  "input": "See https://example.com/a?b=c for more. Variant 61.",
+  "expected": "See https://example.com/a?b=c for more. Variant 61."
+ },
+ {
+  "input": "The result is 43.0 at $0.80 across 3 reps. Variant 62.",
+  "expected": "The result is 43.0 at $0.80 across 3 reps. Variant 62."
+ },
+ {
+  "input": "He said “run it” and then left. Variant 63.",
+  "expected": "He said \"run it\" and then left. Variant 63."
+ },
+ {
+  "input": "The model’s output is stable. Variant 64.",
+  "expected": "The model's output is stable. Variant 64."
+ },
+ {
+  "input": "A short line. A longer line follows it here. Variant 65.",
+  "expected": "A short line. A longer line follows it here. Variant 65."
+ },
+ {
+  "input": "Test coverage is 85 percent. That is the floor we set. Variant 66.",
+  "expected": "Test coverage is 85 percent. That is the floor we set. Variant 66."
+ },
+ {
+  "input": "The lock file pins 155 packages and 7 need review. Variant 67.",
+  "expected": "The lock file pins 155 packages and 7 need review. Variant 67."
+ },
+ {
+  "input": "Nothing changed. The suite still passes after 4 hours. Variant 68.",
+  "expected": "Nothing changed. The suite still passes after 4 hours. Variant 68."
+ },
+ {
+  "input": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 69.",
+  "expected": "This sentence deliberately runs on for a while so that the length rule fires on it without any doubt at all. Variant 69."
+ },
+ {
+  "input": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 70.",
+  "expected": "| a | b | this table row is long enough that a sentence rule would fire on it if the rule were wrong | Variant 70."
+ },
+ {
+  "input": "`inline code — with a dash` stays whole. Variant 71.",
+  "expected": "`inline code — with a dash` stays whole. Variant 71."
+ },
+ {
+  "input": "```python\nx = 1  # a comment — with a dash\n``` Variant 72.",
+  "expected": "```python\nx = 1  # a comment — with a dash\n``` Variant 72."
+ },
+ {
+  "input": "The dash — here becomes a comma. Variant 73.",
+  "expected": "The dash, here becomes a comma. Variant 73."
+ },
+ {
+  "input": "No punctuation here at all Variant 74.",
+  "expected": "No punctuation here at all Variant 74."
+ },
+ {
+  "input": "The build is green — and the tests pass. Variant 75.",
+  "expected": "The build is green, and the tests pass. Variant 75."
+ },
+ {
+  "input": "Use red, green, and blue. Variant 76.",
+  "expected": "Use red, green, and blue. Variant 76."
+ },
+ {
+  "input": "Certainly! Here is the answer. Variant 77.",
+  "expected": "Here is the answer. Variant 77."
+ },
+ {
+  "input": "Hope this helps. Variant 78.",
+  "expected": "Hope this helps. Variant 78."
+ },
+ {
+  "input": "The value is 1–5 units. Variant 79.",
+  "expected": "The value is 1 to 5 units. Variant 79."
+ }
+]

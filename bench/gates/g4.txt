@@ -1,0 +1,21 @@
+# G4 gate, 2026-10-26T08:25:32Z
+
+## skills suite
+.............                                                            [100%]
+229 passed in 10.23s
+exit=0
+
+## rust voice port
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.68s
+
+## byte for byte parity
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test the_port_matches_the_reference_over_200_cases ... ok
+
+## clippy and fmt
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.20s
+format clean
+
+## skill passes its own filter
+exit=0
