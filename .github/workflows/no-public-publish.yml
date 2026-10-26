@@ -1,0 +1,18 @@
+name: no-public-publish
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    name: no publish outside the private repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refuse a publish that targets a public remote
+        run: python3 scripts/check_publish_targets.py
