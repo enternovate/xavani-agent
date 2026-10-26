@@ -1,0 +1,6 @@
+name: xv-audit
+description: Read-only audit queries for the Xavani repository.
+transport: stdio
+command: xv
+args: ["audit", "mcp"]
+pinned: true

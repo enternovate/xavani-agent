@@ -1,0 +1,6 @@
+name: xv-repo
+description: Bounded repository map and content search for the Xavani agent.
+transport: stdio
+command: xv
+args: ["repo", "mcp"]
+pinned: true
