@@ -15,6 +15,13 @@ from pathlib import Path
 PLAN = Path(".hermes/plans/2026-10-24_120500-xavani-0.4-plan.md")
 PLAIN = {"ls", "wc", "grep", "rg", "awk", "jq", "cat", "head", "find", "sqlite3", "du", "sort"}
 READ_GIT = {"log", "rev-parse", "status", "tag", "show", "diff", "branch", "remote"}
+# A read-only binary is not enough. These subcommands write local state.
+WRITE_GIT_SUB = {
+    "remote": {"add", "remove", "rm", "set-url", "rename", "prune"},
+    "branch": {"-d", "-D", "--delete", "-m", "-M", "--move"},
+    "tag": {"-d", "--delete", "-a", "-f", "--force"},
+    "stash": {"push", "pop", "drop", "clear", "apply"},
+}
 READ_GH = {("api", None), ("run", "list"), ("run", "view"), ("pr", "view"),
            ("pr", "list"), ("release", "list"), ("release", "view"), ("repo", "view")}
 WRITE_FLAGS = ("-X ", "--method", "--json is fine", "PUT", "POST", "DELETE")
@@ -50,6 +57,9 @@ def classify(cmd: str) -> tuple[str, str]:
     if head == "git":
         if len(parts) < 2 or parts[1] not in READ_GIT:
             return "skip", "git subcommand not read-only"
+        writes = WRITE_GIT_SUB.get(parts[1], set())
+        if len(parts) > 2 and parts[2] in writes:
+            return "unsafe", f"git {parts[1]} {parts[2]} writes local state"
         return "run", ""
     if head == "gh":
         sub = tuple(parts[1:3]) if len(parts) > 2 else (parts[1] if len(parts) > 1 else "", None)
