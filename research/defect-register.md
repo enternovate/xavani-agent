@@ -24,6 +24,9 @@ documentation gap.
 | D13 | The dollar cap is advisory. Over budget logs a warning and never stops the turn or trims the context. | `agent/conversation_loop.py:1813` calls `is_over_budget` and the branch only logs | high | P7.T4 |
 | D14 | A response with no usage block skips cost accounting, so the call vanishes from the ledger. | `agent/conversation_loop.py:1745` guards the whole accounting block on `response.usage` | high | P7.T4 |
 | D15 | 22 early returns inside the loop carry no turn exit reason, so those turns report nothing about their ending. | `agent/conversation_loop.py`, reported by the failure study | medium | P7.T1 |
+| D16 | No CI check blocks a merge. The `protect-main` ruleset carries only deletion, non-fast-forward and linear history. Classic protection returns 404. A green check is advisory. | `gh api repos/enternovate/xavani-agent/rulesets/16698232` lists 3 rules and no `required_status_checks` | high | H2, SEC6 |
+| D17 | Six checker scripts had no workflow caller: brand, dossiers, plan commands, product boundary, study paths and the citation verifier. The toolchain gate had none either. | `research/dossiers/governance.md`, and `rg -l check_dossiers .github/workflows` returned nothing | high | H2.1 |
+| D18 | The `--max-turns` help says 90 while the config default is 300, and `_CLI_SUBCOMMANDS` lists 26 names against 58 live parsers with 6 phantom entries. | `research/dossiers/cli.md`, verified with `xavani policies` | medium | P9.T2 |
 
 ## Rejected rows
 

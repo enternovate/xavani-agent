@@ -1,0 +1,49 @@
+# G0 gate, 2026-10-26T07:46:41Z
+
+## toolchain
+ok   git
+ok   gh
+ok   rg
+ok   jq
+ok   cargo
+ok   rustc
+ok   sqlite3
+ok   node
+ok   npm
+ok   uv
+ok   hyperfine
+ok   .venv/bin/python 3.13.13
+fail=0
+exit=0
+
+## counts
+studies:       11
+rules: 60
+gap rows:       60
+decisions: 26
+basis rows: 14
+holds: 25
+gap: 35
+
+## study checks
+ok   research/dossiers/cli.md
+ok   research/dossiers/context.md
+ok   research/dossiers/cost.md
+ok   research/dossiers/failure.md
+ok   research/dossiers/governance.md
+ok   research/dossiers/loop.md
+ok   research/dossiers/planning.md
+ok   research/dossiers/prompt.md
+ok   research/dossiers/state.md
+ok   research/dossiers/tools.md
+ok   research/dossiers/tui.md
+
+11 dossiers, 0 failing
+
+## plan commands
+parsed=146 ran=13 skipped=133 pending=2 failed=0
+exit=0
+
+## brand
+
+118 hits across 1254 files

@@ -10,11 +10,11 @@ The parent process starts the engine before it loads the interface. The start ca
 
 The provider wraps the layout at `ui-tui/src/app.tsx:14`. The layout owns the pane model.
 
-The transcript is a sticky scroll box at `ui-tui/src/components/appLayout.tsx:91`. A top spacer holds the measured height of unmounted rows at `ui-tui/src/components/appLayout.tsx:104`. The streaming assistant draws below the history at `ui-tui/src/components/appLayout.tsx:141`.
+The transcript is a sticky scroll box at `ui-tui/src/components/appLayout.tsx:91`. A top spacer holds the measured height of unmounted rows at `ui-tui/src/components/appLayout.tsx:104`. A scrollbar gutter sits beside it at `ui-tui/src/components/appLayout.tsx:152`. The streaming assistant draws below the history at `ui-tui/src/components/appLayout.tsx:141`.
 
 Two panes share the content slot. The agents overlay takes the slot at `ui-tui/src/components/appLayout.tsx:396`. The transcript pane carries its own label at `ui-tui/src/components/appLayout.tsx:401`.
 
-The prompt zone sits under the transcript at `ui-tui/src/components/appLayout.tsx:409`. The composer sits under the prompt zone at `ui-tui/src/components/appLayout.tsx:419`. Floating menus paint above the input at `ui-tui/src/components/appOverlays.tsx:121`.
+The prompt zone sits under the transcript at `ui-tui/src/components/appLayout.tsx:409`. The composer sits under the prompt zone at `ui-tui/src/components/appLayout.tsx:419`. The status rule can sit at the top or the bottom of the composer at `ui-tui/src/components/appLayout.tsx:348`. Floating menus paint above the input at `ui-tui/src/components/appOverlays.tsx:121`.
 
 The engine drives each turn. The composer sends text to the engine at `ui-tui/src/app/useSubmission.ts:110`. Events return on the same transport. The interface repaints when an event lands.
 
@@ -22,7 +22,7 @@ The transport is a child process by default. The client spawns the engine module
 
 Attach mode replaces the child with a socket. The client sends the same object as a text frame at `ui-tui/src/gatewayClient.ts:620`. The engine answers with a result at `tui_gateway/server.py:439`. Events use a separate shape at `tui_gateway/server.py:398`. One dispatcher routes every request at `tui_gateway/server.py:485`.
 
-Four caps bound the transport. Two thousand events wait in a ring until the first subscriber attaches at `ui-tui/src/gatewayClient.ts:12`. Two hundred log lines stay in memory at `ui-tui/src/gatewayClient.ts:10`. Each log line truncates at 4096 characters at `ui-tui/src/gatewayClient.ts:11`. Each pending call carries one timer.
+Three caps bound the transport. `MAX_BUFFERED_EVENTS` holds 2000 queued events at `ui-tui/src/gatewayClient.ts:12`. `MAX_GATEWAY_LOG_LINES` holds 200 log lines at `ui-tui/src/gatewayClient.ts:10`. `MAX_LOG_LINE_BYTES` truncates each line at 4096 characters at `ui-tui/src/gatewayClient.ts:11`.
 
 Keyboard input takes one path. A single global handler owns the default key map at `ui-tui/src/app/useInputHandlers.ts:255`. It is not the only handler. The composer mounts one at `ui-tui/src/components/textInput.tsx:826`. Each prompt mounts one at `ui-tui/src/components/prompts.tsx:66`. A derived flag gates the global handler at `ui-tui/src/app/useInputHandlers.ts:258`. The flag is true when any overlay is open at `ui-tui/src/app/overlayStore.ts:21`.
 
@@ -78,7 +78,7 @@ The split is clear. The interface owns the draft, the queue at `ui-tui/src/hooks
 
 ## 7. Telemetry and cost
 
-Two things can leave the process.
+Event frames can leave the process.
 
 Event frames mirror to an optional sidecar at `ui-tui/src/gatewayClient.ts:281`. The mirror forwards the raw frame at `ui-tui/src/gatewayClient.ts:289`. It runs only when the sidecar URL is set.
 
@@ -88,9 +88,9 @@ No spending cap exists in the interface. The engine reports the number and the i
 
 ## 8. Failure handling
 
-Startup has a hard timer. It fires at `ui-tui/src/gatewayClient.ts:236` after the startup limit at `ui-tui/src/gatewayClient.ts:14`. On expiry the client publishes a startup timeout event. The handler prints a short stderr tail at `ui-tui/src/app/createGatewayEventHandler.ts:448`. The reader sees the failing command and the working directory.
+Startup has a hard timer. It fires at `ui-tui/src/gatewayClient.ts:236` with a default limit of 15 seconds at `ui-tui/src/gatewayClient.ts:14`. The limit never drops below 5 seconds. On expiry the client publishes a startup timeout event. The handler prints a short stderr tail at `ui-tui/src/app/createGatewayEventHandler.ts:448`. The reader sees the failing command and the working directory.
 
-A request has a longer timer. Each pending call arms at `ui-tui/src/gatewayClient.ts:608` with the request limit at `ui-tui/src/gatewayClient.ts:15`. The floor is thirty seconds. On expiry the client rejects the call with the method name.
+A request has a longer timer. The default limit is 120 seconds at `ui-tui/src/gatewayClient.ts:15`. The floor is 30 seconds. Each pending call arms its timer at `ui-tui/src/gatewayClient.ts:608`. On expiry the client rejects the call with the method name.
 
 A bad frame becomes a protocol error at `ui-tui/src/gatewayClient.ts:313`. The line reader does the same on stdout at `ui-tui/src/gatewayClient.ts:335`. A restart rejects every pending call at `ui-tui/src/gatewayClient.ts:207`. A late close from an old socket is ignored by identity at `ui-tui/src/gatewayClient.ts:456`.
 
@@ -111,6 +111,8 @@ Cold start has no stated figure in this tree. The only stated bound is the 15 se
 The repository licence is MIT at `LICENSE:1`.
 
 The renderer is a local package. The manifest points at a folder path at `ui-tui/package.json:20`. It is not a download. Each third party dependency keeps its own licence at `THIRD_PARTY_NOTICES.md:75`.
+
+Neither interface manifest declares a licence field. The repository licence governs the interface source and the renderer package.
 
 The transplant split follows the evidence. Keep the renderer, the virtual window and the frame caps. Rewrite the input layer and the queue. The reasons appear below.
 
