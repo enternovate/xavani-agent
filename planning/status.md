@@ -45,16 +45,31 @@ Started: 2026-10-24
 | 0.1 basis register | B1 to B14 present | `grep -c '^| B' research/basis.md` |
 | 0.2 study paths | `rows=11 missing=0` | `python3 scripts/check_study_paths.py` |
 | 0.3 licence register | 155 packages, 7 review, LGPLv3 present | `python3 scripts/dependency_licences.py` |
-| 0.5 studies | 1 of 11 done, 0 failing | `python3 scripts/check_dossiers.py research/dossiers` |
+| 0.5 studies | 3 of 11 clean, 4th and 5th running | `python3 scripts/check_dossiers.py research/dossiers` |
 | 0.8 decisions | 26 entries | `grep -c '^## ' research/decisions.md` |
+| 0.9 desktop study | 10 decisions, every path exists | `grep -c '^| [0-9]' research/desktop-study.md` |
 | 0.11 own timeline | 5 dated rows | `python3 scripts/mine_own_history.py` |
 | 0.12 plan commands | `ran=14 pending=5 failed=0` | `python3 scripts/check_plan_commands.py` |
+| 0.13 restoration queue | 2 tasks from 5 rows | `grep -c 'must restore' research/history/coverage.md` |
 | H1.1 commits | 1316 rows, 0 malformed | `wc -l research/history/all-commits.tsv` |
 | H1.2 removals | 58 commits | `wc -l research/history/removals.tsv` |
 | H1.3 removed symbols | 527 rows | `wc -l research/history/removed-symbols.tsv` |
-| H1.4 classification | 513 unique, 80 present, 433 absent | `python3 scripts/classify_removed.py` |
+| H1.4 classification | 513 rows: 146 kept, 362 dropped, 5 restore | `awk -F'\t' 'NF<4' research/history/coverage.md \| wc -l` |
+| A1 exposure | public, 1 fork, 27 open PRs | `gh api repos/enternovate/xavani-agent` |
+| A3 provenance | 40 source dirs, 3 generated | `research/provenance.md` |
+| B1 file inventory | 141 paths, every one with a verdict | `python3 scripts/local_files_inventory.py` |
+| Defect register | 9 verified, 2 rejected | `grep -c '^| D[0-9]' research/defect-register.md` |
 | Voice suite | **215 passed** | `pytest tests/skills -q` |
+| Scripts suite | **106 passed** | `pytest tests/scripts -q` |
 | Brand gate | 118 hits, 0 in 0.4 files | `python3 scripts/check_brand.py --scope shipped` |
+
+## Incident, 2026-10-24
+
+The subagent provider returned HTTP 402 for six tasks in one batch. No work was
+lost: every finished edit was on disk and every partial edit was verified before
+it was kept. The owner restored the balance and the queue resumed. Lesson: a
+subagent writes to disk as it goes, so an interrupted run leaves reviewable work
+and not a blank page.
 
 ## Known debt
 
@@ -62,8 +77,9 @@ Started: 2026-10-24
 | --- | --- | --- |
 | Plan prose style findings, long sentences and semicolons | 62 | P5V.T7 |
 | Brand hits in bundled skill and site pages | 118 | P9.T6 |
-| Absent removed symbols without a final decision | 433 | H1.5 |
 | Packages with no licence metadata | 6 | CMP4 |
+| Files in `agent/` with no MIT header | 8 | CMP4 |
+| An Apache-2.0 skill pack that carries its own notice | 1 | A6, owner decision |
 
 ## Blockers that need the owner
 
