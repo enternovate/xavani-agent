@@ -11,8 +11,8 @@ Started: 2026-10-24
 | G1 | Part 1 | **CLOSED** 2026-10-26 | `bench/gates/g1.txt`: 90 privacy tests against a target of 27 |
 | G2 | Parts 2, 3, 5 | **CLOSED** 2026-10-26 | `bench/gates/g2.txt`: 229 skill tests, 3 pinned MCP entries, index 1959 of 2000 tokens |
 | G3 | Part 4 | **CLOSED** 2026-10-26 | `bench/gates/g3.txt`: 10 graph tests, clippy and format clean, 245 tasks imported |
-| G4 | Part 6 | open, in progress | |
-| G4B | Part 6.5 | open | |
+| G4 | Part 6 | **CLOSED** 2026-10-26 | `bench/gates/g4.txt`: 229 skill tests, Rust parity over 200 cases |
+| G4B | Part 6.5 | blocked, needs bench budget | |
 | G5 | Part 7 | open | |
 | G6 | Part 8 | open | |
 | G7 | Part 9 | open | |
