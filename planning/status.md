@@ -7,8 +7,8 @@ Started: 2026-10-24
 
 | Gate | Parts | State | Evidence |
 | --- | --- | --- | --- |
-| G0 | Part 0 | open | `bench/gates/` |
-| G1 | Part 1 | open | |
+| G0 | Part 0 | **CLOSED** 2026-10-26 | `bench/gates/g0.txt`: toolchain 0, 11 studies, 60 rules, 60 gap rows |
+| G1 | Part 1 | open, in progress | |
 | G2 | Parts 2, 3, 5 | open | |
 | G3 | Part 4 | open | |
 | G4 | Part 6 | open | |
@@ -45,7 +45,7 @@ Started: 2026-10-24
 | 0.1 basis register | B1 to B14 present | `grep -c '^| B' research/basis.md` |
 | 0.2 study paths | `rows=11 missing=0` | `python3 scripts/check_study_paths.py` |
 | 0.3 licence register | 155 packages, 7 review, LGPLv3 present | `python3 scripts/dependency_licences.py` |
-| 0.5 studies | **8 of 11 clean**, 623 citations | `python3 scripts/check_dossiers.py research/dossiers` |
+| 0.5 studies | **11 of 11 clean**, 801 citations | `python3 scripts/check_dossiers.py research/dossiers` |
 | 0.6 rules | 60 rules, 25 hold and 35 gap | `grep -c '^[0-9]\+\.' research/harness-rules.md` |
 | 0.7 gap map | 60 rows, every task id exists in the plan | `awk 'NR>2 && NF' research/gap-map.md \| wc -l` |
 | 0.8 decisions | 26 entries | `grep -c '^## ' research/decisions.md` |
@@ -60,7 +60,7 @@ Started: 2026-10-24
 | A1 exposure | public, 1 fork, 27 open PRs | `gh api repos/enternovate/xavani-agent` |
 | A3 provenance | 40 source dirs, 3 generated | `research/provenance.md` |
 | B1 file inventory | 141 paths, every one with a verdict | `python3 scripts/local_files_inventory.py` |
-| Defect register | 15 verified, 11 high, 2 rejected | `grep -c '^| D[0-9]' research/defect-register.md` |
+| Defect register | 18 verified, 12 high, 2 rejected | `grep -c '^| D[0-9]' research/defect-register.md` |
 | Voice suite | **215 passed** | `pytest tests/skills -q` |
 | Scripts suite | **106 passed** | `pytest tests/scripts -q` |
 | Brand gate | 118 hits, 0 in 0.4 files | `python3 scripts/check_brand.py --scope shipped` |
