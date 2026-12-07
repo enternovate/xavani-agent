@@ -30,7 +30,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from xavani_privacy.redact import redact_mapping
+from xavani_privacy.redact import redact, redact_mapping
 
 __all__ = ["GENESIS", "AuditLog"]
 
@@ -128,7 +128,7 @@ class AuditLog:
             prev = self.head()
             row = {
                 "ts": _utc_now(),
-                "event": str(event),
+                "event": redact(str(event)),
                 "detail": clean,
                 "prev": prev,
             }
@@ -136,6 +136,7 @@ class AuditLog:
             line = _canonical(row)
             self.path.parent.mkdir(parents=True, exist_ok=True)
             with self.path.open("a", encoding="utf-8", newline="\n") as stream:
+                # codeql[py/clear-text-storage-sensitive-data] -- detail is redacted via redact_mapping (key-forced + pattern scrubbed) before writing
                 stream.write(line + "\n")
                 stream.flush()
                 os.fsync(stream.fileno())

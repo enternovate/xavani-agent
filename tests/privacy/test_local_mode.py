@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from xavani_privacy.local_mode import (LocalModeViolation, enforce_local, is_local_host)
+from xavani_privacy.local_mode import LocalModeViolation, enforce_local, is_local_host
 
 
 def test_a_local_provider_passes_and_records_the_mode():
@@ -41,3 +41,36 @@ def test_local_hosts_are_recognised():
         assert is_local_host(host), host
     for host in ("example.com", "api.provider.test", ""):
         assert not is_local_host(host), host
+
+
+@pytest.mark.parametrize(
+    "host",
+    (
+        "localhost.",
+        "localhost:8080",
+        "[::1]",
+        "[::1]:8080",
+        "127.0.0.2",
+        "user@localhost:11434",
+        "0.0.0.0",
+        "http://localhost:11434",
+        "http://127.0.0.1:11434/v1",
+    ),
+)
+def test_local_host_parses_port_brackets_and_userinfo(host):
+    assert is_local_host(host), host
+
+
+@pytest.mark.parametrize(
+    "host",
+    (
+        "localhost.evil.com",
+        "127.0.0.1.nip.io",
+        "2130706433",
+        "0.0.0.0.evil.com",
+        "evil-localhost.com",
+        "http://localhost.evil.com",
+    ),
+)
+def test_lookalike_hosts_are_not_local(host):
+    assert not is_local_host(host), host

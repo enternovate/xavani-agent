@@ -174,6 +174,47 @@ class TestRedactMapping:
         assert result["db_host"] == "localhost"
         assert result["nested"]["note"] == "ok"
 
+    def test_authorization_cookie_session_and_hyphen_keys_are_forced(self):
+        data = {
+            "Authorization": "rawtokenvalue123456",
+            "cookie": "session=abc123secretvalue",
+            "session_id": "sess-xyz-secret-value",
+            "x-api-key": "rawkeyvalue123456",
+            "credentials": "userpassvalue123456",
+            "session_cookie": "cookievalue123456",
+        }
+
+        result = redact_mapping(data)
+
+        for key in data:
+            assert result[key] == REDACTED, key
+        for raw in data.values():
+            assert raw not in str(result)
+
+    def test_bytes_and_set_values_are_scrubbed(self):
+        raw = "sk-" + "a1b2c3d4e5f6g7h8"
+        result = redact_mapping({"blob": raw.encode(), "tags": {raw}})
+
+        assert raw not in str(result)
+        assert isinstance(result["blob"], bytes)
+
+    def test_benign_lookalike_keys_survive(self):
+        data = {
+            "token_count": 3,
+            "session_name": "morning-run",
+            "key_id": "key-123",
+            "author": "alice",
+            "host": "localhost",
+        }
+
+        result = redact_mapping(data)
+
+        assert result["token_count"] == 3
+        assert result["session_name"] == "morning-run"
+        assert result["key_id"] == "key-123"
+        assert result["author"] == "alice"
+        assert result["host"] == "localhost"
+
     def test_input_mapping_is_not_changed(self):
         data = {"api_key": "plainvalue123", "host": "localhost"}
 

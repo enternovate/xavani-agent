@@ -49,12 +49,34 @@ IP_PLACEHOLDER = "[REDACTED IP]"
 REDACTION_FAILED = "[REDACTION FAILED]"
 
 # A mapping value is replaced when its key ends in one of these suffixes.
-SECRET_KEY_SUFFIXES = ("_key", "_token", "_secret", "_password")
+SECRET_KEY_SUFFIXES = (
+    "_key",
+    "_token",
+    "_secret",
+    "_password",
+    "_passwd",
+    "_session",
+    "_cookie",
+    "_auth",
+)
 
 # Bare names that carry one secret.  These have no suffix to match.
-SECRET_KEY_NAMES = frozenset(
-    {"key", "apikey", "token", "secret", "password", "passwd"}
-)
+SECRET_KEY_NAMES = frozenset({
+    "key",
+    "apikey",
+    "token",
+    "secret",
+    "password",
+    "passwd",
+    "authorization",
+    "cookie",
+    "cookies",
+    "session",
+    "session_id",
+    "sessionid",
+    "credentials",
+    "credential",
+})
 
 # Private IPv4 octet.  The bound stops matches inside longer addresses.
 _OCTET = r"(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)"
@@ -184,11 +206,21 @@ def redact(text: str) -> str:
 
 
 def _is_secret_key(key: Any) -> bool:
-    """Return True when a mapping key names a secret."""
+    """Return True when a mapping key names a secret.
+
+    Hyphens count as underscores, so header-style names such as
+    ``x-api-key`` match the ``_key`` suffix just like ``api_key``.
+    """
     if not isinstance(key, str):
         return False
     lowered = key.strip().lower()
-    return lowered.endswith(SECRET_KEY_SUFFIXES) or lowered in SECRET_KEY_NAMES
+    normalized = lowered.replace("-", "_")
+    return (
+        lowered.endswith(SECRET_KEY_SUFFIXES)
+        or normalized.endswith(SECRET_KEY_SUFFIXES)
+        or lowered in SECRET_KEY_NAMES
+        or normalized in SECRET_KEY_NAMES
+    )
 
 
 def _redact_node(node: Any, *, forced: bool) -> Any:
@@ -202,8 +234,19 @@ def _redact_node(node: Any, *, forced: bool) -> Any:
         return [_redact_node(value, forced=forced) for value in node]
     if isinstance(node, tuple):
         return tuple(_redact_node(value, forced=forced) for value in node)
+    if isinstance(node, (set, frozenset)):
+        return type(node)(_redact_node(value, forced=forced) for value in node)
     if forced:
         return REDACTED
+    if isinstance(node, (bytes, bytearray)):
+        # Bytes must not pass through raw: pattern scrubbing is text, so
+        # decode, redact, and re-encode. Undecodable bytes are replaced.
+        try:
+            text = bytes(node).decode("utf-8")
+        except UnicodeDecodeError:
+            return REDACTED
+        redacted = redact(text).encode("utf-8")
+        return bytearray(redacted) if isinstance(node, bytearray) else redacted
     if isinstance(node, str):
         return redact(node)
     return node
@@ -212,10 +255,13 @@ def _redact_node(node: Any, *, forced: bool) -> Any:
 def redact_mapping(data: dict) -> dict:
     """Return a redacted copy of a nested mapping.
 
-    A value is replaced when its key ends in ``_key``, ``_token``,
-    ``_secret`` or ``_password``.  Bare names such as ``password`` and
-    ``apikey`` also count.  The key stays in place.  Nested dicts,
-    lists, and tuples are walked.  Other string values still pass
+    A value is replaced when its key ends in a secret suffix
+    (``_key``, ``_token``, ``_secret``, ``_password``, ``_passwd``,
+    ``_session``, ``_cookie``, ``_auth``; hyphens count as underscores)
+    or is a bare secret name such as ``password``, ``apikey``,
+    ``authorization``, ``cookie``, ``session`` or ``credentials``.
+    The key stays in place.  Nested dicts, lists, tuples, sets, and
+    bytes values are walked.  Other string values still pass
     through :func:`redact`.
 
     Args:
