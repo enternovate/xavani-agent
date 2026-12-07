@@ -1,4 +1,5 @@
 """OpenAI-compatible inference calls with ordered model fallbacks."""
+
 from __future__ import annotations
 
 import json
@@ -58,31 +59,48 @@ def _not_retryable(exc: Exception) -> bool:
 async def _stream_one(messages, settings: Settings, model: str) -> AsyncIterator[str]:
     async with _client() as client:
         async with client.stream(
-            "POST", f"{settings.inference_base_url}/chat/completions",
+            "POST",
+            f"{settings.inference_base_url}/chat/completions",
             json=_payload(messages, settings, model, True),
             headers=_headers(settings),
         ) as response:
             if response.status_code >= 400:
                 await response.aread()
                 raise InferenceError(f"UPSTREAM_{response.status_code}")
+            completed = False
             async for line in response.aiter_lines():
                 if not line.startswith("data:"):
                     continue
                 data = line[5:].strip()
                 if data == "[DONE]":
+                    completed = True
                     return
                 try:
                     chunk = json.loads(data)
                 except json.JSONDecodeError:
                     continue
                 choices = chunk.get("choices") or [{}]
+                if choices[0].get("finish_reason"):
+                    completed = True
                 delta = (choices[0].get("delta") or {}).get("content")
                 if delta:
                     yield delta
+            if not completed:
+                # EOF without [DONE] or a finish_reason chunk means the
+                # connection dropped mid-answer.  Fail loudly so callers
+                # can retry another model instead of presenting partial
+                # output as a finished completion.
+                raise InferenceError("STREAM_TRUNCATED")
 
 
 async def stream(messages, settings: Settings) -> AsyncIterator[str]:
-    """Yield text deltas. Try each model twice before giving up."""
+    """Yield text deltas. Try each model twice before giving up.
+
+    A clean return means the upstream stream completed: ``_stream_one``
+    only returns normally after a ``[DONE]`` sentinel or an explicit
+    ``finish_reason`` chunk.  A truncated stream raises instead, so
+    callers may treat iterator exhaustion as completion evidence.
+    """
     last_error: Exception | None = None
     for model in _models(settings):
         for attempt in range(ATTEMPTS_PER_MODEL):
@@ -98,7 +116,9 @@ async def stream(messages, settings: Settings) -> AsyncIterator[str]:
                     raise
                 logger.warning(
                     "inference_failed model=%s attempt=%d error=%s",
-                    model, attempt + 1, type(exc).__name__,
+                    model,
+                    attempt + 1,
+                    type(exc).__name__,
                 )
                 if _not_retryable(exc):
                     raise
@@ -128,7 +148,9 @@ async def complete(messages, settings: Settings) -> str:
                 last_error = exc
                 logger.warning(
                     "inference_failed model=%s attempt=%d error=%s",
-                    model, attempt + 1, type(exc).__name__,
+                    model,
+                    attempt + 1,
+                    type(exc).__name__,
                 )
                 if _not_retryable(exc):
                     raise

@@ -203,6 +203,36 @@ async def test_upstream_failure_is_a_clean_502(monkeypatch):
 
 
 @pytest.mark.asyncio
+async def test_stream_truncated_midway_emits_error_not_stop(monkeypatch):
+    """A stream that dies after emitting tokens must finish with an error
+    frame — never a clean stop the client cannot distinguish from success."""
+
+    async def fake_stream(messages, settings):
+        yield "Hel"
+        raise inference.InferenceError("STREAM_TRUNCATED")
+
+    monkeypatch.setattr(inference, "stream", fake_stream)
+    response = await call(
+        "POST",
+        "/v1/chat/completions",
+        headers=HEADERS,
+        json={
+            "model": "omera",
+            "stream": True,
+            "messages": [
+                {"role": "system", "content": "You are Omera."},
+                {"role": "user", "content": "Hi"},
+            ],
+        },
+    )
+    assert response.status_code == 200
+    frames = [line for line in response.text.splitlines() if line.startswith("data: ")]
+    assert frames[-1] == "data: [DONE]"
+    final = json.loads(frames[-2][6:])
+    assert final["choices"][0]["finish_reason"] == "error"
+
+
+@pytest.mark.asyncio
 async def test_research_block_names_the_chain(monkeypatch):
     monkeypatch.setenv("TAVILY_API_KEY", "k")
     monkeypatch.setenv("RESEARCH_PROVIDER", "tavily,exa,ddgs")
@@ -290,19 +320,11 @@ async def test_research_only_mode_streams(monkeypatch):
 
 
 @pytest.mark.asyncio
-async def test_health_reports_the_mode(monkeypatch):
-    monkeypatch.delenv("INFERENCE_API_KEY", raising=False)
-    monkeypatch.setenv("KEYLESS_MODEL", "off")
+async def test_health_is_minimal():
+    """Unauthenticated /health must not disclose model, mode, or backends."""
     response = await call("GET", "/health")
-    assert response.json()["mode"] == "research"
-
-
-@pytest.mark.asyncio
-async def test_health_reports_keyless_mode(monkeypatch):
-    monkeypatch.delenv("INFERENCE_API_KEY", raising=False)
-    monkeypatch.setenv("KEYLESS_MODEL", "on")
-    response = await call("GET", "/health")
-    assert response.json()["mode"] == "keyless"
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok"}
 
 
 def valid_body():

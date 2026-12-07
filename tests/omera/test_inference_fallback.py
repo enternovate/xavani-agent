@@ -32,8 +32,7 @@ def transport(status: dict[str, int], stream: bool = True) -> httpx.MockTranspor
             return httpx.Response(code, json={"error": "nope"})
         if body.get("stream"):
             frames = (
-                'data: {"choices":[{"delta":{"content":"Hi"}}]}\n\n'
-                "data: [DONE]\n\n"
+                'data: {"choices":[{"delta":{"content":"Hi"}}]}\n\ndata: [DONE]\n\n'
             )
             return httpx.Response(
                 200, text=frames, headers={"content-type": "text/event-stream"}
@@ -66,7 +65,8 @@ async def test_stream_tries_each_model_twice(monkeypatch):
         return httpx.Response(503, json={"error": "nope"})
 
     monkeypatch.setattr(
-        inference, "_client",
+        inference,
+        "_client",
         lambda: httpx.AsyncClient(transport=httpx.MockTransport(handler)),
     )
     with pytest.raises(inference.InferenceError):
@@ -80,6 +80,36 @@ async def test_complete_uses_the_fallback(monkeypatch):
     assert await inference.complete([], settings()) == "Full"
 
 
+def truncated_transport(*, done: bool, finish: bool) -> httpx.MockTransport:
+    def handler(request: httpx.Request) -> httpx.Response:
+        frames = 'data: {"choices":[{"delta":{"content":"Hi"}}]}\n\n'
+        if finish:
+            frames += 'data: {"choices":[{"delta":{},"finish_reason":"stop"}]}\n\n'
+        if done:
+            frames += "data: [DONE]\n\n"
+        return httpx.Response(
+            200, text=frames, headers={"content-type": "text/event-stream"}
+        )
+
+    return httpx.MockTransport(handler)
+
+
+@pytest.mark.asyncio
+async def test_stream_without_completion_marker_is_truncated(monkeypatch):
+    """EOF with neither [DONE] nor a finish_reason chunk is not completion:
+    the stream must fail instead of silently returning partial tokens."""
+    use(monkeypatch, truncated_transport(done=False, finish=False))
+    with pytest.raises(inference.InferenceError):
+        [token async for token in inference.stream([], settings())]
+
+
+@pytest.mark.asyncio
+async def test_stream_finish_reason_chunk_completes_without_done(monkeypatch):
+    use(monkeypatch, truncated_transport(done=False, finish=True))
+    tokens = [token async for token in inference.stream([], settings())]
+    assert "".join(tokens) == "Hi"
+
+
 @pytest.mark.asyncio
 async def test_a_400_does_not_retry(monkeypatch):
     calls: list[str] = []
@@ -89,7 +119,8 @@ async def test_a_400_does_not_retry(monkeypatch):
         return httpx.Response(400, json={"error": "bad request"})
 
     monkeypatch.setattr(
-        inference, "_client",
+        inference,
+        "_client",
         lambda: httpx.AsyncClient(transport=httpx.MockTransport(handler)),
     )
     with pytest.raises(inference.InferenceError):

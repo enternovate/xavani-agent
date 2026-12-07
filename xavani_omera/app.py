@@ -11,7 +11,7 @@ from fastapi import APIRouter, FastAPI, Request
 from fastapi.responses import JSONResponse, StreamingResponse
 
 from xavani_omera import inference, keyless
-from xavani_omera.capabilities import omera_service_payload, research_capabilities
+from xavani_omera.capabilities import omera_service_payload
 from xavani_omera.chat_research import research_result_for, research_system_block
 from xavani_omera.config import Settings
 
@@ -111,15 +111,9 @@ def _parse(
 
 @router.get("/health")
 async def health():
-    settings = Settings.from_env()
-    return {
-        "status": "ok" if settings.configured else "unconfigured",
-        "service": "xavani-omera",
-        "mode": keyless.mode_for(),
-        "research": research_capabilities(),
-        "inference": settings.model_available,
-        "model": settings.model_name,
-    }
+    # Unauthenticated by design (Render health checks); disclose nothing
+    # beyond liveness — no model, mode, backend, or configuration state.
+    return {"status": "ok"}
 
 
 @router.get("/v1/capabilities")
@@ -214,6 +208,9 @@ async def chat_completions(request: Request):
             yield _final(completion_id, created, settings.model_name, "error")
             yield "data: [DONE]\n\n"
             return
+        # Clean exhaustion is completion evidence: inference.stream only
+        # returns after an upstream [DONE]/finish_reason marker and
+        # raises on truncation, so "stop" here is never speculative.
         yield _final(completion_id, created, settings.model_name, "stop")
         yield "data: [DONE]\n\n"
 
