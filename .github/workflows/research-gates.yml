@@ -17,6 +17,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10
+      - name: Create .venv for check_toolchain
+        run: uv venv --python 3.13
+      - name: Install hyperfine
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin" "$RUNNER_TEMP/hyperfine"
+          curl -fsSL -o "$RUNNER_TEMP/hyperfine.tar.gz" \
+            "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-unknown-linux-gnu.tar.gz"
+          tar -xzf "$RUNNER_TEMP/hyperfine.tar.gz" -C "$RUNNER_TEMP/hyperfine" --strip-components=1
+          install -m 0755 "$RUNNER_TEMP/hyperfine/hyperfine" "$RUNNER_TEMP/bin/hyperfine"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Check every required tool is present
         run: bash scripts/check_toolchain.sh
 
