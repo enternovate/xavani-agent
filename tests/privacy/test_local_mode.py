@@ -74,3 +74,11 @@ def test_local_host_parses_port_brackets_and_userinfo(host):
 )
 def test_lookalike_hosts_are_not_local(host):
     assert not is_local_host(host), host
+
+
+def test_newline_in_host_is_remote_and_sanitized_in_message():
+    host = "evil.example\nINJECTED"
+    assert not is_local_host(host)
+    with pytest.raises(LocalModeViolation) as caught:
+        enforce_local("ollama", provider_host=host)
+    assert "\n" not in str(caught.value)

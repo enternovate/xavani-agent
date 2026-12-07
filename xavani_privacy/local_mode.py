@@ -31,7 +31,8 @@ class LocalModeViolation(Exception):
 
     def __init__(self, kind: str, name: str) -> None:
         """Store the kind of violation and the name that caused it."""
-        super().__init__(f"local mode blocks this {kind}: {name}")
+        safe_name = "".join(" " if ch in "\r\n\t" else ch for ch in str(name))
+        super().__init__(f"local mode blocks this {kind}: {safe_name}")
         self.kind = kind
         self.name = name
 
@@ -63,9 +64,8 @@ def _extract_hostname(raw: str) -> str:
     ``urlparse`` strips userinfo, port, and IPv6 brackets, and lowercases
     the result. Bare hosts get a ``//`` prefix so they parse as a netloc.
     """
-    candidate = raw if "://" in raw else f"//{raw}"
     try:
-        hostname = urlparse(candidate).hostname
+        hostname = urlparse(raw).hostname or urlparse(f"//{raw}").hostname
     except ValueError:
         return ""
     return (hostname or "").rstrip(".").lower()
