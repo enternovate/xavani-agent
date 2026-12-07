@@ -85,7 +85,7 @@ def _parse(
         content = item["content"]
         allowed = {"system"} if index == 0 else {"user", "assistant"}
         limit = MAX_SYSTEM_CHARS if index == 0 else MAX_MESSAGE_CHARS
-        if role not in allowed:
+        if not isinstance(role, str) or role not in allowed:
             raise ValueError("INVALID_ROLE")
         if not isinstance(content, str) or not content.strip():
             raise ValueError("INVALID_CONTENT")

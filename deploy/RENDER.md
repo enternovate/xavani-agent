@@ -58,8 +58,9 @@ All other keys are optional. Without them the service runs in research mode.
 - `research`: no model. The answer is assembled from live sources and cites
   them. This is the default and the fallback.
 
-`/health` reports the current mode. A keyless failure pauses that path for
-120 seconds, so the next request answers in about 2 seconds.
+`/health` returns `{"status": "ok"}` only — it does not report the current
+mode. A keyless failure pauses that path for 120 seconds, so the next
+request answers in about 2 seconds.
 
 ## Rotate the service key
 

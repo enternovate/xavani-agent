@@ -381,6 +381,17 @@ def valid_body():
         # blank content and extra message fields
         lambda b: b["messages"][1].update(content="   "),
         lambda b: b["messages"][1].update(tool_calls=[]),
+        # unhashable / non-string role values must be a generic 400, not a
+        # 500 (gateway parity: isinstance(role, str) guard before set lookup)
+        lambda b: b["messages"][1].update(role=["user"]),
+        lambda b: b["messages"][1].update(role={"x": 1}),
+        lambda b: b["messages"][0].update(role=["system"]),
+        # non-string content and model values, int research flag
+        lambda b: b["messages"][1].update(content=["Hi"]),
+        lambda b: b["messages"][1].update(content={"type": "text", "text": "Hi"}),
+        lambda b: b.update(model=["omera"]),
+        lambda b: b.update(model=123),
+        lambda b: b.update(xavani_research=1),
     ],
 )
 async def test_chat_rejects_gateway_contract_violations(mutate):
