@@ -40,6 +40,51 @@ def test_mode_requires_explicit_config(make_adapter, monkeypatch, extra, expecte
     assert adapter._omera_mode is expected
 
 
+def _bare_adapter(extra):
+    return api.APIServerAdapter(PlatformConfig(enabled=True, extra=extra))
+
+
+def test_omera_mode_defaults_model_name_to_omera(monkeypatch):
+    """Without an explicit model_name, an omera-mode gateway must advertise
+    "omera" — the OMERA client asserts this exact name, so falling back to
+    the profile name or "xavani-agent" would silently break interop."""
+    monkeypatch.delenv("API_SERVER_MODEL_NAME", raising=False)
+    adapter = _bare_adapter({"key": "unit-service-key", "port": 0, "omera_mode": True})
+    try:
+        assert adapter._model_name == "omera"
+    finally:
+        adapter._response_store.close()
+
+
+def test_omera_mode_model_name_precedence(monkeypatch):
+    """Explicit config beats env beats the omera-mode default."""
+    adapter = _bare_adapter({
+        "key": "unit-service-key", "port": 0, "omera_mode": True,
+        "model_name": "custom-omera",
+    })
+    try:
+        assert adapter._model_name == "custom-omera"
+    finally:
+        adapter._response_store.close()
+
+    monkeypatch.setenv("API_SERVER_MODEL_NAME", "env-omera")
+    adapter = _bare_adapter({"key": "unit-service-key", "port": 0, "omera_mode": True})
+    try:
+        assert adapter._model_name == "env-omera"
+    finally:
+        adapter._response_store.close()
+
+
+def test_non_omera_mode_model_name_unchanged(monkeypatch):
+    monkeypatch.delenv("API_SERVER_MODEL_NAME", raising=False)
+    adapter = _bare_adapter({"key": "unit-service-key", "port": 0})
+    try:
+        assert adapter._omera_mode is False
+        assert adapter._model_name != "omera"
+    finally:
+        adapter._response_store.close()
+
+
 @pytest.fixture
 def factory_spy(monkeypatch):
     import run_agent

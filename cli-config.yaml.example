@@ -691,6 +691,13 @@ platform_toolsets:
 #     extra:
 #       disable_link_previews: false  # Set true to suppress Telegram URL previews in bot messages
 #
+#   api_server (Omera mode — the strict, stateless OMERA contract surface.
+#   Advertises model "omera" by default; clients must match it exactly):
+#     extra:
+#       omera_mode: true        # enforce the Omera request contract (no tools/memory/sessions)
+#       model_name: "omera"     # advertised model name (optional in omera_mode)
+#       key: "change-me-to-a-long-random-secret"  # bearer key (or set API_SERVER_KEY in .env)
+#
 # Discord-specific settings (config.yaml top-level, not under platforms:):
 #
 # discord:
