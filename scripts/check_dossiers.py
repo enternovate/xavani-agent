@@ -22,12 +22,14 @@ SECTIONS = [
 ]
 MIN_WORDS = 800
 MIN_CITATIONS = 12
-CITATION = re.compile(r"`[^`\s]+\.(?:rs|ts|tsx|py|go|md|toml|json|yaml|yml|js)(?::\d+(?:-\d+)?)?`")
+CITATION = re.compile(
+    r"`[^`\s]+\.(?:rs|ts|tsx|py|go|md|toml|json|yaml|yml|js)(?::\d+(?:-\d+)?)?`"
+)
 
 
 def check(path: Path) -> list[str]:
     """Return the findings for one dossier."""
-    text = path.read_text()
+    text = path.read_text(encoding="utf-8")
     problems = []
     for section in SECTIONS:
         if f"## {section}" not in text:

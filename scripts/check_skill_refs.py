@@ -17,7 +17,7 @@ def allowlisted() -> set[str]:
     if not ALLOW.is_file():
         return set()
     out = set()
-    for line in ALLOW.read_text().splitlines():
+    for line in ALLOW.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue

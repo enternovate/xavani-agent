@@ -72,7 +72,7 @@ def main() -> int:
         path = Path(rel)
         if not path.is_file():
             continue
-        body = path.read_text()
+        body = path.read_text(encoding="utf-8")
         for block in body.split("\n\n"):
             block = block.strip()
             if 20 <= len(block) <= 400:
@@ -92,7 +92,7 @@ def main() -> int:
         index += 1
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(cases, ensure_ascii=False, indent=1))
+    OUT.write_text(json.dumps(cases, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {len(cases)} cases to {OUT}")
     return 0
 

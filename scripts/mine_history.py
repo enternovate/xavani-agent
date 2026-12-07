@@ -10,7 +10,9 @@ def removed_symbols(commit: str) -> list[tuple[str, str]]:
     """Return the (path, symbol) pairs a commit deletes."""
     diff = subprocess.run(
         ["git", "show", "--format=", "--unified=0", commit],
-        capture_output=True, text=True, check=True,
+        capture_output=True,
+        text=True,
+        check=True,
     ).stdout
     out = []
     path = ""
@@ -26,7 +28,9 @@ def removed_symbols(commit: str) -> list[tuple[str, str]]:
 def main() -> int:
     """Read the removals table and write one row per removed symbol."""
     rows = []
-    for line in Path("research/history/removals.tsv").read_text().splitlines():
+    for line in (
+        Path("research/history/removals.tsv").read_text(encoding="utf-8").splitlines()
+    ):
         if not line.strip():
             continue
         commit, date, subject = line.split("\t")
@@ -34,7 +38,9 @@ def main() -> int:
             rows.append((commit[:8], date, subject[:60], path, symbol))
     header = "commit\tdate\tsubject\tpath\tsymbol\n"
     body = "\n".join("\t".join(r) for r in rows)
-    Path("research/history/removed-symbols.tsv").write_text(header + body + "\n")
+    Path("research/history/removed-symbols.tsv").write_text(
+        header + body + "\n", encoding="utf-8"
+    )
     print(len(rows))
     return 0
 

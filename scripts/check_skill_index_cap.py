@@ -28,7 +28,7 @@ def entries() -> list[tuple[str, str]]:
 
     rows = []
     for path in iter_skill_index_files(Path("skills"), "SKILL.md"):
-        head = Path(path).read_text(errors="ignore")[:400]
+        head = Path(path).read_text(encoding="utf-8", errors="ignore")[:400]
         name = NAME.search(head)
         if not name:
             continue
@@ -41,8 +41,11 @@ def dropped() -> set[str]:
     """Return the names the drop list excludes."""
     if not DROP.is_file():
         return set()
-    return {line.strip() for line in DROP.read_text().splitlines()
-            if line.strip() and not line.startswith("#")}
+    return {
+        line.strip()
+        for line in DROP.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith("#")
+    }
 
 
 def render(rows: list[tuple[str, str]]) -> str:

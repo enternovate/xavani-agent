@@ -19,9 +19,17 @@ TOKEN = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
 def live_tokens() -> set[str]:
     """Return every identifier that exists in the product trees today."""
     out = subprocess.run(
-        ["rg", "--no-messages", "-o", "-N", "--no-filename",
-         r"[A-Za-z_][A-Za-z0-9_]*", *TREES],
-        capture_output=True, text=True,
+        [
+            "rg",
+            "--no-messages",
+            "-o",
+            "-N",
+            "--no-filename",
+            r"[A-Za-z_][A-Za-z0-9_]*",
+            *TREES,
+        ],
+        capture_output=True,
+        text=True,
     ).stdout
     tokens = set()
     for line in out.splitlines():
@@ -33,7 +41,11 @@ def live_tokens() -> set[str]:
 
 def main() -> int:
     """Write the coverage table with one row per unique symbol and path."""
-    rows = Path("research/history/removed-symbols.tsv").read_text().splitlines()[1:]
+    rows = (
+        Path("research/history/removed-symbols.tsv")
+        .read_text(encoding="utf-8")
+        .splitlines()[1:]
+    )
     live = live_tokens()
     seen = {}
     for row in rows:
@@ -50,7 +62,9 @@ def main() -> int:
         counts[state] += 1
         decision = "kept" if state == "present" else "review"
         out.append(f"{symbol}\t{path}\t{state}\t{commit}\t{subject}\t{decision}")
-    Path("research/history/coverage.tsv").write_text("\n".join(out) + "\n")
+    Path("research/history/coverage.tsv").write_text(
+        "\n".join(out) + "\n", encoding="utf-8"
+    )
     print(f"unique={len(seen)} present={counts['present']} absent={counts['absent']}")
     return 0
 

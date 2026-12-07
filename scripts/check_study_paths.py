@@ -12,7 +12,7 @@ ROW = re.compile(r"^\| \d+ \|")
 
 def main() -> int:
     """Print the missing paths and a summary line."""
-    text = README.read_text()
+    text = README.read_text(encoding="utf-8")
     in_table = False
     rows = 0
     missing = []
