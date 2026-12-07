@@ -47,7 +47,7 @@
     "type-fest": "^4.30.0",
     "usehooks-ts": "^3.1.0",
     "wrap-ansi": "^9.0.0",
-    "ws": "^8.21.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "esbuild": "^0.28.1"
