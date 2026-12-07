@@ -87,6 +87,9 @@ docs/superpowers/*
 design/
 plans/
 .plans/
+# Exception: the committed 0.4 plan that the plan-commands gate reads in CI
+!docs/plans/
+!docs/plans/2026-10-24_120500-xavani-0.4-plan.md
 SESSION_HANDOFF.md
 RELEASE_*.md
 

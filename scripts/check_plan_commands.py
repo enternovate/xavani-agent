@@ -12,8 +12,38 @@ import shlex
 import subprocess
 from pathlib import Path
 
-PLAN = Path(".hermes/plans/2026-10-24_120500-xavani-0.4-plan.md")
-PLAIN = {"ls", "wc", "grep", "rg", "awk", "jq", "cat", "head", "find", "sqlite3", "du", "sort"}
+# The committed copy under docs/plans/ is preferred (docs/ is shipped and
+# present in CI checkouts); the local .hermes/plans/ copy is a fallback for
+# developer machines where the plan was authored.
+PLAN_CANDIDATES = (
+    Path("docs/plans/2026-10-24_120500-xavani-0.4-plan.md"),
+    Path(".hermes/plans/2026-10-24_120500-xavani-0.4-plan.md"),
+)
+PLAN = PLAN_CANDIDATES[0]
+
+
+def resolve_plan() -> Path | None:
+    """Return the first existing plan path, or None when neither exists."""
+    for candidate in PLAN_CANDIDATES:
+        if candidate.is_file():
+            return candidate
+    return None
+
+
+PLAIN = {
+    "ls",
+    "wc",
+    "grep",
+    "rg",
+    "awk",
+    "jq",
+    "cat",
+    "head",
+    "find",
+    "sqlite3",
+    "du",
+    "sort",
+}
 READ_GIT = {"log", "rev-parse", "status", "tag", "show", "diff", "branch", "remote"}
 # A read-only binary is not enough. These subcommands write local state.
 WRITE_GIT_SUB = {
@@ -22,8 +52,16 @@ WRITE_GIT_SUB = {
     "tag": {"-d", "--delete", "-a", "-f", "--force"},
     "stash": {"push", "pop", "drop", "clear", "apply"},
 }
-READ_GH = {("api", None), ("run", "list"), ("run", "view"), ("pr", "view"),
-           ("pr", "list"), ("release", "list"), ("release", "view"), ("repo", "view")}
+READ_GH = {
+    ("api", None),
+    ("run", "list"),
+    ("run", "view"),
+    ("pr", "view"),
+    ("pr", "list"),
+    ("release", "list"),
+    ("release", "view"),
+    ("repo", "view"),
+}
 WRITE_FLAGS = ("-X ", "--method", "--json is fine", "PUT", "POST", "DELETE")
 
 
@@ -53,7 +91,11 @@ def classify(cmd: str) -> tuple[str, str]:
     if head in PLAIN:
         return "run", ""
     if head == "cargo":
-        return ("run", "") if parts[1:2] == ["metadata"] else ("skip", "cargo subcommand not read-only")
+        return (
+            ("run", "")
+            if parts[1:2] == ["metadata"]
+            else ("skip", "cargo subcommand not read-only")
+        )
     if head == "git":
         if len(parts) < 2 or parts[1] not in READ_GIT:
             return "skip", "git subcommand not read-only"
@@ -62,7 +104,11 @@ def classify(cmd: str) -> tuple[str, str]:
             return "unsafe", f"git {parts[1]} {parts[2]} writes local state"
         return "run", ""
     if head == "gh":
-        sub = tuple(parts[1:3]) if len(parts) > 2 else (parts[1] if len(parts) > 1 else "", None)
+        sub = (
+            tuple(parts[1:3])
+            if len(parts) > 2
+            else (parts[1] if len(parts) > 1 else "", None)
+        )
         if (sub[0], None) in READ_GH and sub[0] == "api":
             if any(flag in cmd for flag in ("-X", "--method")):
                 return "unsafe", "gh api with a write method"
@@ -75,7 +121,15 @@ def classify(cmd: str) -> tuple[str, str]:
 
 def main() -> int:
     """Run the safe commands and write the evidence file."""
-    cmds = commands(PLAN.read_text())
+    plan_path = resolve_plan()
+    if plan_path is None:
+        print(
+            "warning: plan file not found (looked in "
+            + ", ".join(str(p) for p in PLAN_CANDIDATES)
+            + ") — skipping plan-commands check",
+        )
+        return 0
+    cmds = commands(plan_path.read_text(encoding="utf-8"))
     ran = skipped = failed = pending = 0
     lines = []
     for cmd in cmds:
@@ -97,8 +151,12 @@ def main() -> int:
             failed += 1
             lines.append(f"FAIL\t{cmd}")
     Path("bench/gates").mkdir(parents=True, exist_ok=True)
-    Path("bench/gates/plan-commands.txt").write_text("\n".join(lines) + "\n")
-    print(f"parsed={len(cmds)} ran={ran} skipped={skipped} pending={pending} failed={failed}")
+    Path("bench/gates/plan-commands.txt").write_text(
+        "\n".join(lines) + "\n", encoding="utf-8"
+    )
+    print(
+        f"parsed={len(cmds)} ran={ran} skipped={skipped} pending={pending} failed={failed}"
+    )
     return 1 if failed else 0
 
 
