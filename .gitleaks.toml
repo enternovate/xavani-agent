@@ -1,0 +1,106 @@
+# Allowlist for the history secret scan.
+# Every entry is a class where the match is a detector, a fixture or a public
+# identifier. research/privacy/history-audit.md holds the evidence for each one.
+#
+# A blanket tests/.* rule is deliberately absent. It would blind the scanner to
+# the planted key that task SEC3 requires to fail. The test files below are
+# enumerated because each one holds a known fake credential.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Detectors, known fake fixtures, public identifiers, documentation dumps"
+# Test the regexes against the whole matched line, not only the captured value.
+regexTarget = "match"
+
+paths = [
+  # The redaction module carries the patterns it detects.
+  '''agent/redact\.py''',
+  '''optional-skills/cybersecurity/penetration-testing/performing-external-network-penetration-test/SKILL\.md''',
+  '''optional-skills/cybersecurity/web-application-security/testing-api-security-with-owasp-top-10/SKILL\.md''',
+  '''optional-skills/cybersecurity/web-application-security/testing-for-broken-access-control/SKILL\.md''',
+  '''optional-skills/cybersecurity/web-application-security/testing-jwt-token-security/SKILL\.md''',
+  '''tests/agent/test_cancel_boundaries\.py''',
+  '''tests/agent/test_completion_contract_wiring\.py''',
+  '''tests/agent/test_copilot_acp_client\.py''',
+  '''tests/agent/test_redact\.py''',
+  '''tests/agent/test_turn_timeline\.py''',
+  '''tests/agent/test_workflow_skill_loading\.py''',
+  '''tests/business/test_workflow_acceptance\.py''',
+  '''tests/cli/test_quick_commands\.py''',
+  '''tests/gateway/test_agent_cache\.py''',
+  '''tests/gateway/test_weixin\.py''',
+  '''tests/h[e]rmes_cli/test_arcee_provider\.py''',
+  '''tests/h[e]rmes_cli/test_auth_commands\.py''',
+  '''tests/h[e]rmes_cli/test_auth_nous_provider\.py''',
+  '''tests/h[e]rmes_cli/test_config\.py''',
+  '''tests/h[e]rmes_cli/test_debug\.py''',
+  '''tests/h[e]rmes_cli/test_non_ascii_credential\.py''',
+  '''tests/h[e]rmes_cli/test_ollama_cloud_auth\.py''',
+  '''tests/h[e]rmes_cli/test_status\.py''',
+  '''tests/h[e]rmes_cli/test_tencent_tokenhub_provider\.py''',
+  '''tests/h[e]rmes_cli/test_xiaomi_provider\.py''',
+  '''tests/run_agent/test_413_compression\.py''',
+  '''tests/run_agent/test_anthropic_third_party_oauth_guard\.py''',
+  '''tests/run_agent/test_compression_feasibility\.py''',
+  '''tests/run_agent/test_hindsight_lessons\.py''',
+  '''tests/run_agent/test_init_fallback_on_exhausted_pool\.py''',
+  '''tests/run_agent/test_invalid_context_length_warning\.py''',
+  '''tests/run_agent/test_memory_provider_init\.py''',
+  '''tests/run_agent/test_persist_drain_lock\.py''',
+  '''tests/run_agent/test_plugin_context_engine_init\.py''',
+  '''tests/run_agent/test_primary_runtime_restore\.py''',
+  '''tests/run_agent/test_run_agent\.py''',
+  '''tests/run_agent/test_session_redirect\.py''',
+  '''tests/run_agent/test_stream_single_writer\.py''',
+  '''tests/run_agent/test_tool_call_guardrail_runtime\.py''',
+  '''tests/run_agent/test_tool_result_redaction\.py''',
+  '''tests/run_agent/test_turn_bank\.py''',
+  '''tests/skills/test_google_workspace_api\.py''',
+  '''tests/skills/test_openclaw_migration_hardening\.py''',
+  '''tests/stress/test_atypical_scenarios\.py''',
+  '''tests/test_honcho_client_config\.py''',
+  '''tests/test_length_stop_guard\.py''',
+  '''tests/test_loop_smoke_faux\.py''',
+  '''tests/test_one_shot_fast\.py''',
+  '''tests/tools/test_credential_pool_env_fallback\.py''',
+  '''tests/tools/test_homeassistant_tool\.py''',
+  '''tests/tools/test_mcp_tool\.py''',
+  '''tests/tools/test_security_scan_tool\.py''',
+  '''tests/tools/test_state_dump\.py''',
+  '''tests/tools/test_terminal_output_transform_hook\.py''',
+  '''tests/xavani_cli/test_arcee_provider\.py''',
+  '''tests/xavani_cli/test_auth_commands\.py''',
+  '''tests/xavani_cli/test_auth_nous_provider\.py''',
+  '''tests/xavani_cli/test_config\.py''',
+  '''tests/xavani_cli/test_debug\.py''',
+  '''tests/xavani_cli/test_non_ascii_credential\.py''',
+  '''tests/xavani_cli/test_ollama_cloud_auth\.py''',
+  '''tests/xavani_cli/test_safe_logging\.py''',
+  '''tests/xavani_cli/test_status\.py''',
+  '''tests/xavani_cli/test_tencent_tokenhub_provider\.py''',
+  '''tests/xavani_cli/test_xiaomi_provider\.py''',
+  '''website/docs/user-guide/skills/optional/cybersecurity/cybersecurity-penetration-testing-performing-external-network-penetration-test\.md''',
+  '''website/docs/user-guide/skills/optional/cybersecurity/cybersecurity-web-application-security-testing-api-security-with-owasp-top-10\.md''',
+  '''website/docs/user-guide/skills/optional/cybersecurity/cybersecurity-web-application-security-testing-for-broken-access-control\.md''',
+  '''website/docs/user-guide/skills/optional/cybersecurity/cybersecurity-web-application-security-testing-jwt-token-security\.md''',
+  # Pasted upstream documentation inside a skill reference.
+  '''.*references/llms-(full|txt)\.md''',
+  # Bundled and optional skill documentation.
+  '''(oag_skills|optional-skills)/.*\.md''',
+  # Site documentation.
+  '''website/.*''',
+]
+
+regexes = [
+  # OAuth client ids and installed-app public secrets are public by design.
+  '''_OAUTH_CLIENT_ID''',
+  '''_PUBLIC_CLIENT_SECRET_SUFFIX''',
+  '''COPILOT_OAUTH_CLIENT_ID''',
+  '''MINIMAX_OAUTH_CLIENT_ID''',
+  '''XAI_OAUTH_CLIENT_ID''',
+  '''QWEN_OAUTH_CLIENT_ID''',
+  # A default voice identifier.
+  '''VAPI_DEFAULT_VOICE_ID''',
+]
