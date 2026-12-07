@@ -438,4 +438,4 @@ If you find a bug, [open an issue](https://github.com/enternovate/xavani-agent/i
         └──────────────────────────────────────────────────────────┘
 ```
 
-For implementation details, see [PR #24182](https://github.com/enternovate/xavani-agent/pull/24182) and the [Codex app-server protocol README](https://github.com/openai/codex/blob/main/codex-rs/app-server/README.md).
+For implementation details, see [PR #24182](https://github.com/enternovate/xavani-agent/pull/24182) and the [Codex app-server protocol README](https://github.com/openai/codex) in the upstream repository.
