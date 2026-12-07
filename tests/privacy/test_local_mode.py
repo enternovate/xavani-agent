@@ -26,7 +26,7 @@ def test_a_remote_provider_host_is_refused():
     with pytest.raises(LocalModeViolation) as caught:
         enforce_local("ollama", provider_host="api.example.com")
     assert caught.value.kind == "provider host"
-    assert "api.example.com" in str(caught.value)
+    assert caught.value.name == "api.example.com"
 
 
 def test_a_remote_mcp_host_is_refused():
@@ -81,4 +81,4 @@ def test_newline_in_host_is_remote_and_sanitized_in_message():
     assert not is_local_host(host)
     with pytest.raises(LocalModeViolation) as caught:
         enforce_local("ollama", provider_host=host)
-    assert "\n" not in str(caught.value)
+    assert all(ord(ch) >= 32 for ch in str(caught.value))
