@@ -24,6 +24,7 @@ Output: website/static/api/skills-index.json
 import json
 import os
 import sys
+import tempfile
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -53,6 +54,7 @@ try:
         LobeHubSource,
         SkillMeta,
     )
+
     _SKILLS_HUB_AVAILABLE = True
 except ImportError as _hub_exc:  # pragma: no cover — fork-time path
     _HUB_ERROR = str(_hub_exc)
@@ -154,8 +156,9 @@ def regenerate_oag_manifest(local_skills: list) -> None:
             if isinstance(loaded, dict):
                 existing = loaded
         except (OSError, ValueError) as exc:
-            print(f"  Warning: could not read {OAG_MANIFEST_PATH}: {exc}",
-                  file=sys.stderr)
+            print(
+                f"  Warning: could not read {OAG_MANIFEST_PATH}: {exc}", file=sys.stderr
+            )
     by_name = {entry["name"]: entry for entry in existing.get("skills", [])}
     added = 0
     for skill in local_skills:
@@ -166,8 +169,7 @@ def regenerate_oag_manifest(local_skills: list) -> None:
                 "category": skill["extra"].get("category", ""),
             }
             added += 1
-    skills = sorted(by_name.values(),
-                    key=lambda e: (e.get("category", ""), e["name"]))
+    skills = sorted(by_name.values(), key=lambda e: (e.get("category", ""), e["name"]))
     manifest = {
         "schema_version": existing.get("schema_version", "1.0"),
         "total_skills": len(skills),
@@ -183,8 +185,11 @@ def regenerate_oag_manifest(local_skills: list) -> None:
         json.dump(manifest, fh, indent=2, ensure_ascii=False)
         if had_trailing_newline:
             fh.write("\n")
-    print(f"Regenerated {OAG_MANIFEST_PATH}: {len(skills)} skills "
-          f"({added} newly appended)", flush=True)
+    print(
+        f"Regenerated {OAG_MANIFEST_PATH}: {len(skills)} skills "
+        f"({added} newly appended)",
+        flush=True,
+    )
 
 
 def _meta_to_dict(meta: SkillMeta) -> dict:
@@ -224,11 +229,33 @@ def crawl_skills_sh(source: SkillsShSource) -> list:
 
     queries = [
         "",  # featured
-        "react", "python", "web", "api", "database", "docker",
-        "testing", "scraping", "design", "typescript", "git",
-        "aws", "security", "data", "ml", "ai", "devops",
-        "frontend", "backend", "mobile", "cli", "documentation",
-        "kubernetes", "terraform", "rust", "go", "java",
+        "react",
+        "python",
+        "web",
+        "api",
+        "database",
+        "docker",
+        "testing",
+        "scraping",
+        "design",
+        "typescript",
+        "git",
+        "aws",
+        "security",
+        "data",
+        "ml",
+        "ai",
+        "devops",
+        "frontend",
+        "backend",
+        "mobile",
+        "cli",
+        "documentation",
+        "kubernetes",
+        "terraform",
+        "rust",
+        "go",
+        "java",
     ]
 
     all_skills: dict[str, dict] = {}
@@ -240,12 +267,12 @@ def crawl_skills_sh(source: SkillsShSource) -> list:
                 if entry["identifier"] not in all_skills:
                     all_skills[entry["identifier"]] = entry
         except Exception as e:
-            print(f"    Warning: skills.sh search '{query}' failed: {e}",
-                  file=sys.stderr)
+            print(
+                f"    Warning: skills.sh search '{query}' failed: {e}", file=sys.stderr
+            )
 
     elapsed = time.time() - start
-    print(f"  skills.sh: {len(all_skills)} unique skills ({elapsed:.1f}s)",
-          flush=True)
+    print(f"  skills.sh: {len(all_skills)} unique skills ({elapsed:.1f}s)", flush=True)
     return list(all_skills.values())
 
 
@@ -255,7 +282,9 @@ def _fetch_repo_tree(repo: str, auth: GitHubAuth) -> list:
     try:
         resp = httpx.get(
             f"https://api.github.com/repos/{repo}",
-            headers=headers, timeout=15, follow_redirects=True,
+            headers=headers,
+            timeout=15,
+            follow_redirects=True,
         )
         if resp.status_code != 200:
             return []
@@ -264,7 +293,9 @@ def _fetch_repo_tree(repo: str, auth: GitHubAuth) -> list:
         resp = httpx.get(
             f"https://api.github.com/repos/{repo}/git/trees/{branch}",
             params={"recursive": "1"},
-            headers=headers, timeout=30, follow_redirects=True,
+            headers=headers,
+            timeout=30,
+            follow_redirects=True,
         )
         if resp.status_code != 200:
             return []
@@ -290,8 +321,7 @@ def batch_resolve_paths(skills: list, auth: GitHubAuth) -> list:
     if not skills_sh:
         return skills
 
-    print(f"  Resolving paths for {len(skills_sh)} skills.sh entries...",
-          flush=True)
+    print(f"  Resolving paths for {len(skills_sh)} skills.sh entries...", flush=True)
     start = time.time()
 
     # Group by repo
@@ -352,11 +382,11 @@ def batch_resolve_paths(skills: list, auth: GitHubAuth) -> list:
             else:
                 # Try fuzzy: skill_token with common transformations
                 for tree_name, tree_path in skill_paths.items():
-                    if (skill_token and (
+                    if skill_token and (
                         tree_name.replace("-", "") == skill_token.replace("-", "")
                         or skill_token in tree_name
                         or tree_name in skill_token
-                    )):
+                    ):
                         entry["resolved_github_id"] = tree_path
                         count += 1
                         break
@@ -376,9 +406,35 @@ def batch_resolve_paths(skills: list, auth: GitHubAuth) -> list:
                 print(f"    Warning: {repo}: {e}", file=sys.stderr)
 
     elapsed = time.time() - start
-    print(f"  Resolved {resolved_count}/{len(skills_sh)} paths ({elapsed:.1f}s)",
-          flush=True)
+    print(
+        f"  Resolved {resolved_count}/{len(skills_sh)} paths ({elapsed:.1f}s)",
+        flush=True,
+    )
     return skills
+
+
+def _write_json_atomic(payload: dict) -> None:
+    """Write the index via a temp file in the same directory + os.replace.
+
+    A crashed or rate-limited crawl must never leave a truncated index
+    behind for the freshness watchdog to choke on.
+    """
+    directory = os.path.dirname(OUTPUT_PATH)
+    os.makedirs(directory, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(
+        dir=directory, prefix=".skills-index-", suffix=".tmp"
+    )
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
+        os.chmod(tmp_path, 0o644)
+        os.replace(tmp_path, OUTPUT_PATH)
+    except BaseException:
+        try:
+            os.unlink(tmp_path)
+        except OSError:
+            pass
+        raise
 
 
 def _write_empty_index(reason: str) -> None:
@@ -390,9 +446,7 @@ def _write_empty_index(reason: str) -> None:
         "skills": [],
         "note": f"Index empty: {reason}. Runtime falls back to live API.",
     }
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(index, f, separators=(",", ":"), ensure_ascii=False)
+    _write_json_atomic(index)
     print(f"Wrote placeholder index ({reason}): {OUTPUT_PATH}", flush=True)
 
 
@@ -407,8 +461,11 @@ def main():
     auth = GitHubAuth()
     print(f"GitHub auth: {auth.auth_method()}")
     if auth.auth_method() == "anonymous":
-        print("WARNING: No GitHub authentication — rate limit is 60/hr. "
-              "Set GITHUB_TOKEN for better results.", file=sys.stderr)
+        print(
+            "WARNING: No GitHub authentication — rate limit is 60/hr. "
+            "Set GITHUB_TOKEN for better results.",
+            file=sys.stderr,
+        )
 
     skills_sh_source = SkillsShSource(auth=auth)
     sources = {
@@ -453,9 +510,17 @@ def main():
     deduped = list(seen.values())
 
     # Sort
-    source_order = {"oag-skills": 0, "official": 0, "skills-sh": 1, "skills.sh": 1,
-                    "github": 2, "well-known": 3, "clawhub": 4,
-                    "claude-marketplace": 5, "lobehub": 6}
+    source_order = {
+        "oag-skills": 0,
+        "official": 0,
+        "skills-sh": 1,
+        "skills.sh": 1,
+        "github": 2,
+        "well-known": 3,
+        "clawhub": 4,
+        "claude-marketplace": 5,
+        "lobehub": 6,
+    }
     deduped.sort(key=lambda s: (source_order.get(s["source"], 99), s["name"]))
 
     regenerate_oag_manifest(local_skills)
@@ -468,9 +533,7 @@ def main():
         "skills": deduped,
     }
 
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(index, f, separators=(",", ":"), ensure_ascii=False)
+    _write_json_atomic(index)
 
     elapsed = time.time() - overall_start
     file_size = os.path.getsize(OUTPUT_PATH)
@@ -478,10 +541,12 @@ def main():
     print(f"Output: {OUTPUT_PATH} ({file_size / 1024:.0f} KB)")
 
     from collections import Counter
+
     by_source = Counter(s["source"] for s in deduped)
     for src, count in sorted(by_source.items(), key=lambda x: -x[1]):
-        resolved = sum(1 for s in deduped
-                       if s["source"] == src and s.get("resolved_github_id"))
+        resolved = sum(
+            1 for s in deduped if s["source"] == src and s.get("resolved_github_id")
+        )
         extra = f" ({resolved} resolved)" if resolved else ""
         print(f"  {src}: {count}{extra}")
 

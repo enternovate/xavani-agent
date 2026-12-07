@@ -29,6 +29,8 @@ jobs:
         run: pip install -e . --quiet
 
       - name: Build skills index locally
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 scripts/build_skills_index.py
 

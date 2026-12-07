@@ -53,7 +53,7 @@ repos:
         entry: bash -c 'files=$(echo "$@"); [ -z "$files" ] && exit 0; ! grep -rniE "hermes|oh-my-pi|oh my pi|nous research|nous portal|nous subscribers?" $files' --
         language: system
         pass_filenames: true
-        exclude: '^(LICENSE|THIRD_PARTY_NOTICES\.md|.*package-lock\.json|plugins/xavani-achievements/LICENSE|scripts/xavani-gateway|scripts/install\.ps1|scripts/check_product_boundary\.py|scripts/check_plan_commands\.py|docs/plans/2026-10-24_120500-xavani-0\.4-plan\.md|agent/detectors\.py|xavani_registry/local_registry\.py|tools/guidelines_gate_tool\.py|\.pre-commit-config\.yaml|tests/|website/|skills/|oag_skills/|optional-skills/)$'
+        exclude: '^(LICENSE|THIRD_PARTY_NOTICES\.md|.*package-lock\.json|plugins/xavani-achievements/LICENSE|scripts/xavani-gateway|scripts/install\.ps1|scripts/check_product_boundary\.py|scripts/check_plan_commands\.py|docs/plans/2026-10-24_120500-xavani-0.4-plan\.md|website/static/api/skills-index\.json|agent/detectors\.py|xavani_registry/local_registry\.py|tools/guidelines_gate_tool\.py|\.pre-commit-config\.yaml|tests/|website/|skills/|oag_skills/|optional-skills/)$'
       # Lockfile guard: block staged uv.lock commits unless explicitly allowed.
       - id: guard-lockfile
         name: guard uv.lock commits (XAVANI_ALLOW_LOCKFILE_CHANGE=1 to override)

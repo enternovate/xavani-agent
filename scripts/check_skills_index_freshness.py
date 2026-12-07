@@ -39,7 +39,12 @@ def published_hash() -> str | None:
     for url in PUBLISHED_URLS:
         try:
             return canonical_hash(read_published(url))
-        except (urllib.error.URLError, OSError, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        except (
+            urllib.error.URLError,
+            OSError,
+            json.JSONDecodeError,
+            UnicodeDecodeError,
+        ) as exc:
             print(f"{url} unavailable ({exc})")
     return None
 
@@ -49,7 +54,11 @@ def main() -> int:
     if not LOCAL_PATH.exists():
         print("local index missing — the build step did not run")
         return EXIT_MISSING
-    local_hash = canonical_hash(LOCAL_PATH.read_bytes())
+    try:
+        local_hash = canonical_hash(LOCAL_PATH.read_bytes())
+    except (json.JSONDecodeError, UnicodeDecodeError, OSError) as exc:
+        print(f"local index unreadable — build step failed ({exc})")
+        return EXIT_MISSING
     remote_hash = published_hash()
     if remote_hash is None:
         print("no published index is readable — pending deployment")

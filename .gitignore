@@ -77,7 +77,6 @@ mini-swe-agent/
 .direnv/
 .nix-stamps/
 result
-website/static/api/skills-index.json
 models-dev-upstream/
 xavani_cli/tui_dist/*
 xavani_cli/scripts/
