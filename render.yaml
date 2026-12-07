@@ -4,7 +4,7 @@ services:
     runtime: python
     plan: free
     region: virginia
-    branch: feat/omera-api-mode
+    branch: main
     autoDeploy: false
     buildCommand: pip install -r requirements-omera.txt
     startCommand: uvicorn xavani_omera.app:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*" --no-access-log
