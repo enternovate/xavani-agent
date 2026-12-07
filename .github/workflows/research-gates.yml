@@ -49,6 +49,14 @@ jobs:
           XAVANI_BRAND_DENYLIST: ${{ secrets.XAVANI_BRAND_DENYLIST }}
         run: |
           if [ -z "${XAVANI_BRAND_DENYLIST:-}" ]; then
+            # Secrets are unavailable to forks and Dependabot PRs by design,
+            # so an absent secret on a pull request must not fail the gate.
+            # On push (e.g. to main) the secret should be present; keep
+            # failing loudly there so a missing secret cannot silently pass.
+            if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+              echo "::warning::the denylist secret is absent, so the brand gate cannot run (skipped on pull_request; secrets are unavailable to forks/Dependabot)"
+              exit 0
+            fi
             echo "the denylist secret is absent, so the brand gate cannot run"
             exit 2
           fi
