@@ -29,6 +29,8 @@ jobs:
           tar -xzf "$RUNNER_TEMP/hyperfine.tar.gz" -C "$RUNNER_TEMP/hyperfine" --strip-components=1
           install -m 0755 "$RUNNER_TEMP/hyperfine/hyperfine" "$RUNNER_TEMP/bin/hyperfine"
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Install ripgrep
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ripgrep
       - name: Check every required tool is present
         run: bash scripts/check_toolchain.sh
 
