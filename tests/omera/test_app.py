@@ -179,6 +179,22 @@ async def test_body_limit_is_enforced():
 
 
 @pytest.mark.asyncio
+async def test_deeply_nested_body_is_generic_400():
+    """A within-cap body nested ~12k deep makes json.loads raise
+    RecursionError; that must surface as the generic 400 (gateway parity:
+    its request.json() guard catches bare Exception), never a 500."""
+    raw = (
+        b'{"model":"omera","stream":false,"messages":'
+        + b"[" * 12000
+        + b"]" * 12000
+        + b"}"
+    )
+    response = await call("POST", "/v1/chat/completions", headers=HEADERS, content=raw)
+    assert response.status_code == 400
+    assert response.json()["error"]["message"] == "Invalid request."
+
+
+@pytest.mark.asyncio
 async def test_upstream_failure_is_a_clean_502(monkeypatch):
     async def fake_stream(messages, settings):
         raise inference.InferenceError("UPSTREAM_500")

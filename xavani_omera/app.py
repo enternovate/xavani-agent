@@ -158,7 +158,7 @@ async def chat_completions(request: Request):
         system_prompt, conversation, user_message, stream, research = _parse(
             body, settings.model_name
         )
-    except (json.JSONDecodeError, ValueError):
+    except (json.JSONDecodeError, ValueError, RecursionError):
         return _error("Invalid request.", 400)
 
     completion_id = f"chatcmpl-{uuid.uuid4().hex[:29]}"
