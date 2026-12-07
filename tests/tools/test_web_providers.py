@@ -283,6 +283,15 @@ class TestUnconfiguredErrorEnvelopeParity:
     """
 
     def _clear_web_creds(self, monkeypatch):
+        # ddgs needs no credentials — its availability is package presence
+        # (see tools.web_tools._ddgs_package_importable, whose docstring
+        # names monkeypatching this symbol as the test seam).  Without
+        # this, an environment with ddgs installed (e.g. .[all]) silently
+        # runs a real network search instead of hitting the unconfigured
+        # envelope these tests exist to pin.
+        from tools import web_tools
+
+        monkeypatch.setattr(web_tools, "_ddgs_package_importable", lambda: False)
         for k in (
             "BRAVE_SEARCH_API_KEY",
             "SEARXNG_URL",

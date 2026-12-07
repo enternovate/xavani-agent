@@ -13,6 +13,24 @@ import pytest
 pytestmark = pytest.mark.unit
 
 
+@pytest.fixture(autouse=True)
+def _offline_catalog(monkeypatch):
+    """Keep the picker hermetic.
+
+    list_authenticated_providers merges the live models.dev catalog ahead
+    of the curated list and truncates to max_models.  When the live
+    catalog grew past 50 entries the curated floor fell off the slice and
+    this test failed on catalog drift alone (glm-5, mimo-v2-pro, …) — the
+    merge/truncate behavior is intended, so mock the network catalogs and
+    assert the curated-fallback path offline.
+    """
+    monkeypatch.setattr("agent.models_dev.fetch_models_dev", lambda *a, **k: {})
+    monkeypatch.setattr("agent.models_dev.list_agentic_models", lambda *a, **k: [])
+    monkeypatch.setattr(
+        "xavani_cli.models.get_curated_nous_model_ids", lambda *a, **k: []
+    )
+
+
 # Minimum set of models that must be present for opencode-go no matter
 # whether the picker sourced its list from curated-only or curated+models.dev.
 # The curated list in xavani_cli/models.py defines the floor; models.dev only

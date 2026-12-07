@@ -234,6 +234,11 @@ all = [
   "xavani-agent[google]",
   "xavani-agent[web]",
   "xavani-agent[youtube]",
+  # Keyless web search: the Omera research chain (xavani_omera/search.py)
+  # and the ddgs web backend (tools/web_tools.py) both need the package;
+  # CI installs .[all,dev], so it must live here — not only in
+  # requirements-omera.txt — or those tests fail on a fresh install.
+  "ddgs==9.16.0",
 ]
 
 [project.scripts]
