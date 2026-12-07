@@ -1,6 +1,6 @@
 import asyncio
 from contextlib import asynccontextmanager
-from unittest.mock import AsyncMock
+from unittest.mock import AsyncMock, Mock
 
 import aiohttp
 import pytest
@@ -303,6 +303,68 @@ async def test_restricted_chat_accepts_the_research_flag():
         })
         assert response.status == 200
         adapter._run_agent.assert_awaited_once()
+
+
+class _FauxAgent:
+    """Stand-in shaped like the real loop's 1-iteration conversation result."""
+
+    _persist_disabled = True
+
+    def __init__(self, result):
+        self._result = result
+
+    def run_conversation(self, user_message=None, conversation_history=None,
+                         task_id=None, **kwargs):
+        return dict(self._result)
+
+
+def _omera_adapter(agent):
+    adapter = api.APIServerAdapter(PlatformConfig(enabled=True, extra={
+        "key": SERVICE_KEY, "port": 0, "model_name": "omera", "omera_mode": True,
+    }))
+    adapter._create_agent = Mock(return_value=agent)
+    return adapter
+
+
+@pytest.mark.asyncio
+async def test_run_agent_marks_clean_stop_turn_completed_in_omera_mode():
+    """The real loop omits `completed` on a clean 1-iteration stop; _run_agent
+    must synthesize it from turn_exit_reason so the omera require_completed
+    gate accepts the result (existing HTTP tests mock _run_agent wholesale
+    and never exercised this override)."""
+    adapter = _omera_adapter(_FauxAgent({
+        "final_response": "Speak to 5 potential customers.",
+        "turn_exit_reason": "text_response(finish_reason=stop)",
+    }))
+    try:
+        result, _usage = await adapter._run_agent(
+            user_message="Help me obtain my first customer.",
+            conversation_history=[],
+        )
+        assert result["completed"] is True
+        adapter._create_agent.assert_called_once()
+    finally:
+        adapter._response_store.close()
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("loop_result", [
+    {"final_response": "Truncated.", "turn_exit_reason": "text_response(finish_reason=length)"},
+    {"final_response": "Boom.", "failed": True, "turn_exit_reason": "text_response(finish_reason=stop)"},
+    {"final_response": "Partial.", "partial": True, "turn_exit_reason": "text_response(finish_reason=stop)"},
+    {"final_response": None, "turn_exit_reason": "text_response(finish_reason=stop)"},
+    {"final_response": "No reason."},
+])
+async def test_run_agent_does_not_synthesize_completed_without_stop_evidence(loop_result):
+    adapter = _omera_adapter(_FauxAgent(loop_result))
+    try:
+        result, _usage = await adapter._run_agent(
+            user_message="Help me obtain my first customer.",
+            conversation_history=[],
+        )
+        assert result.get("completed") is not True
+    finally:
+        adapter._response_store.close()
 
 
 @pytest.mark.asyncio
