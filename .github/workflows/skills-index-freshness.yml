@@ -25,16 +25,13 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install package dependencies
-        run: pip install -e . --quiet
-
-      - name: Build skills index locally
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 scripts/build_skills_index.py
-
-      - name: Compare with published index
+      # Compare the COMMITTED index with the published one. Regenerating
+      # locally by crawling live catalogs is nondeterministic (skill counts
+      # vary run to run), which made this watchdog flap STALE forever;
+      # committed-vs-published detects deploy lag, the actionable signal.
+      # Regeneration happens in deploy-site.yml when the file is absent and
+      # manually via scripts/build_skills_index.py when skills change.
+      - name: Compare committed index with published index
         id: compare
         run: python3 scripts/check_skills_index_freshness.py
         env:
