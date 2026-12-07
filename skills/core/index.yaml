@@ -1,0 +1,178 @@
+pack: core
+version: 1
+skills:
+  - name: test-first
+    trigger: Use when a behaviour must be proven before it ships.
+    rules:
+      - Write the failing test before the change.
+      - Run it and read the failure, because a test that never failed proves nothing.
+      - Make the smallest change that passes.
+      - Run the test again and keep the command output.
+  - name: code-review
+    trigger: Use when a diff needs a quality verdict.
+    rules:
+      - Read the whole diff before you comment on a line.
+      - Name the file and the line for every finding.
+      - Separate a defect from a preference.
+      - Approve only when every finding is closed or recorded.
+  - name: plan-authoring
+    trigger: Use when a task set needs an ordered plan.
+    rules:
+      - Write each task with a file path and a check.
+      - Order a task after every task it depends on.
+      - Keep one idea per task.
+      - Name the gate that closes each group.
+  - name: debug-root-cause
+    trigger: Use when a failure needs a cause and not a patch.
+    rules:
+      - Reproduce the failure with one command.
+      - State the cause before you change a line.
+      - Fix the cause, then prove the reproduction now passes.
+      - Keep the reproduction as a test.
+  - name: refactor-safely
+    trigger: Use when behaviour must not change.
+    rules:
+      - Run the suite and record the pass count first.
+      - Make one change and run the suite again.
+      - Revert any change that moves the pass count down.
+      - Never mix a refactor with a feature.
+  - name: api-design
+    trigger: Use when a public surface is added.
+    rules:
+      - Name the resource, then the verb, then the error shape.
+      - Return one shape for one failure class.
+      - Version a breaking change instead of hiding it.
+      - Write the doc line before the handler.
+  - name: schema-migration
+    trigger: Use when stored data changes shape.
+    rules:
+      - Add a numbered migration with an up and a down.
+      - Test the down path as well as the up path.
+      - Backfill in a separate step from the schema change.
+      - Never drop a column and the code that reads it in one release.
+  - name: release-gate
+    trigger: Use when a version must ship.
+    rules:
+      - Run every gate and store the output under the gate file.
+      - Sign the artifact before you publish it.
+      - Publish to the private target only.
+      - Write the changelog entry before the tag.
+  - name: incident-response
+    trigger: Use when production breaks.
+    rules:
+      - State the impact and the start time first.
+      - Contain before you explain.
+      - Rotate a leaked key within the hour.
+      - Write the postmortem within two days.
+  - name: threat-model
+    trigger: Use when a surface faces a network.
+    rules:
+      - Walk trust, entry, storage, exit and recovery.
+      - Give every threat a control and a test path.
+      - Assume the input is hostile until a schema says otherwise.
+      - Record the risk you accept, and the owner.
+  - name: privacy-review
+    trigger: Use when personal data enters a path.
+    rules:
+      - Name the data class and the lawful basis.
+      - Record where it is written and how long it stays.
+      - Redact it in every log and every transcript.
+      - Give the owner a delete command.
+  - name: performance-budget
+    trigger: Use when latency or memory is a claim.
+    rules:
+      - Measure before you change anything and keep the number.
+      - Set the budget as a number with a unit.
+      - Fail the build when the budget is exceeded.
+      - Measure on the slowest supported machine.
+  - name: observability
+    trigger: Use when a failure must be visible.
+    rules:
+      - Emit one structured line per event.
+      - Carry the session and the turn on every line.
+      - Never log a secret or a full prompt body.
+      - Add a metric before you add a dashboard.
+  - name: docs-sync
+    trigger: Use when code and docs can drift.
+    rules:
+      - Extract every command in a doc and run it.
+      - Fail the build on a stale command.
+      - Keep one page for one task.
+      - State the version a page applies to.
+  - name: commit-hygiene
+    trigger: Use when a message must carry a task id.
+    rules:
+      - Put the task id in the message.
+      - Say what changed and why in the subject.
+      - Keep one concern per commit.
+      - Write the body for a reader with no context.
+  - name: dependency-review
+    trigger: Use when a package enters the tree.
+    rules:
+      - Read the licence before the code.
+      - Pin an exact version.
+      - Check the advisory feed for that version.
+      - Name the owner who updates it.
+  - name: licence-check
+    trigger: Use when code arrives from elsewhere.
+    rules:
+      - Record the licence before you read the code.
+      - Keep every notice for as long as the code stays.
+      - Remove the notice only by removing the code.
+      - State the risk in the pull request.
+  - name: data-lifecycle
+    trigger: Use when data has a retention rule.
+    rules:
+      - Give every class a day count or a reason it never expires.
+      - Delete by age, not by guess.
+      - Prove the delete with a dry run first.
+      - Keep a count per class after every purge.
+  - name: cost-control
+    trigger: Use when a run spends money.
+    rules:
+      - Set a dollar cap per effort level.
+      - Count tokens per phase and not per session only.
+      - Price cached input at the provider rate, never at zero.
+      - Stop the run at the cap and name the cap.
+  - name: accessibility
+    trigger: Use when a surface has a UI.
+    rules:
+      - Every control takes keyboard focus.
+      - Every colour carries a second signal.
+      - Every image has text.
+      - Test at 200 percent zoom.
+  - name: localisation
+    trigger: Use when text leaves English.
+    rules:
+      - Keep English as the source text.
+      - State the source commit on every translated page.
+      - Never translate a legal page without review.
+      - Keep numbers and paths untranslated.
+  - name: backup-restore
+    trigger: Use when state must survive loss.
+    rules:
+      - Write the backup encrypted.
+      - Verify the hash before you restore.
+      - Restore into an empty target.
+      - Time the restore and record it.
+  - name: rollback-drill
+    trigger: Use when a release can be undone.
+    rules:
+      - Restore the previous release and the previous state.
+      - Finish in under ten minutes.
+      - Record both timings.
+      - Run the drill once a quarter.
+  - name: risk-register
+    trigger: Use when a risk needs an owner.
+    rules:
+      - Give every risk a likelihood, an impact and an owner.
+      - Review a risk at least every ninety days.
+      - Close a risk with evidence, not with opinion.
+      - Fail the audit on a stale risk.
+  - name: voice-check
+    trigger: Use when text ships to a user.
+    rules:
+      - Run the voice filter and fix every hard finding.
+      - Keep every number and every path unchanged.
+      - Write one sentence for one idea.
+      - Do not use a dash where a full stop will do.

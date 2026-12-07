@@ -63,7 +63,9 @@ def test_omera_pins_match_the_web_extra():
     import tomllib
 
     pins = {}
-    for line in (ROOT / "requirements-omera.txt").read_text(encoding="utf-8").splitlines():
+    for line in (
+        (ROOT / "requirements-omera.txt").read_text(encoding="utf-8").splitlines()
+    ):
         if "==" in line:
             name, version = line.split("==", 1)
             pins[name.split("[", 1)[0].strip()] = version.strip()

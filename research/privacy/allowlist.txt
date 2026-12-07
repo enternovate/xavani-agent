@@ -1,0 +1,16 @@
+# Workflows allowed to publish, and why.
+# Format: <workflow file> <reason>
+#
+# A workflow that publishes must name the private repository or push to an
+# environment secret. A workflow listed here is exempt from that scan, so a line
+# here needs a reason a reviewer can check. The list is empty today because no
+# workflow publishes a product artifact.
+
+# Repository pushes, measured 2026-10-24 by scripts/check_publish_targets.py.
+# These write a branch or a tag to the public repository. They are not releases.
+# Task A5 disables each one when the public line stops.
+#
+# nightly.yml:112            git push origin refs/tags/$TAG
+# nix-lockfile-fix.yml:116   git push origin HEAD:main
+# nix-lockfile-fix.yml:243   git push
+# uv-lockfile-check.yml:109  git push --force-with-lease

@@ -1,0 +1,91 @@
+name: research-gates
+
+# Six checker scripts existed with no workflow caller. This workflow gives each
+# one a caller, so a rule that a study proves cannot rot unnoticed.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  toolchain:
+    name: toolchain
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+      - name: Create .venv for check_toolchain
+        run: uv venv --python 3.13
+      - name: Install hyperfine
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin" "$RUNNER_TEMP/hyperfine"
+          curl -fsSL -o "$RUNNER_TEMP/hyperfine.tar.gz" \
+            "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-unknown-linux-gnu.tar.gz"
+          tar -xzf "$RUNNER_TEMP/hyperfine.tar.gz" -C "$RUNNER_TEMP/hyperfine" --strip-components=1
+          install -m 0755 "$RUNNER_TEMP/hyperfine/hyperfine" "$RUNNER_TEMP/bin/hyperfine"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Install ripgrep
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ripgrep
+      - name: Check every required tool is present
+        run: bash scripts/check_toolchain.sh
+
+  studies:
+    name: studies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Every study has 12 sections, 800 words and clean citations
+        run: |
+          python3 scripts/check_dossiers.py research/dossiers
+          python3 scripts/check_study_paths.py
+          for f in research/dossiers/*.md; do
+            python3 scripts/verify_citations.py "$f"
+          done
+
+  brand:
+    name: brand
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: No outside product name in shipped scope
+        env:
+          XAVANI_BRAND_DENYLIST: ${{ secrets.XAVANI_BRAND_DENYLIST }}
+        run: |
+          if [ -z "${XAVANI_BRAND_DENYLIST:-}" ]; then
+            # Secrets are unavailable to forks and Dependabot PRs by design,
+            # so an absent secret on a pull request must not fail the gate.
+            # On push (e.g. to main) the secret should be present; keep
+            # failing loudly there so a missing secret cannot silently pass.
+            if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+              echo "::warning::the denylist secret is absent, so the brand gate cannot run (skipped on pull_request; secrets are unavailable to forks/Dependabot)"
+              exit 0
+            fi
+            echo "the denylist secret is absent, so the brand gate cannot run"
+            exit 2
+          fi
+          printf '%s\n' "$XAVANI_BRAND_DENYLIST" > "$HOME/.xavani-private-denylist" 2>/dev/null || true
+          mkdir -p "$HOME/.xavani-private"
+          printf '%s\n' "$XAVANI_BRAND_DENYLIST" > "$HOME/.xavani-private/brand-denylist.txt"
+          python3 scripts/check_brand.py --scope shipped
+
+  plan-commands:
+    name: plan commands are read-only
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Run the safe commands in the plan
+        run: python3 scripts/check_plan_commands.py

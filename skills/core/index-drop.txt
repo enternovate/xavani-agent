@@ -1,0 +1,34 @@
+# Skills excluded from the prompt index.
+#
+# The index is capped at 2k tokens and it is the only skill text in the prefix.
+# A dropped skill is still on disk and still loadable by name. The drop costs
+# discovery, not capability.
+#
+# Rule: drop a skill that no shipped path uses, before you drop one that a task
+# in the plan names. The 25 core skills are never dropped.
+#
+# No use counter exists yet, so this list is curated and not measured. Task
+# P5V.T9 records a per-skill load count so a later pass can drop by evidence.
+pokemon-player
+minecraft-modpack-server
+godmode
+obliteratus
+openhue
+findmy
+imessage
+spotify
+maps
+touchdesigner-mcp
+comfyui
+heartmula
+songsee
+songwriting-and-ai-music
+p5js
+pixel-art
+baoyu-comic
+baoyu-infographic
+pretext
+sketch
+ascii-art
+yuanbao
+himalaya

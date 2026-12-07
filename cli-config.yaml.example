@@ -9,7 +9,7 @@ model:
   # Default model to use (can be overridden with --model flag)
   # Both "default" and "model" work as the key name here.
   default: "anthropic/claude-opus-4.6"
-  
+
   # Inference provider selection:
   #   "auto"         - Auto-detect from credentials (default)
   #   "openrouter"   - OpenRouter (requires: OPENROUTER_API_KEY or OPENAI_API_KEY)
@@ -41,7 +41,7 @@ model:
   #
   # Can also be overridden with --provider flag or XAVANI_INFERENCE_PROVIDER env var.
   provider: "auto"
-  
+
   # API configuration (falls back to OPENROUTER_API_KEY env var)
   # api_key: "your-key-here"  # Uncomment to set here instead of .env
   base_url: "https://openrouter.ai/api/v1"
@@ -357,11 +357,11 @@ compression:
   # Enable automatic context compression (default: true)
   # Set to false if you prefer to manage context manually or want errors on overflow
   enabled: true
-  
+
   # Trigger compression at this % of model's context limit (default: 0.50 = 50%)
   # Lower values = more aggressive compression, higher values = compress later
   threshold: 0.50
-  
+
   # Fraction of the threshold to preserve as recent tail (default: 0.20 = 20%)
   # e.g. 20% of 50% threshold = 10% of total context kept as recent messages.
   # Summary output is separately capped at 12K tokens (Gemini output limit).
@@ -471,10 +471,10 @@ prompt_caching:
 memory:
   # Agent's personal notes: environment facts, conventions, things learned
   memory_enabled: true
-  
+
   # User profile: preferences, communication style, expectations
   user_profile_enabled: true
-  
+
   # Character limits (~2.75 chars per token, model-independent)
   memory_char_limit: 2200   # ~800 tokens
   user_char_limit: 1375     # ~500 tokens
@@ -587,15 +587,15 @@ agent:
   # primaries (default 3). The OpenAI SDK does its own low-level retries
   # underneath this wrapper — this is the Xavani-level loop.
   # api_max_retries: 3
-  
+
   # Enable verbose logging
   verbose: false
-  
+
   # Reasoning effort level (OpenRouter and Xavani Portal)
   # Controls how much "thinking" the model does before responding.
   # Options: "xhigh" (max), "high", "medium", "low", "minimal", "none" (disable)
   reasoning_effort: "medium"
-  
+
   # Predefined personalities (use with /personality command)
   personalities:
     helpful: "You are a helpful, friendly AI assistant."
@@ -1069,6 +1069,15 @@ display:
 #   # Names and usernames are NOT affected (user-chosen, publicly visible).
 #   # Routing/delivery still uses the original values internally.
 #   redact_pii: false
+#
+#   # The 0.4 defaults. These are the shipped values, not options to discover.
+#   telemetry: none              # none, ever. No analytics, no crash upload.
+#   egress_allowlist: true       # refuse a host that is not configured
+#   state_encryption: keychain   # the key lives in the OS keychain
+#   transcripts_retention_days: 30
+#   logs_retention_days: 7
+#   local_mode: false            # true refuses every remote provider
+#   prompt_guard: true           # block a request that carries a live secret
 
 # =============================================================================
 # Shell-script hooks

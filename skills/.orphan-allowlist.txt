@@ -1,0 +1,13 @@
+# Reference files whose skill body does not link them.
+#
+# Format: <path> <reason>
+#
+# These are pre-existing bundled skills. The file is listed so the check can pass
+# while the debt stays visible. A new orphan fails the build.
+skills/media/youtube-content/references/output-formats.md pre-existing, the body summarises the formats inline
+skills/productivity/notion/references/block-types.md pre-existing, archive or link at the next skills pass
+skills/creative/baoyu-comic/references/base-prompt.md pre-existing, the skill is dropped from the index
+skills/github/github-repo-management/references/github-api-cheatsheet.md pre-existing, the body links the API docs instead
+skills/github/github-pr-workflow/references/ci-troubleshooting.md pre-existing, archive or link at the next skills pass
+skills/github/github-pr-workflow/references/conventional-commits.md pre-existing, the body states the rule inline
+skills/mlops/inference/obliteratus/references/methods-guide.md pre-existing, the skill is dropped from the index

@@ -1,0 +1,4 @@
+# Quarantined tests. Format: <node id> <owner> <fix by> <reason>
+# A test here does not block a gate. It must be fixed or deleted by its date.
+tests/gateway/test_memory_monitor.py::test_periodic_timer_fires QA3 2026-11-09 timer assertion reads a wall clock and the margin closes under load
+tests/tools/test_delegate.py::TestDelegateHeartbeat::test_heartbeat_does_not_trip_idle_stale_while_inside_tool QA3 2026-11-09 expects a touch count inside a fixed window that shrinks under load

@@ -1,0 +1,6 @@
+# Known test-placeholder findings (fake credentials in scanner/redaction tests).
+# Fingerprint-scoped: these exact findings only; new findings elsewhere still alert.
+# Generated from `gitleaks detect --log-opts=origin/release/0.3.1-closure..HEAD` findings.
+a0228733f1d9e230b1654b582c6fff4bbd7bd9aa:tests/privacy/test_redact.py:generic-api-key:156
+3fe86aabb20e650e941cc9160b6a61f53620d9cf:tests/security/test_secret_scan.py:generic-api-key:16
+3fe86aabb20e650e941cc9160b6a61f53620d9cf:tests/security/test_secret_scan.py:github-pat:17

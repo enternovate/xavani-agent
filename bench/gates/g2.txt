@@ -1,0 +1,23 @@
+# G2 gate, 2026-10-26T08:07:56Z
+
+## skills suite
+.............                                                            [100%]
+229 passed in 2.25s
+exit=0
+
+## mcp catalog
+xv-audit	xv audit mcp	pinned=True
+xv-plan	xv plan mcp	pinned=True
+xv-repo	xv repo mcp	pinned=True
+
+## index cap
+index tokens: 1959
+cap: 2000
+under the cap
+
+## pack in sync
+skills/core/index.yaml: in sync
+
+## skill refs
+0 orphan reference files, 7 allowlisted
+exit=0

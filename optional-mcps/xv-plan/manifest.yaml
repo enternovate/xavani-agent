@@ -1,0 +1,6 @@
+name: xv-plan
+description: Plan graph queries and evidence capture for the Xavani planning loop.
+transport: stdio
+command: xv
+args: ["plan", "mcp"]
+pinned: true
