@@ -1,4 +1,5 @@
 """ASGI app for the Xavani Omera API surface."""
+
 from __future__ import annotations
 
 import hmac
@@ -14,18 +15,25 @@ from xavani_omera.capabilities import omera_service_payload, research_capabiliti
 from xavani_omera.chat_research import research_result_for, research_system_block
 from xavani_omera.config import Settings
 
-MAX_BODY_BYTES = 262_144
-MAX_MESSAGES = 40
+MAX_BODY_BYTES = 256_000
+MIN_MESSAGES = 2
+MAX_MESSAGES = 41
+MAX_SYSTEM_CHARS = 16_000
 MAX_MESSAGE_CHARS = 8000
 MAX_TOTAL_CHARS = 32_000
 ROOT_KEYS = {"model", "messages", "stream", "xavani_research"}
+REQUIRED_KEYS = {"model", "stream", "messages"}
 
 app = FastAPI(title="Xavani Omera API", docs_url=None, redoc_url=None, openapi_url=None)
 router = APIRouter()
 
 
-def _error(message: str, status: int, kind: str = "invalid_request_error") -> JSONResponse:
-    return JSONResponse({"error": {"message": message, "type": kind}}, status_code=status)
+def _error(
+    message: str, status: int, kind: str = "invalid_request_error"
+) -> JSONResponse:
+    return JSONResponse(
+        {"error": {"message": message, "type": kind}}, status_code=status
+    )
 
 
 def _authorized(request: Request, settings: Settings) -> bool:
@@ -39,32 +47,52 @@ def _authorized(request: Request, settings: Settings) -> bool:
     return False
 
 
-def _parse(body: dict) -> tuple[str | None, list[dict], str, bool, bool]:
-    """Return (system prompt, conversation, last user text, stream, research)."""
-    if set(body) - ROOT_KEYS:
-        raise ValueError("UNKNOWN_ROOT_FIELD")
-    messages = body.get("messages")
-    if not isinstance(messages, list) or not 1 <= len(messages) <= MAX_MESSAGES:
+def _parse(
+    body: dict, model_name: str
+) -> tuple[str | None, list[dict], str, bool, bool]:
+    """Validate against the gateway's Omera contract.
+
+    Mirrors ``APIServerAdapter._handle_omera_http`` exactly: required root
+    keys, exact model match, JSON-bool flags, 2-41 messages with the system
+    message first, and the same size caps.  Return (system prompt,
+    conversation, last user text, stream, research).
+    """
+    keys = set(body)
+    if not REQUIRED_KEYS <= keys or keys - ROOT_KEYS:
+        raise ValueError("INVALID_ROOT")
+    if body["model"] != model_name:
+        raise ValueError("INVALID_MODEL")
+    stream = body["stream"]
+    if type(stream) is not bool:
+        raise ValueError("INVALID_STREAM_FLAG")
+    research = body.get("xavani_research", True)
+    if type(research) is not bool:
+        raise ValueError("INVALID_RESEARCH_FLAG")
+
+    messages = body["messages"]
+    if (
+        not isinstance(messages, list)
+        or not MIN_MESSAGES <= len(messages) <= MAX_MESSAGES
+    ):
         raise ValueError("INVALID_MESSAGES")
 
-    system_parts: list[str] = []
     conversation: list[dict] = []
     total = 0
-    for item in messages:
+    for index, item in enumerate(messages):
         if not isinstance(item, dict) or set(item) != {"role", "content"}:
             raise ValueError("INVALID_MESSAGE")
         role = item["role"]
         content = item["content"]
-        if role not in {"system", "user", "assistant"}:
+        allowed = {"system"} if index == 0 else {"user", "assistant"}
+        limit = MAX_SYSTEM_CHARS if index == 0 else MAX_MESSAGE_CHARS
+        if role not in allowed:
             raise ValueError("INVALID_ROLE")
         if not isinstance(content, str) or not content.strip():
             raise ValueError("INVALID_CONTENT")
-        if len(content) > MAX_MESSAGE_CHARS:
+        if len(content) > limit:
             raise ValueError("MESSAGE_TOO_LONG")
-        total += len(content)
-        if role == "system":
-            system_parts.append(content)
-        else:
+        if index > 0:
+            total += len(content)
             conversation.append({"role": role, "content": content})
 
     if total > MAX_TOTAL_CHARS or not conversation:
@@ -72,11 +100,13 @@ def _parse(body: dict) -> tuple[str | None, list[dict], str, bool, bool]:
     if conversation[-1]["role"] != "user":
         raise ValueError("LAST_MESSAGE_MUST_BE_USER")
 
-    stream = bool(body.get("stream", False))
-    research = body.get("xavani_research", True)
-    if not isinstance(research, bool):
-        raise ValueError("INVALID_RESEARCH_FLAG")
-    return "\n".join(system_parts) or None, conversation, conversation[-1]["content"], stream, research
+    return (
+        messages[0]["content"],
+        conversation,
+        conversation[-1]["content"],
+        stream,
+        research,
+    )
 
 
 @router.get("/health")
@@ -131,7 +161,9 @@ async def chat_completions(request: Request):
         body = json.loads(raw)
         if not isinstance(body, dict):
             raise ValueError("INVALID_BODY")
-        system_prompt, conversation, user_message, stream, research = _parse(body)
+        system_prompt, conversation, user_message, stream, research = _parse(
+            body, settings.model_name
+        )
     except (json.JSONDecodeError, ValueError):
         return _error("Invalid request.", 400)
 
@@ -141,7 +173,9 @@ async def chat_completions(request: Request):
     if not settings.model_available:
         result = await research_result_for(user_message) if research else None
         content = await keyless.answer(
-            user_message, result, system_prompt=system_prompt,
+            user_message,
+            result,
+            system_prompt=system_prompt,
         )
         if not stream:
             return _completion(completion_id, created, settings.model_name, content)
@@ -183,10 +217,14 @@ async def chat_completions(request: Request):
         yield _final(completion_id, created, settings.model_name, "stop")
         yield "data: [DONE]\n\n"
 
-    return StreamingResponse(frames(), media_type="text/event-stream", headers={
-        "Cache-Control": "no-cache, no-transform",
-        "X-Accel-Buffering": "no",
-    })
+    return StreamingResponse(
+        frames(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache, no-transform",
+            "X-Accel-Buffering": "no",
+        },
+    )
 
 
 def _completion(completion_id, created, model, content) -> dict:
@@ -195,11 +233,13 @@ def _completion(completion_id, created, model, content) -> dict:
         "object": "chat.completion",
         "created": created,
         "model": model,
-        "choices": [{
-            "index": 0,
-            "message": {"role": "assistant", "content": content},
-            "finish_reason": "stop",
-        }],
+        "choices": [
+            {
+                "index": 0,
+                "message": {"role": "assistant", "content": content},
+                "finish_reason": "stop",
+            }
+        ],
         "xavani": {"completed": True, "partial": False, "failed": False},
     }
 
@@ -207,34 +247,48 @@ def _completion(completion_id, created, model, content) -> dict:
 def _stream_text(text, completion_id, created, model) -> StreamingResponse:
     async def frames():
         for start in range(0, len(text), 48):
-            yield _chunk(completion_id, created, model, text[start:start + 48])
+            yield _chunk(completion_id, created, model, text[start : start + 48])
         yield _final(completion_id, created, model, "stop")
         yield "data: [DONE]\n\n"
 
-    return StreamingResponse(frames(), media_type="text/event-stream", headers={
-        "Cache-Control": "no-cache, no-transform",
-        "X-Accel-Buffering": "no",
-    })
+    return StreamingResponse(
+        frames(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache, no-transform",
+            "X-Accel-Buffering": "no",
+        },
+    )
 
 
 def _chunk(completion_id, created, model, token) -> str:
-    return "data: " + json.dumps({
-        "id": completion_id,
-        "object": "chat.completion.chunk",
-        "created": created,
-        "model": model,
-        "choices": [{"index": 0, "delta": {"content": token}, "finish_reason": None}],
-    }) + "\n\n"
+    return (
+        "data: "
+        + json.dumps({
+            "id": completion_id,
+            "object": "chat.completion.chunk",
+            "created": created,
+            "model": model,
+            "choices": [
+                {"index": 0, "delta": {"content": token}, "finish_reason": None}
+            ],
+        })
+        + "\n\n"
+    )
 
 
 def _final(completion_id, created, model, reason) -> str:
-    return "data: " + json.dumps({
-        "id": completion_id,
-        "object": "chat.completion.chunk",
-        "created": created,
-        "model": model,
-        "choices": [{"index": 0, "delta": {}, "finish_reason": reason}],
-    }) + "\n\n"
+    return (
+        "data: "
+        + json.dumps({
+            "id": completion_id,
+            "object": "chat.completion.chunk",
+            "created": created,
+            "model": model,
+            "choices": [{"index": 0, "delta": {}, "finish_reason": reason}],
+        })
+        + "\n\n"
+    )
 
 
 app.include_router(router)
