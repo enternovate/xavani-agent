@@ -133,9 +133,26 @@ def _run_switch(raw_input: str, **extra):
         # For other providers, return empty so tests don't depend on them.
         return []
 
+    def fake_validate(model_name, provider, **kwargs):
+        # Validation itself is not under test here.  Without this mock,
+        # validate_requested_model probes the LIVE opencode-go /models
+        # endpoint and auto-corrects close matches — when the live catalog
+        # rotated deepseek-v4-flash → deepseek-v4.1-flash, the switch came
+        # back with the corrected name even though the (mocked) current
+        # catalog matched the request exactly.
+        return {
+            "accepted": True,
+            "persist": True,
+            "recognized": model_name in _OPENCODE_GO_LIVE,
+            "message": None,
+        }
+
     with patch(
         "xavani_cli.model_switch.list_provider_models",
         side_effect=fake_list_provider_models,
+    ), patch(
+        "xavani_cli.models.validate_requested_model",
+        side_effect=fake_validate,
     ):
         return switch_model(raw_input=raw_input, **defaults)
 

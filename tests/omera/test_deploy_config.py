@@ -57,12 +57,15 @@ def test_blueprint_needs_no_manual_input():
         assert item.get("sync") is not True
         assert item["key"] not in {"INFERENCE_API_KEY", "TAVILY_API_KEY", "EXA_API_KEY"}
 
+
 def test_omera_pins_match_the_web_extra():
-    """The Render image and the engine extra must run the same server versions."""
+    """The deploy pins match the web extra."""
     import tomllib
 
     pins = {}
-    for line in (ROOT / "requirements-omera.txt").read_text(encoding="utf-8").splitlines():
+    for line in (
+        (ROOT / "requirements-omera.txt").read_text(encoding="utf-8").splitlines()
+    ):
         if "==" in line:
             name, version = line.split("==", 1)
             pins[name.split("[", 1)[0].strip()] = version.strip()

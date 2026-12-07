@@ -734,6 +734,7 @@ class APIServerAdapter(BasePlatformAdapter):
         )
         self._model_name: str = self._resolve_model_name(
             extra.get("model_name", os.getenv("API_SERVER_MODEL_NAME", "")),
+            omera_mode=self._omera_mode,
         )
         self._app: Optional["web.Application"] = None
         self._runner: Optional["web.AppRunner"] = None
@@ -776,16 +777,20 @@ class APIServerAdapter(BasePlatformAdapter):
         return tuple(str(item).strip() for item in items if str(item).strip())
 
     @staticmethod
-    def _resolve_model_name(explicit: str) -> str:
+    def _resolve_model_name(explicit: str, *, omera_mode: bool = False) -> str:
         """Derive the advertised model name for /v1/models.
 
         Priority:
         1. Explicit override (config extra or API_SERVER_MODEL_NAME env var)
-        2. Active profile name (so each profile advertises a distinct model)
-        3. Fallback: "xavani-agent"
+        2. Omera mode: "omera" (the name OMERA clients assert — a profile
+           or generic fallback here would silently break that contract)
+        3. Active profile name (so each profile advertises a distinct model)
+        4. Fallback: "xavani-agent"
         """
         if explicit and explicit.strip():
             return explicit.strip()
+        if omera_mode:
+            return "omera"
         try:
             from xavani_cli.profiles import get_active_profile_name
             profile = get_active_profile_name()

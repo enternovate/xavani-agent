@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import pytest
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +52,8 @@ def test_manifest_lists_all_business_entries():
 
 
 def test_skills_index_contains_built_in_business_entries():
+    if not INDEX_PATH.is_file():
+        pytest.skip("skills-index not generated")
     index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
     local = {
         entry["name"]
